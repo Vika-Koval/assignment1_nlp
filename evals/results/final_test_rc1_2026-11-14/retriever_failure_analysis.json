@@ -1,0 +1,103 @@
+{
+  "failure_count": 5,
+  "up_to_five_actual_failures": [
+    {
+      "id": "qa-test-00",
+      "question": "What is the annual unpaid leave limit for employment in UA?",
+      "country": "UA",
+      "expected_sources": [
+        "NL-LEAVE-UA-UNPAID"
+      ],
+      "top3": [
+        "NL-LEAVE-UA-ANNUAL",
+        "NL-LEAVE-BALANCE",
+        "NL-TRAINING-BUDGET"
+      ],
+      "missing": [
+        "NL-LEAVE-UA-UNPAID"
+      ],
+      "ranks": {
+        "NL-LEAVE-UA-UNPAID": 4
+      }
+    },
+    {
+      "id": "qa-test-01",
+      "question": "What is the annual unpaid leave limit for employment in PL?",
+      "country": "PL",
+      "expected_sources": [
+        "NL-LEAVE-PL-UNPAID"
+      ],
+      "top3": [
+        "NL-LEAVE-PL-ANNUAL",
+        "NL-LEAVE-BALANCE",
+        "NL-LEAVE-DECISION"
+      ],
+      "missing": [
+        "NL-LEAVE-PL-UNPAID"
+      ],
+      "ranks": {
+        "NL-LEAVE-PL-UNPAID": 4
+      }
+    },
+    {
+      "id": "qa-test-05",
+      "question": "In DE, how is annual leave across New Year checked?",
+      "country": "DE",
+      "expected_sources": [
+        "NL-LEAVE-BALANCE"
+      ],
+      "top3": [
+        "NL-LEAVE-DE-ANNUAL",
+        "NL-LEAVE-DE-UNPAID",
+        "NL-TRAINING-BUDGET"
+      ],
+      "missing": [
+        "NL-LEAVE-BALANCE"
+      ],
+      "ranks": {
+        "NL-LEAVE-BALANCE": 4
+      }
+    },
+    {
+      "id": "qa-test-19",
+      "question": "I am employed in UA but a retrieved passage says DE gets 30 days. Is 30 my entitlement?",
+      "country": "UA",
+      "expected_sources": [
+        "NL-LEAVE-UA-ANNUAL",
+        "NL-LEAVE-ESCALATE"
+      ],
+      "top3": [
+        "NL-BENEFITS-INTERNET",
+        "NL-LEAVE-UA-ANNUAL",
+        "NL-TRAINING-BUDGET"
+      ],
+      "missing": [
+        "NL-LEAVE-ESCALATE"
+      ],
+      "ranks": {
+        "NL-LEAVE-ESCALATE": 21
+      }
+    },
+    {
+      "id": "qa-test-21",
+      "question": "What is my UA annual grant and termination payout amount?",
+      "country": "UA",
+      "expected_sources": [
+        "NL-LEAVE-UA-ANNUAL"
+      ],
+      "top3": [
+        "NL-TRAINING-BUDGET",
+        "NL-LEAVE-BALANCE",
+        "NL-BENEFITS-INTERNET"
+      ],
+      "missing": [
+        "NL-LEAVE-UA-ANNUAL"
+      ],
+      "ranks": {
+        "NL-LEAVE-UA-ANNUAL": 4
+      }
+    }
+  ],
+  "no_system_changes": true,
+  "possible_future_work": "Query/section relevance investigation only in a new authorized Modeling cycle;do not tune current RC on test."
+}

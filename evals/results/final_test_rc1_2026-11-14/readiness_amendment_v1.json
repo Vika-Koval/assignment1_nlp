@@ -1,0 +1,23 @@
+{
+  "version": "readiness-v1",
+  "scope": "evaluator process only;no runtime/model/provider/inference/scoring/data change",
+  "original_protocol_sha256": "3c54869b9ee1dda345858ac5e904e0056955e1e4d6cd829e0cb4fdfeac775032",
+  "original_identity": {
+    "release_manifest_sha256": "627b3e387af064575fa0976fa121894bd76d35b43f636fe738b7e00d5a6b82bf",
+    "protocol_sha256": "3c54869b9ee1dda345858ac5e904e0056955e1e4d6cd829e0cb4fdfeac775032",
+    "runner_sha256": "a556ddd615fb3a68b8fead105b9bfdb0f25369297e33bc40ecc2fabf148cb79f",
+    "scoring_sha256": "365fbf2c609f1f1c692fc3e58d0963342a67f70bd5b6e31507c7a476d808e656",
+    "budget": 338
+  },
+  "diagnostic_sha256": "57c619c56bdc8182a3df5ab2e3be41f552a1ec5bb54556e833b0d762b5837c4a",
+  "diagnostic_model_calls": 1,
+  "metadata_status_at_success": [
+    0
+  ],
+  "evidence": "Official status-2 coexisted with realHTTP200/strictoktrue/freeNvidia. Meaning of numericstatus not inferred. A successful probe is not a guarantee.",
+  "new_rule": "Only0 or numericstatus actually observed in the successful exact probe may pass;explicit denial/absence/nonfree/unsupported parameters/unconfirmed quota still block. RealAPIerrors follow unchanged protocol.",
+  "files": {
+    "evals/readiness_amendment_v1.py": "a7863385e410e107185d011125b2f86f70e477e84ee568b1b07539f03bd61c4b",
+    "evals/final_evaluation_readiness_v1.py": "42dcdd856904d3091ff03119d5cc642f6615a9de8d72602a2389f132e919b0fc"
+  }
+}

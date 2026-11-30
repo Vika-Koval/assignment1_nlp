@@ -1,0 +1,351 @@
+{
+  "release": "nordlight-rc1-2026-11-14",
+  "frozen_at": "2026-11-14T15:41:15.717433+00:00",
+  "test_records_viewed": false,
+  "recommended_entrypoint": "app_v4_1.py",
+  "runtime_manifest": {
+    "version": "nordlight-runtime-v4.1-pending",
+    "fictional": true,
+    "components": {
+      "intent_classifier": {
+        "version": "intent-v1.0",
+        "prompt": {
+          "version": "intent-v1.0",
+          "sha256": "4cfd795ca71ffa11f120be6c6cd4d7b9ed97ee7349aade5cfc525cac4710cd29"
+        },
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "provider": {
+          "order": [
+            "nvidia"
+          ],
+          "require_parameters": true,
+          "allow_fallbacks": false
+        },
+        "expected_provider": "Nvidia",
+        "temperature": 0,
+        "reasoning": "off",
+        "max_tokens": 2048,
+        "timeout": 60,
+        "max_retries": 0,
+        "provenance": "evals/results/intent_nemotron_v1_2026-11-14/results.json",
+        "model_change": "Explicit user-approved promotion after full dev macro-F1>=.90 and valid30/30;not fallback."
+      },
+      "slot_extractor": {
+        "version": "slots-v1.1",
+        "prompt": {
+          "version": "slots-v1.1",
+          "sha256": "759b61534532a923ed61bbfbfcc62f35831b8c3e5c6e99e0a8ccefed137402bb"
+        },
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "provider": {
+          "order": [
+            "nvidia"
+          ],
+          "require_parameters": true,
+          "allow_fallbacks": false
+        },
+        "expected_provider": "Nvidia",
+        "temperature": 0,
+        "reasoning": "off",
+        "max_tokens": 2048,
+        "timeout": 60,
+        "max_retries": 0,
+        "provenance": "evals/results/preintegration_checks_v1_2026-11-14/slots_results.json"
+      },
+      "answer_generator": {
+        "version": "generator-v1.0",
+        "prompt": {
+          "version": "generator-v1.0",
+          "sha256": "3d7a0ec3790cd4cc0c13a1816b9f0bf92bcd3cf73c111e992a8c6644159604da"
+        },
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "provider": {
+          "order": [
+            "nvidia"
+          ],
+          "require_parameters": true,
+          "allow_fallbacks": false
+        },
+        "expected_provider": "Nvidia",
+        "temperature": 0,
+        "reasoning": "off",
+        "max_tokens": 2048,
+        "timeout": 60,
+        "max_retries": 0,
+        "provenance": "evals/results/evidence_dev_v1_2026-11-13/results.json"
+      },
+      "escalation_router": {
+        "version": "gate-v1.0",
+        "prompt": {
+          "version": "gate-v1.0",
+          "sha256": "18367914d53c38613f6964aecfff39a41b48d5ffe46b6da40fb933856bf2b257"
+        },
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "provider": {
+          "order": [
+            "nvidia"
+          ],
+          "require_parameters": true,
+          "allow_fallbacks": false
+        },
+        "expected_provider": "Nvidia",
+        "temperature": 0,
+        "reasoning": "off",
+        "max_tokens": 2048,
+        "timeout": 60,
+        "max_retries": 0,
+        "provenance": "evals/results/evidence_dev_v1_2026-11-13/results.json"
+      },
+      "leave_agent": {
+        "version": "leave-agent-v1.1",
+        "prompt": {
+          "version": "leave-agent-v1.0",
+          "sha256": "8c9ca654c1454e1cf7474ddb84dfb65d34447b67506107aafeec4b2c77974122"
+        },
+        "model": "nvidia/nemotron-3.5-super-vl:free",
+        "provider": {
+          "order": [
+            "nvidia"
+          ],
+          "require_parameters": true,
+          "allow_fallbacks": false
+        },
+        "expected_provider": "Nvidia",
+        "temperature": 0,
+        "reasoning": "off",
+        "max_tokens": 2048,
+        "timeout": 60,
+        "max_retries": 0,
+        "provenance": "evals/results/leave_agent_dev_v1_1_2026-11-14/results.json"
+      },
+      "retriever": {
+        "version": "hybrid-baseline-2026-11-13",
+        "model": "minishlab/potion-base-8M",
+        "revision": "bf8b056651a2c21b8d2565580b8569da283cab23",
+        "model_files_sha256": {
+          "README.md": "de8ec91bf63c5f4c0e20751c227b2d049953e1cab5f8d5d44211c59a44795bdd",
+          "config.json": "2a6ac0e9aaa356a68a5688070db78fc3a464fefe85d2f06a1905ce3718687553",
+          "model.safetensors": "f65d0f325faadc1e121c319e2faa41170d3fa07d8c89abd48ca5358d9a223de2",
+          "modules.json": "a68dcbed0429dcdd5bfdca92b0b03cc30d09122c0a3fcf4758787d4b244e45b2",
+          "special_tokens_map.json": "a9e8fb6f99fb0b8803f0e6942fdf4d95d6645204620b67dc3310a1024bcbac59",
+          "tokenizer.json": "e67e803f624fb4d67dea1c730d06e1067e1b14d830e2c2202569e3ef0f70bb50",
+          "tokenizer_config.json": "6725995e3ab3039857ff5bd99178a7cdf42863abb04449e7bb31feb1f55fe567"
+        },
+        "package_versions": {
+          "rank-bm25": "0.2.2",
+          "numpy": "2.4.6",
+          "model2vec": "0.10.0"
+        },
+        "fusion": "equal RRF k=60",
+        "top_k": 3,
+        "bm25": {
+          "k1": 1.5,
+          "b": 0.75
+        }
+      }
+    },
+    "excluded": "Evaluator-v1.2, rejected gate-v1.1, all test data",
+    "hashes": {
+      "src/llm.py": "2cde3e83f9abf020fb66812988733b32fe551c2825bd1de3b76b5fea569056c6",
+      "src/intent_classifier.py": "2cae088944836656e6be3a37100fd3aedc3148b890dd73b50c9c4730aa5492ee",
+      "src/slot_extractor.py": "9d4e2efbdabecfee8768e1d7ef4b1ed6ae3be822f3e687698879f21b3f4bcf71",
+      "src/retriever.py": "a15f8380b8c14e94f708ec83cf0be7b208c1c712db91e87226449d851b0af0b0",
+      "src/answer_generator.py": "c0beb230f691e0ae52332e2fc1c2d6036b22ac021b53272b97c7f900de90ff47",
+      "src/escalation_router.py": "fc7c37352f9a1a08434b77b304ffa141f939d30686330baedb68a78cb25daddf",
+      "src/leave_agent.py": "4bfaf645d6ae790b1629c98d980d479baedb73ac5c2b73871edf0eaa5a24acd4",
+      "src/leave_agent_v1_1.py": "a878532b2e871536ac98226453edcd15821712d859193806591b9c3737d67afb",
+      "src/db_tools.py": "668697a414379ebddf0d43db43fe2ce14fc76629c60c044f51e0bc0cc44ca031",
+      "data/policies/source_catalog.json": "a8e06a9a030011c8087ab3e31ed24e7e060806aed0714b4879ad578d6e32813c",
+      "data/calendars/company_holidays.json": "f89636d3757f5eff4f2bc0b566b6872dd986f594e52c97da91a4628b22b487f3",
+      "src/prompts/slot_extractor.md": "759b61534532a923ed61bbfbfcc62f35831b8c3e5c6e99e0a8ccefed137402bb",
+      "src/prompts/escalation_router_v1_1.md": "087a9d73abfda995e6b72233336673200835165add4e1be0f502627a5f01f034",
+      "src/prompts/evidence_judge.md": "2bf46a7aa50e849f84a530742ba4a163fba6fb84bad30c6c0763cd4b17a9ad7e",
+      "src/prompts/escalation_router.md": "18367914d53c38613f6964aecfff39a41b48d5ffe46b6da40fb933856bf2b257",
+      "src/prompts/intent_classifier.md": "4cfd795ca71ffa11f120be6c6cd4d7b9ed97ee7349aade5cfc525cac4710cd29",
+      "src/prompts/evidence_judge_v1_2.md": "433334449ec28d075edf90d572b7333cc77bb49be38404b81e29a8718ac3091d",
+      "src/prompts/leave_agent.md": "8c9ca654c1454e1cf7474ddb84dfb65d34447b67506107aafeec4b2c77974122",
+      "src/prompts/evidence_judge_v1_1.md": "a8f56da730a549b98654edd100c30d9eced79190f38238283455dd904e75206f",
+      "src/prompts/answer_generator.md": "3d7a0ec3790cd4cc0c13a1816b9f0bf92bcd3cf73c111e992a8c6644159604da",
+      "data/policies/benefits.md": "aedd91b797338a9fb6f6e0a43fabf4038ad329bc3f9c5c09ac8042f77d8490f1",
+      "data/policies/leave.md": "06609f3dfb58b59159a0536b68d60ac6f99aa72434e41945373053614be1b076",
+      "data/policies/expenses.md": "249cce21354553dc999a196d6f752b323cac6a78bd0c7fd34eda53e53c18e7ad",
+      "data/policies/remote_work.md": "3e39419383661af76add1c464f92a69c19a1dc4640cd5900c61ccb84fc059dd3",
+      "data/policies/training.md": "dd6612acca08b8d68c2cae7bb71ddc17fdaad122a339ec16faec878e70afa808",
+      "data/policies/calendars.md": "5d539d57d20b71ccf8fb1f00ecb193267f02b7cdcb7ccc36c4a073df832133ff",
+      "data/policies/onboarding.md": "8837d31cb78b8a533b57d0eac945a311433016611db4fac22f9f218edcf97fbe",
+      "src/assistant.py": "2ab1a36f794975ca0cde0c14a6b68ca7502cec4b946f07a876b68412388185d6",
+      "src/runtime_clients.py": "40f7bf941d92a7e8e0036193eed3e078449bf563ce3cecddea22db1028a05db0",
+      "src/demo_store.py": "debed2f6ffe8c569a712b734846a32e2b6beed68fad14d49466b5320723d8d06",
+      "app.py": "59169a8c97d79c9fe64973e6eea7d966071a595859d19740ae0777623bb41fec",
+      "src/runtime_clients_v3.py": "a2010eb5b58341177f332f4b93002aed29c91ca83e639c565e9a59f8b568f48b",
+      "src/assistant_v3.py": "4869310dfba84bba7adf49dea20e2507174ed10734662d1366b769f0995a2e03",
+      "app_v3.py": "bde43f716764af7a46e39a985e25dd88fe3e50732ee761417d89ea0b1dda0ddd",
+      "src/app_cli_v3.py": "6bd5e3fd579db9d55743fc62a752494519e9f61dbc8d4924131495deeac7720c",
+      "src/clarification.py": "a1925aea2f99ab13b4e17494c020bff4f77dc565bbb50cdc0792d750e5f9b25c",
+      "src/assistant_v4.py": "d0cd921592945fe2d55959a6bfc5b0e3380be6edf5671ec5bcd51803f9bcb5cc",
+      "app_v4.py": "3ef58a20a3f85addfd1956d211aab8749906ac42550a84c07e0680feccacdb3e",
+      "src/app_cli_v4.py": "9fa89fae9740690bdf3350aefb49fa44cfda7802374c74e87ed7c35add116320",
+      "src/assistant_v4_1.py": "fe2d94ffb55de5c072ea6498c7d085fe6c87f9d98df58b68cc3b4b441d5136f6",
+      "app_v4_1.py": "7c87725ba23f556ae9369bea95a690f753c29735a5d5b23d50047a6af1ac93ba",
+      "src/app_cli_v4_1.py": "a915b73e9f2a8583202d68ef724199945adf653183d875819198a6d1249a88b6"
+    },
+    "leave_limits": {
+      "turns": 6,
+      "tools_per_turn": 4,
+      "tools_total": 12
+    },
+    "historical_metrics_scope": "isolated component dev, not integrated end-to-end metrics",
+    "parent_manifest": "config/runtime_manifest_v4.json",
+    "resume_policy": {
+      "known_http_status": 429,
+      "requires_no_response_or_tools": true,
+      "explicit_action_only": true,
+      "maximum_additional_attempts_per_action": 1,
+      "quota_and_retry_after": true,
+      "unknown_outcome_retry": false
+    },
+    "clarification_contract": {
+      "task_preserved": true,
+      "pending_fields": [
+        "task",
+        "original_input",
+        "requested_fields",
+        "known_values",
+        "provenance",
+        "value_history"
+      ],
+      "country_parser_scope": "only pending requested country;explicit user response",
+      "dates": "frozen slot extractor with pending task;no classifier restart",
+      "new_topic_cancel": "explicit commands/UI flag"
+    },
+    "local_followup": "Same clarification mechanism;forward explicit Resume grant to inherited native leave loop as well as intent/slots."
+  },
+  "file_hashes": {
+    "app_v4_1.py": "7c87725ba23f556ae9369bea95a690f753c29735a5d5b23d50047a6af1ac93ba",
+    "config/runtime_manifest.json": "f6c0b2313a4a8820b29e9329bf324d793d3bfb1cd6cd44c790286784953f08a3",
+    "config/runtime_manifest_v2.json": "7782b041078e7bcd51476329c1c6922c05dd1c3fbfe205f4b0d93e59f96a5ef0",
+    "config/runtime_manifest_v3.json": "0174da692f54c2a06ba72d3e1c9f6d621ed99d30dd472ac38e1e3d962abd55a7",
+    "config/runtime_manifest_v4.json": "af98a10de5e77d2a7ac6e40a128e11f0e48cc58dda2e3faec5c805a59c75a96d",
+    "config/runtime_manifest_v4_1.json": "e647b3c72c3a379d8b7c1b622e823e9f80677b9ca0d22ff4ee3412c20fa842d5",
+    "config/runtime_selection.json": "5b22ba9b31046d691c3b35df4f84f5da09a07c95cbcf07536719bccc6e9361fa",
+    "data/calendars/company_holidays.json": "f89636d3757f5eff4f2bc0b566b6872dd986f594e52c97da91a4628b22b487f3",
+    "data/policies/benefits.md": "aedd91b797338a9fb6f6e0a43fabf4038ad329bc3f9c5c09ac8042f77d8490f1",
+    "data/policies/calendars.md": "5d539d57d20b71ccf8fb1f00ecb193267f02b7cdcb7ccc36c4a073df832133ff",
+    "data/policies/expenses.md": "249cce21354553dc999a196d6f752b323cac6a78bd0c7fd34eda53e53c18e7ad",
+    "data/policies/leave.md": "06609f3dfb58b59159a0536b68d60ac6f99aa72434e41945373053614be1b076",
+    "data/policies/onboarding.md": "8837d31cb78b8a533b57d0eac945a311433016611db4fac22f9f218edcf97fbe",
+    "data/policies/remote_work.md": "3e39419383661af76add1c464f92a69c19a1dc4640cd5900c61ccb84fc059dd3",
+    "data/policies/source_catalog.json": "a8e06a9a030011c8087ab3e31ed24e7e060806aed0714b4879ad578d6e32813c",
+    "data/policies/training.md": "dd6612acca08b8d68c2cae7bb71ddc17fdaad122a339ec16faec878e70afa808",
+    "evals/common.py": "0ddc4ada148800b525eacff42132e5e165b7df980063fd1593f31d7e622a7047",
+    "evals/leave_trace_audit_v1_1.py": "d371a16ad63f007da3a45a0793ec7538aacbfd93d0eac228eec6ce6b0786ae73",
+    "evals/metrics.py": "abb017f5ca7bb9f18c2719159c7d6b75c547217a76e38193a4b11556ea951124",
+    "evals/reeval_evidence_judge_v1_2.py": "3b9b63e9af7c47492b8e844ccf717606472b8e74efdd2e56d8e3ba7ed532dfb1",
+    "evals/results/evidence_judge_v1_2_2026-11-13/controls.json": "e1cfcfb025ae6f806916e7e737961195516e9e2031870a7f206d71cba034b679",
+    "evals/results/evidence_judge_v1_2_2026-11-13/results.json": "db3bcda0d54de89c855fc2674a7d8b12d3c91c72ff11265b551db5ef83e9fe70",
+    "releases/nordlight-rc1-2026-11-14/evaluation_protocol.md": "3c54869b9ee1dda345858ac5e904e0056955e1e4d6cd829e0cb4fdfeac775032",
+    "releases/nordlight-rc1-2026-11-14/rules_and_modeling_log_snapshot.md": "1e70aa8d4db4301dc9ca1026501841f8543c26bcc325858f1cbed155646a9018",
+    "requirements-retriever.txt": "fa269de71b07bb8617bfa562087b404e68ea0c22f1b1d976ba35aeee70fa9ced",
+    "requirements-runtime.txt": "28a61c8c9c5fad8949460d9f3b72f3a7a2787175315eaa789fe35921685bcf37",
+    "requirements.txt": "f2035d64b2c1725aa05470709f34936dce3e88f232fec671305d7821a357317f",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/answer_generator.py": "c0beb230f691e0ae52332e2fc1c2d6036b22ac021b53272b97c7f900de90ff47",
+    "src/app_cli.py": "1de26f1a5c259e4762e4cb269e8fd783c83160a94541ed63d31a4fc58a9955f1",
+    "src/app_cli_v3.py": "6bd5e3fd579db9d55743fc62a752494519e9f61dbc8d4924131495deeac7720c",
+    "src/app_cli_v4.py": "9fa89fae9740690bdf3350aefb49fa44cfda7802374c74e87ed7c35add116320",
+    "src/app_cli_v4_1.py": "a915b73e9f2a8583202d68ef724199945adf653183d875819198a6d1249a88b6",
+    "src/assistant.py": "2ab1a36f794975ca0cde0c14a6b68ca7502cec4b946f07a876b68412388185d6",
+    "src/assistant_v3.py": "4869310dfba84bba7adf49dea20e2507174ed10734662d1366b769f0995a2e03",
+    "src/assistant_v4.py": "d0cd921592945fe2d55959a6bfc5b0e3380be6edf5671ec5bcd51803f9bcb5cc",
+    "src/assistant_v4_1.py": "fe2d94ffb55de5c072ea6498c7d085fe6c87f9d98df58b68cc3b4b441d5136f6",
+    "src/clarification.py": "a1925aea2f99ab13b4e17494c020bff4f77dc565bbb50cdc0792d750e5f9b25c",
+    "src/cli.py": "55953b7d56576fbffc5257ab993dd21654b6edb40a5a89879d7dd7cd5ec973c9",
+    "src/contracts.py": "1e64e3bde98d04026e172242ced817f78215b738d14e5415d2c7f5aedd261638",
+    "src/db_tools.py": "668697a414379ebddf0d43db43fe2ce14fc76629c60c044f51e0bc0cc44ca031",
+    "src/demo_store.py": "debed2f6ffe8c569a712b734846a32e2b6beed68fad14d49466b5320723d8d06",
+    "src/escalation_router.py": "fc7c37352f9a1a08434b77b304ffa141f939d30686330baedb68a78cb25daddf",
+    "src/escalation_router_v1_1.py": "15f027cc0798061b25c8ca20bc0badd6cfbf0ecebad9b0a4e25b6b6446364323",
+    "src/intent_classifier.py": "2cae088944836656e6be3a37100fd3aedc3148b890dd73b50c9c4730aa5492ee",
+    "src/leave_agent.py": "4bfaf645d6ae790b1629c98d980d479baedb73ac5c2b73871edf0eaa5a24acd4",
+    "src/leave_agent_v1_1.py": "a878532b2e871536ac98226453edcd15821712d859193806591b9c3737d67afb",
+    "src/llm.py": "2cde3e83f9abf020fb66812988733b32fe551c2825bd1de3b76b5fea569056c6",
+    "src/prompts/answer_generator.md": "3d7a0ec3790cd4cc0c13a1816b9f0bf92bcd3cf73c111e992a8c6644159604da",
+    "src/prompts/archive/slot_extractor-v1.0.md": "1a1620e80031d24c2d2c645a6406da849a0e97e73f008e38a1a73a9f37341b3a",
+    "src/prompts/escalation_router.md": "18367914d53c38613f6964aecfff39a41b48d5ffe46b6da40fb933856bf2b257",
+    "src/prompts/escalation_router_v1_1.md": "087a9d73abfda995e6b72233336673200835165add4e1be0f502627a5f01f034",
+    "src/prompts/evidence_judge.md": "2bf46a7aa50e849f84a530742ba4a163fba6fb84bad30c6c0763cd4b17a9ad7e",
+    "src/prompts/evidence_judge_v1_1.md": "a8f56da730a549b98654edd100c30d9eced79190f38238283455dd904e75206f",
+    "src/prompts/evidence_judge_v1_2.md": "433334449ec28d075edf90d572b7333cc77bb49be38404b81e29a8718ac3091d",
+    "src/prompts/intent_classifier.md": "4cfd795ca71ffa11f120be6c6cd4d7b9ed97ee7349aade5cfc525cac4710cd29",
+    "src/prompts/leave_agent.md": "8c9ca654c1454e1cf7474ddb84dfb65d34447b67506107aafeec4b2c77974122",
+    "src/prompts/slot_extractor.md": "759b61534532a923ed61bbfbfcc62f35831b8c3e5c6e99e0a8ccefed137402bb",
+    "src/retriever.py": "a15f8380b8c14e94f708ec83cf0be7b208c1c712db91e87226449d851b0af0b0",
+    "src/runtime_clients.py": "40f7bf941d92a7e8e0036193eed3e078449bf563ce3cecddea22db1028a05db0",
+    "src/runtime_clients_v3.py": "a2010eb5b58341177f332f4b93002aed29c91ca83e639c565e9a59f8b568f48b",
+    "src/slot_extractor.py": "9d4e2efbdabecfee8768e1d7ef4b1ed6ae3be822f3e687698879f21b3f4bcf71",
+    "evals/eval_retriever.py": "0724a14827e5007d7346088099b1bd9dd3d63f7a4c854d3861e65e215e522e36",
+    "evals/eval_slot_nemotron_full.py": "a7960e735da3c81bd6978e16e1ed8133021cece15671c15d6b2877b7bdff8847",
+    "releases/nordlight-rc1-2026-11-14/installed_dependencies.json": "181d1fe9b2b69f49c4473456e8568926e0dcf636af1ff0c449682e75adc64835",
+    "releases/nordlight-rc1-2026-11-14/requirements-installed.txt": "2692555048d7a2a0d871282e28436064bb4e55f7f9aded137134efdbcdad2bb4",
+    "evals/reeval_evidence_judge.py": "438572c4bdc459e7ca685966c817faf4cfd193ee79b48eb131dff117714ed85c",
+    "evals/smoke_runtime_policy_followup.py": "29975e772885c60610434f5434391a8f1e71095b09da13f797810fb8109e5142",
+    "evals/eval_escalation_router.py": "d26aa6890ee02724af7cd4f2587308b4089c0e75965d5c9c1629c99dd5ed472e",
+    "evals/continue_runtime_smoke.py": "a801a44d624e4eca86944c4be74cca1201cc30a5e60eaa7eef7ec3cc0613d3bd",
+    "evals/replay_gate_v1_1.py": "f10f1b6a1cadbccd7d36a9c3de3ab1354c335be9e25bdf30b99adc9e93ec58fd",
+    "evals/eval_intent_nemotron.py": "6a5d2a13b457158eda0e98e4b47c43248f49c2e9820ab071cde666757bf53e0f",
+    "evals/eval_slot_extractor.py": "1ee0b15bf0b3b32105f68f7e3a3c4436db2bec74f602bd6bc1bdbbc0105a4030",
+    "evals/supplemental_runtime_429_v3.py": "0d3da5d5d9ed4aaaadf435b47d633ccd48eeb82a839e476c5f48893cfafdb252",
+    "evals/final_report.py": "365fbf2c609f1f1c692fc3e58d0963342a67f70bd5b6e31507c7a476d808e656",
+    "evals/evidence_resume.py": "fcfdb6f339393cf494cfbe4b1b0fe9a8f59ed8688fafb4573a52991a7c0a9460",
+    "evals/eval_intent_classifier.py": "3ed5bb852ccdc0ba885643c5eb5c784d433b481c18321e44088810710ed40b00",
+    "evals/smoke_runtime_v2.py": "028e8218e9bf912163760fc772a42286eb6869706ee01f68e40eeab1a477857c",
+    "evals/smoke_runtime_clarification.py": "ac8ef9e403b0e333d9aa199860d939f67702778e9d4e2846fd997f6c91a5351f",
+    "evals/audit_runtime_smoke.py": "e98a57ea9f889310609a6938d36a8d12874ded2e743830ed13e152e3dda534c5",
+    "evals/eval_leave_agent.py": "f4a098f13a31d4d95da2eafbe5081dbb4d9b62539d02cf92d012fcf80f57dddd",
+    "evals/resume_runtime_v2_pending.py": "23470486a43426144fe39756b5884c9c69fd011ba4d78bbeb09e1f59d0ef7ad1",
+    "evals/final_evaluation.py": "a556ddd615fb3a68b8fead105b9bfdb0f25369297e33bc40ecc2fabf148cb79f",
+    "evals/credential_aliases.py": "725c494f38071fcc42a2abb07676cff7251989fa91833a049b22bd7dc143c098",
+    "evals/eval_leave_agent_v1_1.py": "8aceb3fdf660a7857daac1eeeb75219b396c963ad9c3a7f411abee01c509114d",
+    "evals/eval_preintegration_checks.py": "9b9ed7469ff89ed87ddb19d501d5d27f7142966c56a4be35fab9f21cd9bc3595",
+    "evals/eval_answer_generator.py": "d8c2afd167b55a79ebbbba16ebc633479a95e74d6c07c081973a4c3191be6334",
+    "evals/smoke_clarification_v4.py": "faa80fa35c2cd2eb5766b3e6ca8cbcc143e6c5231d1c21cb05eba3f6e5f8112c",
+    "evals/report_preintegration_checks.py": "c7b80517dd51007fdd99e4db1cc512dd77278cbb3c68831b4c7533f3de13a14b",
+    "evals/smoke_runtime.py": "c910846ae35bdaf7ee368551212f73ce4ef473e23659e326a81c38e47b44d886",
+    "evals/__init__.py": "9edceb58ee3a35fce8d0b3d425a787b5228cc532b1f6ef4c000bf710a260bc6d",
+    "scripts/diagnose_free_slots.py": "80626c74ba39f8b3868ee2f20827e96c4060f4ec4eed475c3ab55f4cbd649f5d",
+    "scripts/download_retriever_model.py": "862ba35ca8cd4dd9e01cebd43ee64baa8bc465b472ddc5d5bbf8aa95c375d066",
+    "scripts/prepare_data.py": "1d9ee00189303794a9eb6b65032740d91f85acfe72e86364482a306a962db97b",
+    "scripts/validate_prepared_data.py": "2ef1b7519022a690244f68a91865b49b3150740b1261d3500b031cae4b9ea343",
+    "tests/test_evidence.py": "36d3671454020eccb2892c7cdb74f52d91e56bbc0037e1273110457192927601",
+    "tests/test_pending_clarification_v4.py": "5dcf74a78e794c3caaae23a43dac16998fa554cb1857cf67f4e83a6205c2e15d",
+    "tests/test_explicit_429_resume.py": "176b4945934ee7563934a3ed6f47bc1401d791508e7c58ab467b8b6bde1a898e",
+    "tests/test_evaluator_v1_2.py": "904dfb0447cba5eb4df4e654daf8c292c02374a2040920452bab11c98f79ec11",
+    "tests/test_429_after_mutation.py": "f0a3d402efb47a5671cb591cbf90a8f69d06580903a8d52c66b53af17a60eac2",
+    "tests/test_streamlit_ui.py": "59b912c19b4bdae6bca3a757b920285641087697cad5963a7ced1063ada538bd",
+    "tests/test_runtime_integration.py": "69c8c6e46ee47c39f9758c672744fdb4f6513cee1635747c0fdbd5c931e2203a",
+    "tests/test_modeling.py": "8c2f7888416a284202ffe4a1e87439b8d0d6c17e5b0e26a9302d02b43b4c397e",
+    "tests/test_pending_native_resume_v4_1.py": "c854acf8cb2a4a5583df800d57e4848c5b1de5387b5e9311a09e20d1c63a0843",
+    "tests/test_retriever.py": "1002bf7809b577ca94cc94120bce6dff6d6c7d4fb061d4e92835505b82e341c9",
+    "tests/test_leave_agent.py": "650f86b991dd194bf7d9160aa449f7c97253c48dbb592df9d84707abd3d7e3af",
+    "tests/test_gate_v1_1.py": "2480d44eb4f1d0957e0ff3e40d0147ae446bd59a0e9f153f9e8683bd62be4bb4",
+    "tests/test_leave_agent_v1_1.py": "91839604f1a32364c07f56e9aeccd6ec38f73037509dfb320c5893417f57ba5a",
+    "tests/test_evidence_resume.py": "c5e2bdbbc338998d44c72aff2102ae918edee990f891c4c52a567e24b80cee3a",
+    "tests/test_judge_v1_1.py": "34660a85998042a18fc835cc6a52adbd163898c44c1b07899c233fb36fad2cc3",
+    "tests/test_db_tools.py": "73a713c62bdd24ee4da5b73f92740ba868bbab097b5601620d562cc77f264e24"
+  },
+  "test_hashes_before_view": {
+    "data/eval/intent_classifier/test.jsonl": "0a70324f4f9a1bcd825452548a6d59deb2ccf6fd33e2cf880ee41989b381b46c",
+    "data/eval/slot_extractor/test.jsonl": "0753967a148a6c0b204e415629565b26e5b14b9e3c1641523180c65510b48cb0",
+    "data/eval/shared_qa/test.jsonl": "df2b770a1c94a312e126e6b3fafd5b33345f55339d6a5860b4f7820860760fa0",
+    "data/eval/leave_agent/test.jsonl": "24bb2a844093a0df379e8e3c25da47ca234d2a2ba9b82d1fb363c583cd3c6fa1"
+  },
+  "protocol_sha256": "3c54869b9ee1dda345858ac5e904e0056955e1e4d6cd829e0cb4fdfeac775032",
+  "python": "3.14.7",
+  "sqlite": "3.53.4",
+  "command": "PYTHONPATH=/tmp/nordlight-ui-deps:/tmp/nordlight-retriever-deps:. NORDLIGHT_EMBEDDINGS_PATH=/tmp/nordlight-potion-base-8M /usr/bin/python3.11 -m streamlit run app_v4_1.py --global.developmentMode false --server.address 127.0.0.1 --server.port 8501 --server.headless true --browser.gatherUsageStats false",
+  "evidence_boundary": "API smoke onv4.0;v4.1 nativeResume locally tested+AppTest,not independent v4.1 API run",
+  "evaluation_budget_max": 338,
+  "controls": 8,
+  "source_archive_sha256": "0306e72de6ceaaa8682f322ade8325928be30a8f20ada58c0cd817cc02ad6de1",
+  "test_content_viewed_at_final_protocol_gate": false
+}

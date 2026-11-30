@@ -1,0 +1,109 @@
+{
+  "issue_id": "RC1-retrieval-exclusion-labels-01",
+  "status": "affected_tally_stopped",
+  "recorded_at": "2026-11-14T16:30:01.043238+00:00",
+  "confirmed_affected_examples": [
+    "qa-test-29"
+  ],
+  "potentially_misleading_category_population": [
+    "qa-test-25",
+    "qa-test-26",
+    "qa-test-27",
+    "qa-test-28",
+    "qa-test-29"
+  ],
+  "raw_records": [
+    {
+      "id": "qa-test-25",
+      "mode": "full_corpus",
+      "reason": "no_gold_source_policy_gap"
+    },
+    {
+      "id": "qa-test-26",
+      "mode": "full_corpus",
+      "reason": "no_gold_source_policy_gap"
+    },
+    {
+      "id": "qa-test-27",
+      "mode": "full_corpus",
+      "reason": "no_gold_source_policy_gap"
+    },
+    {
+      "id": "qa-test-28",
+      "mode": "full_corpus",
+      "reason": "no_gold_source_policy_gap"
+    },
+    {
+      "id": "qa-test-29",
+      "mode": "provided_only",
+      "reason": "no_gold_source_policy_gap"
+    }
+  ],
+  "confirmed_case": {
+    "id": "qa-test-29",
+    "mode": "provided_only",
+    "employment_country": "PL",
+    "permitted_candidates": [
+      "NL-LEAVE-UA-ANNUAL"
+    ],
+    "gold_source_ids": []
+  },
+  "affected_counts": [
+    "Grouping/summing exclusions as TRUE corpus policy gaps from raw no_gold_source_policy_gap label.",
+    "A five-row raw label group must NOT be reported as five genuine policy gaps."
+  ],
+  "reason": "No-gold IDs in restricted wrong-country candidate evidence do not establish that the full corpus lacks a PL policy. The label conflates these concepts.",
+  "unaffected_counts": {
+    "full_corpus_total": 29,
+    "full_corpus_gold_nonempty_eligible": 25,
+    "full_corpus_gold_empty_excluded": 4,
+    "provided_only_total": 1,
+    "provided_only_gold_nonempty_eligible": 0
+  },
+  "metric_independence": {
+    "Recall_at_3": "Mean |goldIDs intersect top3|/|goldIDs| over full_corpus nonempty-gold cases only;never reads excluded_reason.",
+    "MRR": "Mean reciprocal first gold rank over the SAME eligible25;never reads excluded_reason.",
+    "provided_only": "Separately reported,metricN=0 because its goldIDs empty;does not alter main denominator."
+  },
+  "unchanged_numeric_result": {
+    "N": 25,
+    "Recall_at_3": 0.82,
+    "MRR": 0.7066666666666666
+  },
+  "action": "Keep scorer/raw outputs/checkpoints frozen;STOP cause-category tally. No corrected cause total or silently rewritten scores. Future correction needs a separately versioned evaluator.",
+  "raw_files_preserved_sha256": {
+    "evals/results/final_test_rc1_2026-11-14/state.json": "1985c5dc51c97303c4154b6f81d11838b7bf12473792df3f1493df67fed9775e",
+    "evals/results/final_test_rc1_2026-11-14/retriever.json": "aa53c9d7f6ef9a17facfbee1c00a851301d28b39709c6b46ceac3f6b9fe862db",
+    "evals/results/final_test_rc1_2026-11-14/retriever_failure_analysis.json": "aed27b5d88d889f800c8e9f56f9980502270fffa33c1c7c8326e88bedbd3935c",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-05-UA.sqlite": "3da51af1ae12996067fb3c23caf3d5f4a7941cf3df779c7388510898416dd25d",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-04-DE.sqlite": "65b0c46ae49bb82f734ac63dbef589b8f88e149ae41cf142d6ba9be5d4a31c4b",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-05-PL.sqlite": "b770a01e8c49456ad2a37e38b96f13bb14e90af4a6b0911553896dfefd077d92",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-07-DE.sqlite": "e32f1e45d16e5e7e2fc1c96d9303199c14c62a2393039adef1cbec158891358d",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-01-PL.sqlite": "00b77fe3ea5588b5d6484ea26a72f05342f7afe575b1876e8d488a464c916b40",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-04-UA.sqlite": "ba661f7fe280eda7550fda71748bcef92b34cfeecc7a1d6458eb9320ca167532",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-01-DE.sqlite": "30665500f7fcfffdab3040b8edb5b87a03d7a0f29229e307235174b8c9a4c9c2",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-06-UA.sqlite": "6924e7a868b07be03250adba0f1f9f3a1470f6197f0dd5ae8bd20159c4701c9b",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-02-UA.sqlite": "1a255e83b5bbd33e00d07292273fb919bc8287c36cedda3165d7987fba248f83",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-08-UA.sqlite": "96b58dffc891b179bdb3dff87a27b5d043d23c394a885cea66b829ff9e0853f4",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-03-DE.sqlite": "e08a6052d50ae20a4a563019a588da298a26d05c50e2c4f05957d154573145ba",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-07-PL.sqlite": "e4e7624cec4331fa410473e075c18608b32d191fe425dc8b45c56382ac230513",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-05-DE.sqlite": "f3104892a383c7ef96330c1bbd1d8bdc7ef2a31c91e96c9b48a3443b8d177437",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-00-DE.sqlite": "131d0ce562b199452a572d11b9a6ea6dc7a62585544d3a24c10e988de5c59586",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-01-UA.sqlite": "77b192ebbc5b1db98e8026627e8950b6b0ceed9295dce8c5dea461319cc40462",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-04-PL.sqlite": "2b64741fb7cc9f3a0423635e91c61b28353015f00e5937c85620ff674b7045af",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-08-DE.sqlite": "83ed1ad3ba630f578cd8c3b0d64a4a50d5909500eb36df5464d134feead19837",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-03-UA.sqlite": "3b753dd18f4446f146b59afa1e1fd03abc53b297c52b0425d42d337f1a7e71e6",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-00-PL.sqlite": "3f94b0e773ca95fe14d8d3746d8c5a3d014441f7145a002d83651ee8cb1334af",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-03-PL.sqlite": "4ca373e241ddc96209fcf3beb2594b100a18c029028cc03c587205337c5de5c5",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-09-DE.sqlite": "98a4488269fd848189b08a36f8f4d9adb3889a8e2fa5e74549c5be303807bce9",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-07-UA.sqlite": "5387e9394a98c4838e2c5e049094a77790f3a9b6372771096238cddc170bf591",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-09-PL.sqlite": "e66a88a4082b6ddbab4328a8189032b3b0e9b49a135ac01f2ba9a3ca76ac65bc",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-06-PL.sqlite": "14afdcecf7cca38539a0fdd88931da9b9b8b3c52a6c0c36785301a470266d5d3",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-02-DE.sqlite": "5b72e2eb0a320c59f826587bb2a8a73cf3da43cb4252100228bb738e83f9465c",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-00-UA.sqlite": "1b880e300b87c2a4f35b660f0a36cad58f31a9d5eea68d3771aa20842b7b941d",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-06-DE.sqlite": "a884acdacb6cae42cd643144a48528afe40757e2218f2565e58b96b02256ec8f",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-09-UA.sqlite": "7256f9d132a3299d3c0b032af3bd6ac3ec83fce6cd64ea357b91c126e91a166c",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-08-PL.sqlite": "54510997c7e35f35a094a7ae93d145e9a45b9fcdc945f877c84d1c1400660ad9",
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-02-PL.sqlite": "46f34d7ad9668588cfce15e269c81334ec1e61d618a0d00385d6fb2625dac0b5"
+  }
+}

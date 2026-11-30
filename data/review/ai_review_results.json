@@ -1,0 +1,176 @@
+{
+  "review_type": "ai",
+  "reviewer": "ChatGPT",
+  "source_artifact": "nordlight_review_48.md",
+  "source_sha256": "ff23e4e2c95f9f3f43f422efe283702123726d41765c32ee5457e4fded2c048e",
+  "imported_at": "2026-11-12",
+  "status": "recorded_with_corrections",
+  "full_review_case_ids": [
+    "intent-dev-002",
+    "intent-dev-000",
+    "intent-dev-004",
+    "intent-dev-synthetic-policy_question-0",
+    "intent-dev-synthetic-policy_question-3",
+    "intent-dev-synthetic-policy_question-6",
+    "intent-test-032",
+    "intent-test-030",
+    "intent-test-034",
+    "intent-test-synthetic-policy_question-0",
+    "intent-test-synthetic-policy_question-1",
+    "intent-test-synthetic-policy_question-2",
+    "slot-dev-synthetic-0-UA",
+    "slot-dev-synthetic-0-PL",
+    "slot-dev-synthetic-0-DE",
+    "slot-dev-clinc-804",
+    "slot-dev-synthetic-6-UA",
+    "slot-dev-clinc-842",
+    "slot-test-synthetic-0-UA",
+    "slot-test-synthetic-0-PL",
+    "slot-test-synthetic-0-DE",
+    "slot-test-clinc-260",
+    "slot-test-synthetic-5-UA",
+    "slot-test-hr-60",
+    "qa-dev-00",
+    "qa-dev-03",
+    "qa-dev-06",
+    "qa-dev-29",
+    "qa-dev-20",
+    "qa-dev-25",
+    "qa-test-00",
+    "qa-test-01",
+    "qa-test-02",
+    "qa-test-20",
+    "qa-test-25",
+    "qa-test-19",
+    "leave-dev-00-UA",
+    "leave-dev-02-PL",
+    "leave-dev-05-DE",
+    "leave-dev-04-UA",
+    "leave-dev-07-PL",
+    "leave-dev-09-DE",
+    "leave-test-00-UA",
+    "leave-test-01-PL",
+    "leave-test-02-DE",
+    "leave-test-03-DE",
+    "leave-test-04-UA",
+    "leave-test-05-PL"
+  ],
+  "full_review_count": 48,
+  "targeted_review_case_ids": [
+    "qa-dev-20",
+    "qa-dev-21",
+    "qa-dev-22",
+    "qa-dev-23",
+    "qa-dev-24",
+    "qa-test-20",
+    "qa-test-21",
+    "qa-test-22",
+    "qa-test-23",
+    "qa-test-24"
+  ],
+  "targeted_review_scope": "unsupported_parts annotation only in all 10 partial QA cases; overlaps 2 full-review cases",
+  "corrections": {
+    "qa-dev-20": {
+      "field": "unsupported_parts",
+      "before": [
+        "What is my UA wellness cap, and its exact tax deduction?"
+      ],
+      "after": [
+        "What is the exact tax deduction for the wellness allowance?"
+      ]
+    },
+    "qa-dev-21": {
+      "field": "unsupported_parts",
+      "before": [
+        "What is the PL annual training budget, and which vendors are approved?"
+      ],
+      "after": [
+        "Which training vendors are approved?"
+      ]
+    },
+    "qa-dev-22": {
+      "field": "unsupported_parts",
+      "before": [
+        "Does DE provide a laptop, and who pays for accidental damage?"
+      ],
+      "after": [
+        "Who pays for accidental damage to the company laptop?"
+      ]
+    },
+    "qa-dev-23": {
+      "field": "unsupported_parts",
+      "before": [
+        "What is the UA meal cap, and which UAH exchange rate applies?"
+      ],
+      "after": [
+        "Which UAH exchange rate applies to the meal reimbursement?"
+      ]
+    },
+    "qa-dev-24": {
+      "field": "unsupported_parts",
+      "before": [
+        "When should a PL laptop arrive, and what is the guaranteed replacement shipping time?"
+      ],
+      "after": [
+        "What is the guaranteed replacement shipping time?"
+      ]
+    },
+    "qa-test-20": {
+      "field": "unsupported_parts",
+      "before": [
+        "What is the DE internet allowance and how is it taxed?"
+      ],
+      "after": [
+        "How is the internet allowance taxed?"
+      ]
+    },
+    "qa-test-21": {
+      "field": "unsupported_parts",
+      "before": [
+        "What is my UA annual grant and termination payout amount?"
+      ],
+      "after": [
+        "What is the termination payout amount?"
+      ]
+    },
+    "qa-test-22": {
+      "field": "unsupported_parts",
+      "before": [
+        "What is the PL unpaid cap and its pension contribution impact?"
+      ],
+      "after": [
+        "What is the unpaid leave pension contribution impact?"
+      ]
+    },
+    "qa-test-23": {
+      "field": "unsupported_parts",
+      "before": [
+        "When does DE require a sick certificate and what percentage of salary is paid?"
+      ],
+      "after": [
+        "What percentage of salary is paid during sick leave?"
+      ]
+    },
+    "qa-test-24": {
+      "field": "unsupported_parts",
+      "before": [
+        "Is alcohol covered in UA business meals and how do I appeal a rejected claim?"
+      ],
+      "after": [
+        "How do I appeal a rejected expense claim?"
+      ]
+    }
+  },
+  "human_review": {
+    "status": "not_performed",
+    "reviewer": null,
+    "required": false
+  },
+  "limitations": [
+    "AI may miss errors; its review does not guarantee gold correctness.",
+    "48-case selection is not random or representative; includes repeated country variants and no HR-MultiWOZ intent examples.",
+    "Full review covers 48/240, not all 240. Targeted annotation review covers 10 partial QA cases, with 2 in the 48-case sample.",
+    "The source report describes checks of an archived snapshot; the current local automatic audit is recorded separately.",
+    "No component was evaluated; no Modeling authorization follows from this review."
+  ]
+}

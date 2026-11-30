@@ -1,0 +1,35 @@
+{
+  "N": 30,
+  "N_operational_predictions": 30,
+  "N_valid_gate": 29,
+  "N_API_fallback": 1,
+  "status": "completed",
+  "metrics": {
+    "strict_action_match": 0.7333333333333333,
+    "matches": 22,
+    "operational_confusion": {
+      "N": 30,
+      "TP": 10,
+      "FP": 6,
+      "FN": 0,
+      "TN": 14,
+      "precision": 0.625,
+      "recall": 1.0
+    },
+    "valid_gate_only_confusion": {
+      "N": 29,
+      "TP": 9,
+      "FP": 6,
+      "FN": 0,
+      "TN": 14,
+      "precision": 0.6,
+      "recall": 1.0
+    },
+    "unsupported_unanswerable_recall": {
+      "N_positive": 5,
+      "recall": 1.0
+    }
+  },
+  "target_unanswerable_recall": 0.9,
+  "note": "Operational failclosed fallback explicitly flagged;not a model-quality success. Missing-country negatives excluded from unanswerable-positive target."
+}

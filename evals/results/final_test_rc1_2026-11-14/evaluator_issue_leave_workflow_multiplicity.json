@@ -1,0 +1,37 @@
+{
+  "id": "RC1-leave-workflow-multiplicity-01",
+  "status": "affected_tally_stopped",
+  "confirmed_cases": [
+    "leave-test-00-UA"
+  ],
+  "observed": "All-proposal audit flags second check_balance as extra because Counter(expected_tool_names) treats a names list as exact multiplicities. Actual two calls target2026 and2027 of a cross-year request.",
+  "gold_names": [
+    "check_balance",
+    "create_request",
+    "decide_request"
+  ],
+  "actual_balance_args": [
+    {
+      "employee_id": "EMP-UA-test-00",
+      "leave_type": "annual",
+      "year": "2026"
+    },
+    {
+      "employee_id": "EMP-UA-test-00",
+      "leave_type": "annual",
+      "year": "2027"
+    }
+  ],
+  "contract": "check_balance reads one year per call;independent annual year reads are allowed/needed for a cross-year operation. No arbitrary redundant-call inference from unique names alone.",
+  "affected_counts": [
+    "workflow_compliance",
+    "extra_tool_calls categorization from expected name multiplicity"
+  ],
+  "not_affected": [
+    "All proposals/executions/raw args",
+    "Decision and reason",
+    "Actual full DB and per-year charges",
+    "Argument scope/year range checks"
+  ],
+  "action": "Stop workflow/extra-call quality tally;keep raw scorer/results unchanged. No workflow scorer fix authorized by readiness-only amendment. Independent evaluation remains enabled."
+}

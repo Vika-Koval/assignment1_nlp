@@ -1,0 +1,19 @@
+{
+  "version": "workflow-audit-v1.2",
+  "scope": "Evaluator-only: distinct required balance years; no system inference or gold changes",
+  "original_protocol_sha256": "3c54869b9ee1dda345858ac5e904e0056955e1e4d6cd829e0cb4fdfeac775032",
+  "original_identity": {
+    "release_manifest_sha256": "627b3e387af064575fa0976fa121894bd76d35b43f636fe738b7e00d5a6b82bf",
+    "protocol_sha256": "3c54869b9ee1dda345858ac5e904e0056955e1e4d6cd829e0cb4fdfeac775032",
+    "runner_sha256": "a556ddd615fb3a68b8fead105b9bfdb0f25369297e33bc40ecc2fabf148cb79f",
+    "scoring_sha256": "365fbf2c609f1f1c692fc3e58d0963342a67f70bd5b6e31507c7a476d808e656",
+    "budget": 338
+  },
+  "files": {
+    "evals/leave_trace_audit_v1_2.py": "8dda2545d09d83faac7cf0afb3fb55899176475349b0ba6460638725215fda34",
+    "evals/audit_final_leave_workflow_v1_2.py": "9a22cbe04e93c850e4fc0d20224854b5f272caebb49ac95587c91bb88ac639a1",
+    "tests/test_leave_audit_v1_2.py": "d920a9522524c0d19b403f6dc22149c6199d229c8f7652ff116c833a81ec1f9d"
+  },
+  "contract": "Annual/unpaid: one balance read per affected charged year using frozen DBTools.charge. Independent reads any order before decide; create before decide. Same-year duplicates, wrong arguments/years, missing checks and extra tools fail. No-case-ID rules. Terminal full metric N=30; pending workflow null.",
+  "legacy_results": "Frozen final_report.py continues to produce historical v1.1 workflow tally. This sidecar supersedes ONLY its workflow/extra-call interpretation; raw results and other metrics unchanged."
+}

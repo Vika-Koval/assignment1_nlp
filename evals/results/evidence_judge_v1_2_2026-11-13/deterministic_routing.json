@@ -1,0 +1,12 @@
+{
+  "N": 30,
+  "tp": 8,
+  "fp": 0,
+  "fn": 1,
+  "tn": 21,
+  "action_matches": 28,
+  "action_mismatch_ids": [
+    "qa-dev-23",
+    "qa-dev-24"
+  ]
+}

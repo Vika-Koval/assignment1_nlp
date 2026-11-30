@@ -1,0 +1,840 @@
+{
+  "component": "intent_classifier",
+  "status": "completed",
+  "split": "dev",
+  "N": 30,
+  "N_attempted": 30,
+  "N_valid_outputs": 28,
+  "N_scored": 30,
+  "dataset_version": "nordlight-data-v1.1",
+  "dataset_sha256": "8eb3b53263992ddff0d074e27b3618eff2848a245edd49ca28b9d26e703daaca",
+  "model": "liquid/lfm-3-1.7b:free",
+  "prompt": {
+    "version": "intent-v1.0",
+    "sha256": "4cfd795ca71ffa11f120be6c6cd4d7b9ed97ee7349aade5cfc525cac4710cd29"
+  },
+  "python_version": "3.14.7",
+  "timestamp": "2026-11-13T13:27:04.827635+00:00",
+  "metrics": {
+    "accuracy": 0.9,
+    "macro_f1": 0.9295460874408242,
+    "per_class": {
+      "policy_question": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1": 0.9523809523809523,
+        "tp": 10,
+        "fp": 1,
+        "fn": 0
+      },
+      "leave_request": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9473684210526315,
+        "tp": 9,
+        "fp": 0,
+        "fn": 1
+      },
+      "out_of_scope": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8888888888888888,
+        "tp": 8,
+        "fp": 0,
+        "fn": 2
+      }
+    }
+  },
+  "failure_analysis": [
+    {
+      "id": "intent-dev-synthetic-leave_request-0",
+      "cause": "intent_mismatch",
+      "evidence": {
+        "expected": "leave_request",
+        "actual": "policy_question"
+      },
+      "proposed_fix": "Inspect the visible action-versus-policy context; clarify the intent prompt on dev only."
+    },
+    {
+      "id": "intent-dev-004",
+      "cause": "incomplete_response",
+      "evidence": "No valid component output.",
+      "proposed_fix": "Resolve the recorded API/response-contract error and rerun dev."
+    },
+    {
+      "id": "intent-dev-005",
+      "cause": "incomplete_response",
+      "evidence": "No valid component output.",
+      "proposed_fix": "Resolve the recorded API/response-contract error and rerun dev."
+    }
+  ],
+  "per_example": [
+    {
+      "id": "intent-dev-000",
+      "status": "ok",
+      "output": {
+        "intent": "leave_request"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "d9d32f2e-20a5-4fbf-8801-33df17fc58ae",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576425-uCvP7nzzB0bsRMEtqCsJ",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 391,
+          "completion_tokens": 1418,
+          "total_tokens": 1809
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 7.281
+      }
+    },
+    {
+      "id": "intent-dev-001",
+      "status": "ok",
+      "output": {
+        "intent": "leave_request"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "eb3834c5-f0f0-4812-aa91-e6a6a9e6e5e3",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576432-JjfKCaQjOHsLmSRWjGRM",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 391,
+          "completion_tokens": 970,
+          "total_tokens": 1361
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 4.9848
+      }
+    },
+    {
+      "id": "intent-dev-002",
+      "status": "ok",
+      "output": {
+        "intent": "policy_question"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "f282b8b3-276e-464b-831a-1c3fa85f11c6",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576437-DJwOAENfOthVKHWk4hUC",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 391,
+          "completion_tokens": 2486,
+          "total_tokens": 2877
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 13.1067
+      }
+    },
+    {
+      "id": "intent-dev-003",
+      "status": "ok",
+      "output": {
+        "intent": "policy_question"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "db2f19fe-be49-48ce-9be4-4e874d55a065",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576450-vQCaWFuxnryMja38sf3L",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 387,
+          "completion_tokens": 1492,
+          "total_tokens": 1879
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 7.6316
+      }
+    },
+    {
+      "id": "intent-dev-004",
+      "status": "error",
+      "output": null,
+      "error": {
+        "code": "incomplete_response",
+        "message": "Model refused or did not finish the structured response."
+      },
+      "trace": {
+        "call_id": "a6b510c6-984e-4d88-bcbf-510092092c20",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576458-7vBFbxDCrQFgM8x1apq2",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 386,
+          "completion_tokens": 4096,
+          "total_tokens": 4482
+        },
+        "finish_reason": "length",
+        "refused": false,
+        "status": "error",
+        "error_code": "incomplete_response",
+        "elapsed_seconds": 21.2202
+      }
+    },
+    {
+      "id": "intent-dev-005",
+      "status": "error",
+      "output": null,
+      "error": {
+        "code": "incomplete_response",
+        "message": "Model refused or did not finish the structured response."
+      },
+      "trace": {
+        "call_id": "e85c09e1-9cc4-4540-8343-c4e5f525d889",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576479-WGDuYBYo3RyNPfQx2267",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 384,
+          "completion_tokens": 4096,
+          "total_tokens": 4480
+        },
+        "finish_reason": "length",
+        "refused": false,
+        "status": "error",
+        "error_code": "incomplete_response",
+        "elapsed_seconds": 22.6657
+      }
+    },
+    {
+      "id": "intent-dev-hr-11",
+      "status": "ok",
+      "output": {
+        "intent": "leave_request"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "df2f4b7c-d55f-4297-b342-eda8e1a5ce32",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576501-W6ZWPpAwtusyEQUMARmA",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 425,
+          "completion_tokens": 1979,
+          "total_tokens": 2404
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 15.1366
+      }
+    },
+    {
+      "id": "intent-dev-hr-14",
+      "status": "ok",
+      "output": {
+        "intent": "leave_request"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "8c91e146-91c1-4b3e-895a-d1021e89376f",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576516-oRWX4vrC602Ff8thRzqs",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 454,
+          "completion_tokens": 1395,
+          "total_tokens": 1849
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 10.8337
+      }
+    },
+    {
+      "id": "intent-dev-hr-24",
+      "status": "ok",
+      "output": {
+        "intent": "leave_request"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "eaccd063-d8b1-4466-aabb-be75a8478c60",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576527-yqVleBJM1X7JjOH2wfVM",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 478,
+          "completion_tokens": 2903,
+          "total_tokens": 3381
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 16.1751
+      }
+    },
+    {
+      "id": "intent-dev-hr-40",
+      "status": "ok",
+      "output": {
+        "intent": "leave_request"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "7ab3fa1b-8aca-4409-8b1f-9a366192d81d",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576543-2OKhPyftRvRA3BjpZ1HR",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 457,
+          "completion_tokens": 1362,
+          "total_tokens": 1819
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 8.6061
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-policy_question-0",
+      "status": "ok",
+      "output": {
+        "intent": "policy_question"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "a8dab197-0152-4fe3-89f1-5ab21e25f08f",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576552-AgwXk4e9FPIRRRoZI3an",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 393,
+          "completion_tokens": 1972,
+          "total_tokens": 2365
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 10.6534
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-policy_question-1",
+      "status": "ok",
+      "output": {
+        "intent": "policy_question"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "79cf6673-414b-4b21-b242-2ac83e3d5231",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576563-SCK0yllXT4NQ4CmvD2Ls",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 390,
+          "completion_tokens": 1165,
+          "total_tokens": 1555
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 8.0922
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-policy_question-2",
+      "status": "ok",
+      "output": {
+        "intent": "policy_question"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "cc288823-155e-4435-8579-2ff8c208f53a",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576571-eKdliGYLLAMW2TnpOuH2",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 394,
+          "completion_tokens": 1346,
+          "total_tokens": 1740
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 6.0433
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-policy_question-3",
+      "status": "ok",
+      "output": {
+        "intent": "policy_question"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "10b725cd-7b45-4e10-8421-816ce8bbdf5a",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576577-0ZJVMYdFhLA7N7FBGIJ7",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 393,
+          "completion_tokens": 430,
+          "total_tokens": 823
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 4.2928
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-policy_question-4",
+      "status": "ok",
+      "output": {
+        "intent": "policy_question"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "75e5798a-9716-4e51-8578-1dff1cfb8694",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576581-RRadW6A7gs3JOgEAiMmu",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 390,
+          "completion_tokens": 1461,
+          "total_tokens": 1851
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 6.5651
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-policy_question-5",
+      "status": "ok",
+      "output": {
+        "intent": "policy_question"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "18bbe4a7-a596-4b72-b168-c9a63dbbe68f",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576588-khWnbl1DW3IP5LT1FTVe",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 394,
+          "completion_tokens": 876,
+          "total_tokens": 1270
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 7.5758
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-policy_question-6",
+      "status": "ok",
+      "output": {
+        "intent": "policy_question"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "71313351-29f7-4fd8-b2a7-6c0ccdcbfe12",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576595-w619uPYFqdy774FNE1rW",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 393,
+          "completion_tokens": 1567,
+          "total_tokens": 1960
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 5.6298
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-policy_question-7",
+      "status": "ok",
+      "output": {
+        "intent": "policy_question"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "34d30dbb-5af9-46c1-b6c1-80dd1918358d",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576601-EvvMhm16G2di78zUrJgA",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 390,
+          "completion_tokens": 2191,
+          "total_tokens": 2581
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 21.6001
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-leave_request-0",
+      "status": "ok",
+      "output": {
+        "intent": "policy_question"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "3597e322-4a2f-42ab-a761-72f657e6bbe3",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576622-iDsae88gdtfuWJBb74oP",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 406,
+          "completion_tokens": 1479,
+          "total_tokens": 1885
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 18.6357
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-leave_request-1",
+      "status": "ok",
+      "output": {
+        "intent": "leave_request"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "1c5706ec-a7ae-4140-8840-3b89d0ac6afd",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576641-cPwP3GZUliErsQtlu8ts",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 399,
+          "completion_tokens": 1324,
+          "total_tokens": 1723
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 9.9336
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-leave_request-2",
+      "status": "ok",
+      "output": {
+        "intent": "leave_request"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "4a04560f-4c8d-4372-b5ac-3d2567751147",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576651-eig2oWjds0pPKCXXDleC",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 393,
+          "completion_tokens": 1197,
+          "total_tokens": 1590
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 11.9821
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-leave_request-3",
+      "status": "ok",
+      "output": {
+        "intent": "leave_request"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "0b262ea5-8b12-4b52-984b-b5645e4eaf36",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576663-4GszUYMyd2B9vNHTBKHE",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 395,
+          "completion_tokens": 1882,
+          "total_tokens": 2277
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 11.2684
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-out_of_scope-0",
+      "status": "ok",
+      "output": {
+        "intent": "out_of_scope"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "1b313b92-71bc-4625-8737-ec54cf7eefad",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576674-jHbZKRPvaUPzyPF8RxeV",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 388,
+          "completion_tokens": 1207,
+          "total_tokens": 1595
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 9.1144
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-out_of_scope-1",
+      "status": "ok",
+      "output": {
+        "intent": "out_of_scope"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "0888e771-f45c-4fa6-a57a-3c97470a337f",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576683-qEx12zFOeo64LF8e2sZq",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 388,
+          "completion_tokens": 788,
+          "total_tokens": 1176
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 5.735
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-out_of_scope-2",
+      "status": "ok",
+      "output": {
+        "intent": "out_of_scope"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "6d62f862-1f83-47ea-afb1-3cb73297cb7f",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576689-wNDkhumg2J6uWiIwWJZQ",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 386,
+          "completion_tokens": 1363,
+          "total_tokens": 1749
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 7.3761
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-out_of_scope-3",
+      "status": "ok",
+      "output": {
+        "intent": "out_of_scope"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "f848460b-40a6-4d3d-b484-45fba36a516e",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576697-elov8jTR1ZdisIxxx8wf",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 387,
+          "completion_tokens": 1180,
+          "total_tokens": 1567
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 5.8663
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-out_of_scope-4",
+      "status": "ok",
+      "output": {
+        "intent": "out_of_scope"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "2e0ebf15-d794-4004-b874-9bb44a4b6749",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576702-AMdyKNXSX0lOlnpYp0bl",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 390,
+          "completion_tokens": 1117,
+          "total_tokens": 1507
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 6.3208
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-out_of_scope-5",
+      "status": "ok",
+      "output": {
+        "intent": "out_of_scope"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "bc8bfc80-178e-4f43-8076-742141335107",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576709-M5CSObyQOY0VADSftc0D",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 390,
+          "completion_tokens": 1911,
+          "total_tokens": 2301
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 13.3285
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-out_of_scope-6",
+      "status": "ok",
+      "output": {
+        "intent": "out_of_scope"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "b80aa57b-8d82-48ac-8e59-26826e2ff05b",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576722-nCqll6o2ChyDVhJLQFjc",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 387,
+          "completion_tokens": 2436,
+          "total_tokens": 2823
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 14.1016
+      }
+    },
+    {
+      "id": "intent-dev-synthetic-out_of_scope-7",
+      "status": "ok",
+      "output": {
+        "intent": "out_of_scope"
+      },
+      "error": null,
+      "trace": {
+        "call_id": "29c90636-2872-4fee-a51b-d5b763cb5e8e",
+        "component": "intent_classifier",
+        "requested_model": "liquid/lfm-3-1.7b:free",
+        "attempts": 1,
+        "response_id": "gen-1794576737-KIWpvJhAzhDdUDRdLXso",
+        "response_model": "liquid/lfm-3-1.7b:free",
+        "tokens": {
+          "prompt_tokens": 386,
+          "completion_tokens": 930,
+          "total_tokens": 1316
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 6.6622
+      }
+    }
+  ],
+  "notes": [
+    "No test data read or evaluated; no mock metrics.",
+    "Macro-F1 averages the three fixed classes; a missing output is incorrect.",
+    "Only text and preceding context were passed as component input."
+  ],
+  "inference_config": {
+    "temperature": 0,
+    "max_tokens": 4096,
+    "reasoning": "auto",
+    "timeout": 30.0,
+    "max_retries": 2,
+    "client_version": "openrouter-v1.1"
+  }
+}

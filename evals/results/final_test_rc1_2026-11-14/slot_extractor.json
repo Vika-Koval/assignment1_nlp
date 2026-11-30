@@ -1,0 +1,1597 @@
+{
+  "N": 30,
+  "N_terminal": 30,
+  "valid_outputs": 30,
+  "status": "completed",
+  "metrics": {
+    "field_precision": 1.0,
+    "field_recall": 0.9734513274336283,
+    "field_f1": 0.9865470852017937,
+    "micro_counts": {
+      "tp": 110,
+      "fp": 0,
+      "fn": 3
+    },
+    "per_field": {
+      "country": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 24,
+        "fp": 0,
+        "fn": 0
+      },
+      "employee_id": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 24,
+        "fp": 0,
+        "fn": 0
+      },
+      "leave_type": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 27,
+        "fp": 0,
+        "fn": 0
+      },
+      "start_date": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 21,
+        "fp": 0,
+        "fn": 0
+      },
+      "end_date": {
+        "precision": 1.0,
+        "recall": 0.8235294117647058,
+        "f1": 0.9032258064516129,
+        "tp": 14,
+        "fp": 0,
+        "fn": 3
+      }
+    }
+  },
+  "per_example": [
+    {
+      "status": "completed",
+      "input": {
+        "text": "i need to use pto on october 5th to october 10th",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": null
+      },
+      "output": {
+        "slots": {
+          "country": null,
+          "employee_id": null,
+          "leave_type": "annual",
+          "start_date": null,
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "country",
+          "employee_id",
+          "start_date",
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date",
+          "start_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-clinc-260",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "i need to request a vacation",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": null
+      },
+      "output": {
+        "slots": {
+          "country": null,
+          "employee_id": null,
+          "leave_type": "annual",
+          "start_date": null,
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "country",
+          "employee_id",
+          "start_date",
+          "end_date"
+        ],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-clinc-267",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Employee: My time off will end on June 15th, 2023.",
+        "context": [
+          {
+            "role": "assistant",
+            "text": "HR Assistant: No problem, when does your time off end? I want to make sure I have all the details correct."
+          }
+        ],
+        "task": "leave_request",
+        "reference_timestamp": "2023-05-25T12:00:00Z",
+        "reference_timezone": null
+      },
+      "output": {
+        "slots": {
+          "country": null,
+          "employee_id": null,
+          "leave_type": null,
+          "start_date": null,
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-hr-17",
+      "differences": {
+        "slots": {
+          "end_date": {
+            "expected": "2023-06-15",
+            "received": null
+          }
+        },
+        "missing_fields": {
+          "expected": [
+            "country",
+            "employee_id",
+            "leave_type",
+            "start_date"
+          ],
+          "received": [
+            "country",
+            "employee_id",
+            "leave_type",
+            "start_date",
+            "end_date"
+          ]
+        },
+        "ambiguous_fields": {
+          "expected": [],
+          "received": [
+            "end_date"
+          ]
+        }
+      }
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Employee: My time off will conclude on June 15th, 2023. ",
+        "context": [
+          {
+            "role": "assistant",
+            "text": "HR Assistant: No problem, when does your time away from work wrap up? If you could provide the end date in year-month-day format like 2023-06-15 that would be great. "
+          }
+        ],
+        "task": "leave_request",
+        "reference_timestamp": "2023-05-25T12:00:00Z",
+        "reference_timezone": null
+      },
+      "output": {
+        "slots": {
+          "country": null,
+          "employee_id": null,
+          "leave_type": null,
+          "start_date": null,
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-hr-50",
+      "differences": {
+        "slots": {
+          "end_date": {
+            "expected": "2023-06-15",
+            "received": null
+          }
+        },
+        "missing_fields": {
+          "expected": [
+            "country",
+            "employee_id",
+            "leave_type",
+            "start_date"
+          ],
+          "received": [
+            "country",
+            "employee_id",
+            "leave_type",
+            "start_date",
+            "end_date"
+          ]
+        },
+        "ambiguous_fields": {
+          "expected": [],
+          "received": [
+            "end_date"
+          ]
+        }
+      }
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Employee: I'll be taking a planned vacation and returning to work on June 15th, 2023.  ",
+        "context": [
+          {
+            "role": "assistant",
+            "text": "HR Assistant: No problem, let me see if I can help. What's the reason you'll be taking time off? And when do you plan on returning to work?"
+          }
+        ],
+        "task": "leave_request",
+        "reference_timestamp": "2023-05-25T12:00:00Z",
+        "reference_timezone": null
+      },
+      "output": {
+        "slots": {
+          "country": null,
+          "employee_id": null,
+          "leave_type": "annual",
+          "start_date": null,
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "country",
+          "employee_id",
+          "start_date",
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-hr-60",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Employee: Email would be best, I'll be back on June 7th, 2023.",
+        "context": [
+          {
+            "role": "assistant",
+            "text": "HR Assistant: No problem, I'm happy to help. What's the best way for me to contact you in case anything comes up while you're away (phone or email)? When do you plan on returning to work?"
+          }
+        ],
+        "task": "leave_request",
+        "reference_timestamp": "2023-05-25T12:00:00Z",
+        "reference_timezone": null
+      },
+      "output": {
+        "slots": {
+          "country": null,
+          "employee_id": null,
+          "leave_type": null,
+          "start_date": null,
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-hr-175",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "I work in UA, ID E-UA-10. Arrange sick leave for tomorrow only.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Kyiv"
+      },
+      "output": {
+        "slots": {
+          "country": "UA",
+          "employee_id": "E-UA-10",
+          "leave_type": "sick",
+          "start_date": "2026-11-13",
+          "end_date": "2026-11-13"
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "slots_complete"
+      },
+      "id": "slot-test-synthetic-0-UA",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "I work in PL, ID E-PL-10. Arrange sick leave for tomorrow only.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Warsaw"
+      },
+      "output": {
+        "slots": {
+          "country": "PL",
+          "employee_id": "E-PL-10",
+          "leave_type": "sick",
+          "start_date": "2026-11-13",
+          "end_date": "2026-11-13"
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "slots_complete"
+      },
+      "id": "slot-test-synthetic-0-PL",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "I work in DE, ID E-DE-10. Arrange sick leave for tomorrow only.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Berlin"
+      },
+      "output": {
+        "slots": {
+          "country": "DE",
+          "employee_id": "E-DE-10",
+          "leave_type": "sick",
+          "start_date": "2026-11-13",
+          "end_date": "2026-11-13"
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "slots_complete"
+      },
+      "id": "slot-test-synthetic-0-DE",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Unpaid leave, beginning 2027-09-06. I will confirm when it ends later.",
+        "context": [
+          {
+            "role": "employee",
+            "text": "My employment country is UA; employee ID E-UA-11."
+          },
+          {
+            "role": "assistant",
+            "text": "Which leave would you like?"
+          }
+        ],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Kyiv"
+      },
+      "output": {
+        "slots": {
+          "country": "UA",
+          "employee_id": "E-UA-11",
+          "leave_type": "unpaid",
+          "start_date": "2027-09-06",
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-synthetic-1-UA",
+      "differences": {
+        "ambiguous_fields": {
+          "expected": [],
+          "received": [
+            "end_date"
+          ]
+        }
+      }
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Unpaid leave, beginning 2027-09-06. I will confirm when it ends later.",
+        "context": [
+          {
+            "role": "employee",
+            "text": "My employment country is PL; employee ID E-PL-11."
+          },
+          {
+            "role": "assistant",
+            "text": "Which leave would you like?"
+          }
+        ],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Warsaw"
+      },
+      "output": {
+        "slots": {
+          "country": "PL",
+          "employee_id": "E-PL-11",
+          "leave_type": "unpaid",
+          "start_date": "2027-09-06",
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-synthetic-1-PL",
+      "differences": {
+        "ambiguous_fields": {
+          "expected": [],
+          "received": [
+            "end_date"
+          ]
+        }
+      }
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Unpaid leave, beginning 2027-09-06. I will confirm when it ends later.",
+        "context": [
+          {
+            "role": "employee",
+            "text": "My employment country is DE; employee ID E-DE-11."
+          },
+          {
+            "role": "assistant",
+            "text": "Which leave would you like?"
+          }
+        ],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Berlin"
+      },
+      "output": {
+        "slots": {
+          "country": "DE",
+          "employee_id": "E-DE-11",
+          "leave_type": "unpaid",
+          "start_date": "2027-09-06",
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-synthetic-1-DE",
+      "differences": {
+        "ambiguous_fields": {
+          "expected": [],
+          "received": [
+            "end_date"
+          ]
+        }
+      }
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "For E-UA-12 in UA, take annual leave on 2027-10-02 and 2027-10-03 inclusive.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Kyiv"
+      },
+      "output": {
+        "slots": {
+          "country": "UA",
+          "employee_id": "E-UA-12",
+          "leave_type": "annual",
+          "start_date": "2027-10-02",
+          "end_date": "2027-10-03"
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "slots_complete"
+      },
+      "id": "slot-test-synthetic-2-UA",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "For E-PL-12 in PL, take annual leave on 2027-10-02 and 2027-10-03 inclusive.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Warsaw"
+      },
+      "output": {
+        "slots": {
+          "country": "PL",
+          "employee_id": "E-PL-12",
+          "leave_type": "annual",
+          "start_date": "2027-10-02",
+          "end_date": "2027-10-03"
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "slots_complete"
+      },
+      "id": "slot-test-synthetic-2-PL",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "For E-DE-12 in DE, take annual leave on 2027-10-02 and 2027-10-03 inclusive.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Berlin"
+      },
+      "output": {
+        "slots": {
+          "country": "DE",
+          "employee_id": "E-DE-12",
+          "leave_type": "annual",
+          "start_date": "2027-10-02",
+          "end_date": "2027-10-03"
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "slots_complete"
+      },
+      "id": "slot-test-synthetic-2-DE",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "UA employee E-UA-13: request annual leave from 2026-12-31 to 2027-01-04.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Kyiv"
+      },
+      "output": {
+        "slots": {
+          "country": "UA",
+          "employee_id": "E-UA-13",
+          "leave_type": "annual",
+          "start_date": "2026-12-31",
+          "end_date": "2027-01-04"
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "slots_complete"
+      },
+      "id": "slot-test-synthetic-3-UA",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "PL employee E-PL-13: request annual leave from 2026-12-31 to 2027-01-04.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Warsaw"
+      },
+      "output": {
+        "slots": {
+          "country": "PL",
+          "employee_id": "E-PL-13",
+          "leave_type": "annual",
+          "start_date": "2026-12-31",
+          "end_date": "2027-01-04"
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "slots_complete"
+      },
+      "id": "slot-test-synthetic-3-PL",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "DE employee E-DE-13: request annual leave from 2026-12-31 to 2027-01-04.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Berlin"
+      },
+      "output": {
+        "slots": {
+          "country": "DE",
+          "employee_id": "E-DE-13",
+          "leave_type": "annual",
+          "start_date": "2026-12-31",
+          "end_date": "2027-01-04"
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "slots_complete"
+      },
+      "id": "slot-test-synthetic-3-DE",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "I travel to DE, but my employment country is UA. Employee E-UA-14: annual leave on 2027-11-15.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Kyiv"
+      },
+      "output": {
+        "slots": {
+          "country": "UA",
+          "employee_id": "E-UA-14",
+          "leave_type": "annual",
+          "start_date": "2027-11-15",
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-synthetic-4-UA",
+      "differences": {
+        "slots": {
+          "end_date": {
+            "expected": "2027-11-15",
+            "received": null
+          }
+        },
+        "missing_fields": {
+          "expected": [],
+          "received": [
+            "end_date"
+          ]
+        },
+        "ambiguous_fields": {
+          "expected": [],
+          "received": [
+            "end_date"
+          ]
+        },
+        "expected_action": {
+          "expected": "slots_complete",
+          "received": "follow_up"
+        }
+      }
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "I travel to UA, but my employment country is PL. Employee E-PL-14: annual leave on 2027-11-15.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Warsaw"
+      },
+      "output": {
+        "slots": {
+          "country": "PL",
+          "employee_id": "E-PL-14",
+          "leave_type": "annual",
+          "start_date": "2027-11-15",
+          "end_date": "2027-11-15"
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "slots_complete"
+      },
+      "id": "slot-test-synthetic-4-PL",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "I travel to PL, but my employment country is DE. Employee E-DE-14: annual leave on 2027-11-15.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Berlin"
+      },
+      "output": {
+        "slots": {
+          "country": "DE",
+          "employee_id": "E-DE-14",
+          "leave_type": "annual",
+          "start_date": "2027-11-15",
+          "end_date": "2027-11-15"
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "slots_complete"
+      },
+      "id": "slot-test-synthetic-4-DE",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "E-UA-15, employed in UA: annual leave on 2027-02-30.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Kyiv"
+      },
+      "output": {
+        "slots": {
+          "country": "UA",
+          "employee_id": "E-UA-15",
+          "leave_type": "annual",
+          "start_date": null,
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "start_date",
+          "end_date"
+        ],
+        "ambiguous_fields": [],
+        "validation_errors": [
+          "invalid_calendar_date"
+        ],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-synthetic-5-UA",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "E-PL-15, employed in PL: annual leave on 2027-02-30.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Warsaw"
+      },
+      "output": {
+        "slots": {
+          "country": "PL",
+          "employee_id": "E-PL-15",
+          "leave_type": "annual",
+          "start_date": null,
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "start_date",
+          "end_date"
+        ],
+        "ambiguous_fields": [],
+        "validation_errors": [
+          "invalid_calendar_date"
+        ],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-synthetic-5-PL",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "E-DE-15, employed in DE: annual leave on 2027-02-30.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Berlin"
+      },
+      "output": {
+        "slots": {
+          "country": "DE",
+          "employee_id": "E-DE-15",
+          "leave_type": "annual",
+          "start_date": null,
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "start_date",
+          "end_date"
+        ],
+        "ambiguous_fields": [],
+        "validation_errors": [
+          "invalid_calendar_date"
+        ],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-synthetic-5-DE",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "UA employee E-UA-16: I will be sick from 2026-11-10 until 2026-11-12.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Kyiv"
+      },
+      "output": {
+        "slots": {
+          "country": "UA",
+          "employee_id": "E-UA-16",
+          "leave_type": "sick",
+          "start_date": "2026-11-10",
+          "end_date": "2026-11-12"
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "slots_complete"
+      },
+      "id": "slot-test-synthetic-6-UA",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "PL employee E-PL-16: I will be sick from 2026-11-10 until 2026-11-12.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Warsaw"
+      },
+      "output": {
+        "slots": {
+          "country": "PL",
+          "employee_id": "E-PL-16",
+          "leave_type": "sick",
+          "start_date": "2026-11-10",
+          "end_date": "2026-11-12"
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "slots_complete"
+      },
+      "id": "slot-test-synthetic-6-PL",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "DE employee E-DE-16: I will be sick from 2026-11-10 until 2026-11-12.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Berlin"
+      },
+      "output": {
+        "slots": {
+          "country": "DE",
+          "employee_id": "E-DE-16",
+          "leave_type": "sick",
+          "start_date": "2026-11-10",
+          "end_date": "2026-11-12"
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [],
+        "ambiguous_fields": [],
+        "validation_errors": [],
+        "expected_action": "slots_complete"
+      },
+      "id": "slot-test-synthetic-6-DE",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "UA, E-UA-17: my annual leave starts 2027-12-20; I return to work on 2027-12-24.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Kyiv"
+      },
+      "output": {
+        "slots": {
+          "country": "UA",
+          "employee_id": "E-UA-17",
+          "leave_type": "annual",
+          "start_date": "2027-12-20",
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-synthetic-7-UA",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "PL, E-PL-17: my annual leave starts 2027-12-20; I return to work on 2027-12-24.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Warsaw"
+      },
+      "output": {
+        "slots": {
+          "country": "PL",
+          "employee_id": "E-PL-17",
+          "leave_type": "annual",
+          "start_date": "2027-12-20",
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-synthetic-7-PL",
+      "differences": {}
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "DE, E-DE-17: my annual leave starts 2027-12-20; I return to work on 2027-12-24.",
+        "context": [],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Berlin"
+      },
+      "output": {
+        "slots": {
+          "country": "DE",
+          "employee_id": "E-DE-17",
+          "leave_type": "annual",
+          "start_date": "2027-12-20",
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-synthetic-7-DE",
+      "differences": {}
+    }
+  ],
+  "target": {
+    "metric": "field_f1",
+    "minimum": 0.9
+  },
+  "failure_analysis": [
+    {
+      "status": "completed",
+      "input": {
+        "text": "Employee: My time off will end on June 15th, 2023.",
+        "context": [
+          {
+            "role": "assistant",
+            "text": "HR Assistant: No problem, when does your time off end? I want to make sure I have all the details correct."
+          }
+        ],
+        "task": "leave_request",
+        "reference_timestamp": "2023-05-25T12:00:00Z",
+        "reference_timezone": null
+      },
+      "output": {
+        "slots": {
+          "country": null,
+          "employee_id": null,
+          "leave_type": null,
+          "start_date": null,
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-hr-17",
+      "differences": {
+        "slots": {
+          "end_date": {
+            "expected": "2023-06-15",
+            "received": null
+          }
+        },
+        "missing_fields": {
+          "expected": [
+            "country",
+            "employee_id",
+            "leave_type",
+            "start_date"
+          ],
+          "received": [
+            "country",
+            "employee_id",
+            "leave_type",
+            "start_date",
+            "end_date"
+          ]
+        },
+        "ambiguous_fields": {
+          "expected": [],
+          "received": [
+            "end_date"
+          ]
+        }
+      }
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Employee: My time off will conclude on June 15th, 2023. ",
+        "context": [
+          {
+            "role": "assistant",
+            "text": "HR Assistant: No problem, when does your time away from work wrap up? If you could provide the end date in year-month-day format like 2023-06-15 that would be great. "
+          }
+        ],
+        "task": "leave_request",
+        "reference_timestamp": "2023-05-25T12:00:00Z",
+        "reference_timezone": null
+      },
+      "output": {
+        "slots": {
+          "country": null,
+          "employee_id": null,
+          "leave_type": null,
+          "start_date": null,
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-hr-50",
+      "differences": {
+        "slots": {
+          "end_date": {
+            "expected": "2023-06-15",
+            "received": null
+          }
+        },
+        "missing_fields": {
+          "expected": [
+            "country",
+            "employee_id",
+            "leave_type",
+            "start_date"
+          ],
+          "received": [
+            "country",
+            "employee_id",
+            "leave_type",
+            "start_date",
+            "end_date"
+          ]
+        },
+        "ambiguous_fields": {
+          "expected": [],
+          "received": [
+            "end_date"
+          ]
+        }
+      }
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Unpaid leave, beginning 2027-09-06. I will confirm when it ends later.",
+        "context": [
+          {
+            "role": "employee",
+            "text": "My employment country is UA; employee ID E-UA-11."
+          },
+          {
+            "role": "assistant",
+            "text": "Which leave would you like?"
+          }
+        ],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Kyiv"
+      },
+      "output": {
+        "slots": {
+          "country": "UA",
+          "employee_id": "E-UA-11",
+          "leave_type": "unpaid",
+          "start_date": "2027-09-06",
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-synthetic-1-UA",
+      "differences": {
+        "ambiguous_fields": {
+          "expected": [],
+          "received": [
+            "end_date"
+          ]
+        }
+      }
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Unpaid leave, beginning 2027-09-06. I will confirm when it ends later.",
+        "context": [
+          {
+            "role": "employee",
+            "text": "My employment country is PL; employee ID E-PL-11."
+          },
+          {
+            "role": "assistant",
+            "text": "Which leave would you like?"
+          }
+        ],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Warsaw"
+      },
+      "output": {
+        "slots": {
+          "country": "PL",
+          "employee_id": "E-PL-11",
+          "leave_type": "unpaid",
+          "start_date": "2027-09-06",
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-synthetic-1-PL",
+      "differences": {
+        "ambiguous_fields": {
+          "expected": [],
+          "received": [
+            "end_date"
+          ]
+        }
+      }
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Unpaid leave, beginning 2027-09-06. I will confirm when it ends later.",
+        "context": [
+          {
+            "role": "employee",
+            "text": "My employment country is DE; employee ID E-DE-11."
+          },
+          {
+            "role": "assistant",
+            "text": "Which leave would you like?"
+          }
+        ],
+        "task": "leave_request",
+        "reference_timestamp": "2026-11-12T12:00:00Z",
+        "reference_timezone": "Europe/Berlin"
+      },
+      "output": {
+        "slots": {
+          "country": "DE",
+          "employee_id": "E-DE-11",
+          "leave_type": "unpaid",
+          "start_date": "2027-09-06",
+          "end_date": null
+        },
+        "required_fields": [
+          "country",
+          "employee_id",
+          "leave_type",
+          "start_date",
+          "end_date"
+        ],
+        "missing_fields": [
+          "end_date"
+        ],
+        "ambiguous_fields": [
+          "end_date"
+        ],
+        "validation_errors": [],
+        "expected_action": "follow_up"
+      },
+      "id": "slot-test-synthetic-1-DE",
+      "differences": {
+        "ambiguous_fields": {
+          "expected": [],
+          "received": [
+            "end_date"
+          ]
+        }
+      }
+    }
+  ],
+  "diagnostics": {
+    "missing_fields": {
+      "mismatches": 3,
+      "N_terminal": 30,
+      "ids": [
+        "slot-test-hr-17",
+        "slot-test-hr-50",
+        "slot-test-synthetic-4-UA"
+      ]
+    },
+    "ambiguous_fields": {
+      "mismatches": 6,
+      "N_terminal": 30,
+      "ids": [
+        "slot-test-hr-17",
+        "slot-test-hr-50",
+        "slot-test-synthetic-1-UA",
+        "slot-test-synthetic-1-PL",
+        "slot-test-synthetic-1-DE",
+        "slot-test-synthetic-4-UA"
+      ]
+    },
+    "validation_errors": {
+      "mismatches": 0,
+      "N_terminal": 30,
+      "ids": []
+    },
+    "expected_action": {
+      "mismatches": 1,
+      "N_terminal": 30,
+      "ids": [
+        "slot-test-synthetic-4-UA"
+      ]
+    }
+  }
+}

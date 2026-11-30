@@ -1,0 +1,6 @@
+openai
+streamlit
+rank-bm25
+sentence-transformers
+python-dotenv
+pytest

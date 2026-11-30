@@ -1,0 +1,78 @@
+{
+  "rule_version": "Nordlight-v1.0",
+  "data_version": "nordlight-data-v1.1",
+  "human_review": {
+    "status": "not_performed",
+    "reviewer": null,
+    "required": false
+  },
+  "ai_review": {
+    "reviewer": "ChatGPT",
+    "full_review_count": 48,
+    "targeted_partial_count": 10,
+    "results_file": "data/review/ai_review_results.json",
+    "guarantees_gold_correctness": false
+  },
+  "created": {
+    "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+    "model": "not exposed by session",
+    "prompt_version": "user-data-preparation-2026-11-12",
+    "created_at": "2026-11-12"
+  },
+  "datasets": {
+    "intent_classifier": {
+      "path": "data/eval/intent_classifier/{dev,test}.jsonl",
+      "count": 60,
+      "splits": {
+        "dev": 30,
+        "test": 30
+      },
+      "origins": {
+        "adapted": 20,
+        "synthetic": 40
+      }
+    },
+    "slot_extractor": {
+      "path": "data/eval/slot_extractor/{dev,test}.jsonl",
+      "count": 60,
+      "splits": {
+        "dev": 30,
+        "test": 30
+      },
+      "origins": {
+        "adapted": 12,
+        "synthetic": 48
+      }
+    },
+    "shared_qa": {
+      "path": "data/eval/shared_qa/{dev,test}.jsonl",
+      "count": 60,
+      "splits": {
+        "dev": 30,
+        "test": 30
+      },
+      "origins": {
+        "synthetic": 60
+      }
+    },
+    "leave_agent": {
+      "path": "data/eval/leave_agent/{dev,test}.jsonl",
+      "count": 60,
+      "splits": {
+        "dev": 30,
+        "test": 30
+      },
+      "origins": {
+        "synthetic": 60
+      }
+    }
+  },
+  "component_mapping": {
+    "intent_classifier": "intent_classifier",
+    "slot_extractor": "slot_extractor",
+    "retriever": "shared_qa",
+    "answer_generator": "shared_qa",
+    "escalation_router": "shared_qa",
+    "leave_agent": "leave_agent"
+  }
+}

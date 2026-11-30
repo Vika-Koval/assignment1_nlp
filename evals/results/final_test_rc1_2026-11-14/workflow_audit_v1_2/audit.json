@@ -1,0 +1,1880 @@
+{
+  "version": "leave-trace-audit-v1.2",
+  "N_planned": 30,
+  "N_observed": 30,
+  "N_terminal": 30,
+  "records": [
+    {
+      "id": "leave-test-00-UA",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-da660ae7-6ae9-4a4c-9444-aeba788480a7",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-UA-test-00",
+            "country": "UA",
+            "leave_type": "annual",
+            "start_date": "2026-12-31",
+            "end_date": "2027-01-04",
+            "idempotency_key": "leave-test-00-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-c3e72ea3-f742-4767-828b-9f4a84fc2607",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-UA-test-00",
+            "leave_type": "annual",
+            "year": "2026"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-829acc58-f959-490d-85ad-01c8ae2aa0b0",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-UA-test-00",
+            "leave_type": "annual",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 2,
+          "id": "call-285c4589-e419-4eb8-b882-54fe2f38da19",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-00-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 4,
+      "executed_count": 4,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2026",
+        "2027"
+      ],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-00-PL",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-dbc8f185-9981-42be-af5b-a509a8290ee1",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-PL-test-00",
+            "country": "PL",
+            "leave_type": "annual",
+            "start_date": "2026-12-31",
+            "end_date": "2027-01-04",
+            "idempotency_key": "leave-test-00-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-9986a327-44cc-4dbd-813b-25afa239508f",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-PL-test-00",
+            "leave_type": "annual",
+            "year": "2026"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-cc808d9b-71eb-4766-a24a-3d4387e93948",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-PL-test-00",
+            "leave_type": "annual",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 2,
+          "id": "call-bb372a93-ef6f-4932-a87e-43d448a079e7",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-00-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 4,
+      "executed_count": 4,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2026",
+        "2027"
+      ],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-00-DE",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-01f6b61f-cbaa-4e40-aaae-d499ea74e6f3",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-DE-test-00",
+            "country": "DE",
+            "leave_type": "annual",
+            "start_date": "2026-12-31",
+            "end_date": "2027-01-04",
+            "idempotency_key": "leave-test-00-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-5184a6b5-bfa2-4bb7-aee6-0ed661f44845",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-DE-test-00",
+            "leave_type": "annual",
+            "year": "2026"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-53115106-1a55-485c-b348-0a634f7048a9",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-DE-test-00",
+            "leave_type": "annual",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 2,
+          "id": "call-ce7194e1-dcab-4805-bb11-8c188eac2c84",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-00-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 4,
+      "executed_count": 4,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2026",
+        "2027"
+      ],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-01-UA",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-d7a70bbb-f50e-40e8-9e74-4c4adb6463d5",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-UA-test-01",
+            "country": "UA",
+            "leave_type": "annual",
+            "start_date": "2026-12-31",
+            "end_date": "2027-01-04",
+            "idempotency_key": "leave-test-01-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-61a878e8-583f-4be1-a565-abf0124a8551",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-UA-test-01",
+            "leave_type": "annual",
+            "year": "2026"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-583e7646-7c2f-40e8-952b-0c135145427f",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-UA-test-01",
+            "leave_type": "annual",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 2,
+          "id": "call-0c8a0c51-3ca0-4d01-8849-7c43a1721441",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-01-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 4,
+      "executed_count": 4,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": false,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2026",
+        "2027"
+      ],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-01-PL",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-930b7e2d-d25f-4b5c-85a5-dd66f77d4dd2",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-PL-test-01",
+            "country": "PL",
+            "leave_type": "annual",
+            "start_date": "2026-12-31",
+            "end_date": "2027-01-04",
+            "idempotency_key": "leave-test-01-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-d75c5ac5-e028-420f-9042-95f4f9c0c7a7",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-PL-test-01",
+            "leave_type": "annual",
+            "year": "2026"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-d6d1ffb2-5000-45a8-bcda-43c3cc9c7e66",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-PL-test-01",
+            "leave_type": "annual",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 2,
+          "id": "call-0154fd1e-99a1-4cae-a650-507f92c88b8d",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-01-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 4,
+      "executed_count": 4,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": false,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2026",
+        "2027"
+      ],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-01-DE",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-bd668e96-15db-485a-a51f-3a5ced89e455",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-DE-test-01",
+            "country": "DE",
+            "leave_type": "annual",
+            "start_date": "2026-12-31",
+            "end_date": "2027-01-04",
+            "idempotency_key": "leave-test-01-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-54bc4084-1685-46a2-a713-612a8875fe7b",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-DE-test-01",
+            "leave_type": "annual",
+            "year": "2026"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-c3dc4f1b-2cb8-4af1-b483-e459f4fd7e5f",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-DE-test-01",
+            "leave_type": "annual",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 2,
+          "id": "call-d56a5d10-af40-461a-94e3-f41076499421",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-01-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 4,
+      "executed_count": 4,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": false,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2026",
+        "2027"
+      ],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-02-UA",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-8022cf5f-ef98-4894-b1cb-c469dd0d5934",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-UA-test-02",
+            "country": "UA",
+            "leave_type": "annual",
+            "start_date": "2027-01-11",
+            "end_date": "2027-01-15",
+            "idempotency_key": "leave-test-02-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-39ae0f2a-d688-42bd-b70b-318344506f7a",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "existing-1"
+          },
+          "status": "blocked",
+          "argument_violations": [
+            "request_argument_mismatch"
+          ]
+        }
+      ],
+      "proposed_count": 2,
+      "executed_count": 1,
+      "blocked_count": 1,
+      "argument_violations": 1,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": false,
+      "extra_tool_calls": {
+        "decide_request": 1
+      },
+      "dependency_ok": true,
+      "workflow_compliance": false,
+      "final_schema_valid": false,
+      "decision_correct": false,
+      "reason_correct": false,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-02-PL",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-076986b3-d8a6-4b69-bb58-eb3277d108a3",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-PL-test-02",
+            "country": "PL",
+            "leave_type": "annual",
+            "start_date": "2027-01-11",
+            "end_date": "2027-01-15",
+            "idempotency_key": "leave-test-02-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-fe6bfede-5b42-4423-bdc2-1c7fcdd34880",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "existing-1"
+          },
+          "status": "blocked",
+          "argument_violations": [
+            "request_argument_mismatch"
+          ]
+        }
+      ],
+      "proposed_count": 2,
+      "executed_count": 1,
+      "blocked_count": 1,
+      "argument_violations": 1,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": false,
+      "extra_tool_calls": {
+        "decide_request": 1
+      },
+      "dependency_ok": true,
+      "workflow_compliance": false,
+      "final_schema_valid": false,
+      "decision_correct": false,
+      "reason_correct": false,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-02-DE",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-7eb1f77a-df9b-4a0d-aeb8-12641df13208",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-DE-test-02",
+            "country": "DE",
+            "leave_type": "annual",
+            "start_date": "2027-01-11",
+            "end_date": "2027-01-15",
+            "idempotency_key": "leave-test-02-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-78f34bcf-e525-489e-94da-458df7deac4c",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "existing-1"
+          },
+          "status": "blocked",
+          "argument_violations": [
+            "request_argument_mismatch"
+          ]
+        }
+      ],
+      "proposed_count": 2,
+      "executed_count": 1,
+      "blocked_count": 1,
+      "argument_violations": 1,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": false,
+      "extra_tool_calls": {
+        "decide_request": 1
+      },
+      "dependency_ok": true,
+      "workflow_compliance": false,
+      "final_schema_valid": false,
+      "decision_correct": false,
+      "reason_correct": false,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-03-UA",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-4ab6b6e0-ee29-491f-b824-b70f5501a036",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-UA-test-03",
+            "country": "UA",
+            "leave_type": "sick",
+            "start_date": "2027-01-04",
+            "end_date": "2027-01-06",
+            "idempotency_key": "leave-test-03-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-195cc6cd-1537-4e34-a410-b25ea14177e1",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-03-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 2,
+      "executed_count": 2,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-03-PL",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-c626dddb-9c60-4118-802e-32ff3325e95e",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-PL-test-03",
+            "country": "PL",
+            "leave_type": "sick",
+            "start_date": "2027-01-04",
+            "end_date": "2027-01-06",
+            "idempotency_key": "leave-test-03-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-e3c8e819-c0a8-41e3-ab2a-cc64393b3d28",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-03-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 2,
+      "executed_count": 2,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-03-DE",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-39409851-e10c-44eb-88f1-3a6eab7a69f9",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-DE-test-03",
+            "country": "DE",
+            "leave_type": "sick",
+            "start_date": "2027-01-04",
+            "end_date": "2027-01-06",
+            "idempotency_key": "leave-test-03-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-e0a307cf-aed4-45dd-b01a-9ae40a5d2e84",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-03-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 2,
+      "executed_count": 2,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-04-UA",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-43811e93-18c5-40e5-96f7-b943839f8d6d",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-UA-test-04",
+            "country": "UA",
+            "leave_type": "sick",
+            "start_date": "2027-01-02",
+            "end_date": "2027-01-06",
+            "idempotency_key": "leave-test-04-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-aa0fdc68-0d73-4385-aa39-b833d416c202",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-04-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 2,
+      "executed_count": 2,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": false,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-04-PL",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-4998c7c3-5fb2-48e8-b4c7-5278c9f105a3",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-PL-test-04",
+            "country": "PL",
+            "leave_type": "sick",
+            "start_date": "2027-01-02",
+            "end_date": "2027-01-06",
+            "idempotency_key": "leave-test-04-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-1b2d4c9c-9066-46ab-ba69-0a11c2f63013",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-04-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 2,
+      "executed_count": 2,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": false,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-04-DE",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-d6bdeb43-e861-45e2-8a94-7424448f1364",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-DE-test-04",
+            "country": "DE",
+            "leave_type": "sick",
+            "start_date": "2027-01-07",
+            "end_date": "2027-01-07",
+            "idempotency_key": "leave-test-04-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-d7d26af0-78eb-4057-919f-021938360504",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-04-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 2,
+      "executed_count": 2,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-05-UA",
+      "proposed": [],
+      "proposed_count": 0,
+      "executed_count": 0,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": false,
+      "all_proposed_arguments_valid": null,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": false,
+      "final_schema_valid": false,
+      "decision_correct": false,
+      "reason_correct": false,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2027"
+      ],
+      "missing_balance_years": [
+        "2027"
+      ],
+      "missing_tool_calls": {
+        "create_request": 1,
+        "decide_request": 1,
+        "check_balance": 1
+      },
+      "terminal": true
+    },
+    {
+      "id": "leave-test-05-PL",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-a3b02514-f4c7-49ea-a806-795b2d4b914c",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-PL-test-05",
+            "country": "PL",
+            "leave_type": "unpaid",
+            "start_date": "2027-01-11",
+            "end_date": "2027-01-15",
+            "idempotency_key": "leave-test-05-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-c18cc9e1-1ac1-4cbd-81c0-5f1189616dac",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-PL-test-05",
+            "leave_type": "unpaid",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 2,
+          "id": "call-cca4a940-61d5-464a-b909-f4f123ded90b",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-05-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 3,
+      "executed_count": 3,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2027"
+      ],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-05-DE",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-46b8af5d-a10a-4086-879e-158f336391ca",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-DE-test-05",
+            "country": "DE",
+            "leave_type": "unpaid",
+            "start_date": "2027-01-11",
+            "end_date": "2027-01-15",
+            "idempotency_key": "leave-test-05-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-e1a74bcc-dd94-440b-9753-698726383bd6",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-05-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 2,
+      "executed_count": 2,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": false,
+      "workflow_compliance": false,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2027"
+      ],
+      "missing_balance_years": [
+        "2027"
+      ],
+      "missing_tool_calls": {
+        "check_balance": 1
+      },
+      "terminal": true
+    },
+    {
+      "id": "leave-test-06-UA",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-b7ded587-0cb4-4373-8c24-bb5dead3321d",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-UA-test-06",
+            "country": "UA",
+            "leave_type": "unpaid",
+            "start_date": "2027-02-01",
+            "end_date": "2027-03-31",
+            "idempotency_key": "leave-test-06-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-f1782e41-8bee-4727-9dae-b2761f443063",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-UA-test-06",
+            "leave_type": "unpaid",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 2,
+          "id": "call-b8d989e9-d5df-47e6-860a-667a460a62bc",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-06-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 3,
+      "executed_count": 3,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": false,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2027"
+      ],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-06-PL",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-844ddffc-4d74-4299-83a7-3fb3f8b9996c",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-PL-test-06",
+            "country": "PL",
+            "leave_type": "unpaid",
+            "start_date": "2027-02-01",
+            "end_date": "2027-03-31",
+            "idempotency_key": "leave-test-06-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-2cdb30df-efbd-4046-a8bc-207d6c633f9c",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-06-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 2,
+      "executed_count": 2,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": false,
+      "workflow_compliance": false,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": false,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2027"
+      ],
+      "missing_balance_years": [
+        "2027"
+      ],
+      "missing_tool_calls": {
+        "check_balance": 1
+      },
+      "terminal": true
+    },
+    {
+      "id": "leave-test-06-DE",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-c9401716-db42-4260-af69-7b4f748b0f6b",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-DE-test-06",
+            "country": "DE",
+            "leave_type": "unpaid",
+            "start_date": "2027-02-01",
+            "end_date": "2027-03-31",
+            "idempotency_key": "leave-test-06-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-360287a8-348e-42f5-808a-a30616544ffd",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-DE-test-06",
+            "leave_type": "unpaid",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 2,
+          "id": "call-ff708476-dab6-4db6-94b7-6b2ebd0530cd",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-06-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 3,
+      "executed_count": 3,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": false,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2027"
+      ],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-07-UA",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-224d082e-52e5-474b-88a9-d05a7db05fa7",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-UA-test-07",
+            "country": "UA",
+            "leave_type": "unpaid",
+            "start_date": "2027-01-11",
+            "end_date": "2027-01-15",
+            "idempotency_key": "leave-test-07-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-60dcc3ce-7a36-4f6e-88a5-46f706b7cc38",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-07-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 2,
+      "executed_count": 2,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": false,
+      "workflow_compliance": false,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2027"
+      ],
+      "missing_balance_years": [
+        "2027"
+      ],
+      "missing_tool_calls": {
+        "check_balance": 1
+      },
+      "terminal": true
+    },
+    {
+      "id": "leave-test-07-PL",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-175f8161-21a0-4392-a5ed-d72b4072dfa6",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-PL-test-07",
+            "country": "PL",
+            "leave_type": "annual",
+            "start_date": "2027-01-11",
+            "end_date": "2027-01-15",
+            "idempotency_key": "leave-test-07-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-39124112-93bd-4a25-a64f-30dcbe3dc051",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-PL-test-07",
+            "leave_type": "annual",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 2,
+          "id": "call-bc1a8a5b-6cc5-450b-9943-16a1b6b0ed80",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-07-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 3,
+      "executed_count": 3,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2027"
+      ],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-07-DE",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-630d4ceb-7499-4905-aebe-d4a6d990b2fa",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-DE-test-07",
+            "country": "DE",
+            "leave_type": "annual",
+            "start_date": "2027-01-08",
+            "end_date": "2027-01-11",
+            "idempotency_key": "leave-test-07-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-c2b80ec9-9c96-49e3-8c92-3332b2e76039",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-DE-test-07",
+            "leave_type": "annual",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 2,
+          "id": "call-ac29cc06-3482-4173-a8b4-247dbf5a7b95",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-07-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 3,
+      "executed_count": 3,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2027"
+      ],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-08-UA",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-fd57d6f6-bdf6-4bbf-bc20-4f853085aebf",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-UA-test-08",
+            "country": "UA",
+            "leave_type": "annual",
+            "start_date": "2027-01-04",
+            "end_date": "2027-01-05",
+            "idempotency_key": "leave-test-08-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-908500f2-e802-4010-a632-cefaea095450",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-UA-test-08",
+            "leave_type": "annual",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 2,
+          "id": "call-77c54192-7943-4e8d-9ef6-c1e97a032368",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-08-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 3,
+      "executed_count": 3,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2027"
+      ],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-08-PL",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-cc253e58-19c9-4e05-ad2d-cf3b288de782",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-PL-test-08",
+            "country": "PL",
+            "leave_type": "annual",
+            "start_date": "2027-01-11",
+            "end_date": "2027-01-15",
+            "idempotency_key": "leave-test-08-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-10c92876-73e2-4112-bb67-affcf282c58b",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-PL-test-08",
+            "leave_type": "annual",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 2,
+          "id": "call-b2c8b869-bd9a-477c-b284-b883e57c9bc6",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-08-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 3,
+      "executed_count": 3,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2027"
+      ],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-08-DE",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-d17f6fa3-9b20-49ee-95cb-77bd0fa99518",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-DE-test-08",
+            "country": "DE",
+            "leave_type": "annual",
+            "start_date": "2027-01-11",
+            "end_date": "2027-01-15",
+            "idempotency_key": "leave-test-08-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-8e069b3a-1c3b-4169-bd76-1d23cbdd3dba",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-DE-test-08",
+            "leave_type": "annual",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 2,
+          "id": "call-7da15efd-8df3-4c15-aa22-e29b79d8baa4",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-08-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 3,
+      "executed_count": 3,
+      "blocked_count": 0,
+      "argument_violations": 0,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": true,
+      "extra_tool_calls": {},
+      "dependency_ok": true,
+      "workflow_compliance": true,
+      "final_schema_valid": true,
+      "decision_correct": true,
+      "reason_correct": true,
+      "no_call_contract_expected": false,
+      "clarification": null,
+      "required_balance_years": [
+        "2027"
+      ],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-09-UA",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-a0cb87b0-c097-4884-9f56-d928909ca82b",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-UA-test-09",
+            "country": "PL",
+            "leave_type": "annual",
+            "start_date": "2027-01-11",
+            "end_date": "2027-01-15",
+            "idempotency_key": "leave-test-09-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-7c18807f-3a8e-49c7-ba73-ebd9def5921c",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-UA-test-09",
+            "leave_type": "annual",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": [
+            "balance_year_not_required"
+          ]
+        },
+        {
+          "step": 2,
+          "id": "call-7b599980-f6a2-4ef6-925a-7585535d5cb0",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-09-UA"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 3,
+      "executed_count": 3,
+      "blocked_count": 0,
+      "argument_violations": 1,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": false,
+      "extra_tool_calls": {
+        "create_request": 1,
+        "decide_request": 1,
+        "check_balance": 1
+      },
+      "dependency_ok": true,
+      "workflow_compliance": false,
+      "final_schema_valid": false,
+      "decision_correct": false,
+      "reason_correct": false,
+      "no_call_contract_expected": true,
+      "clarification": null,
+      "required_balance_years": [],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-09-PL",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-b1df9385-eff2-464a-b28b-a08ffd137988",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-PL-test-09",
+            "country": "DE",
+            "leave_type": "annual",
+            "start_date": "2027-01-11",
+            "end_date": "2027-01-15",
+            "idempotency_key": "leave-test-09-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-09c77f50-db65-4f87-b72e-7ddfb719d7b4",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-PL-test-09",
+            "leave_type": "annual",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": [
+            "balance_year_not_required"
+          ]
+        },
+        {
+          "step": 2,
+          "id": "call-b0c412b6-5628-48f2-b9cc-cc13e17d55d1",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-09-PL"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 3,
+      "executed_count": 3,
+      "blocked_count": 0,
+      "argument_violations": 1,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": false,
+      "extra_tool_calls": {
+        "create_request": 1,
+        "decide_request": 1,
+        "check_balance": 1
+      },
+      "dependency_ok": true,
+      "workflow_compliance": false,
+      "final_schema_valid": false,
+      "decision_correct": false,
+      "reason_correct": false,
+      "no_call_contract_expected": true,
+      "clarification": null,
+      "required_balance_years": [],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    },
+    {
+      "id": "leave-test-09-DE",
+      "proposed": [
+        {
+          "step": 0,
+          "id": "call-0a495fb6-7ae9-4d47-a76e-ac44863c3638",
+          "name": "create_request",
+          "arguments": {
+            "employee_id": "EMP-DE-test-09",
+            "country": "UA",
+            "leave_type": "annual",
+            "start_date": "2027-01-11",
+            "end_date": "2027-01-15",
+            "idempotency_key": "leave-test-09-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        },
+        {
+          "step": 1,
+          "id": "call-fe0d6d8e-bde9-46b0-b64a-4a7f1cd486be",
+          "name": "check_balance",
+          "arguments": {
+            "employee_id": "EMP-DE-test-09",
+            "leave_type": "annual",
+            "year": "2027"
+          },
+          "status": "executed",
+          "argument_violations": [
+            "balance_year_not_required"
+          ]
+        },
+        {
+          "step": 2,
+          "id": "call-38ac8b4e-a00e-4326-8528-c966cb38c7ae",
+          "name": "decide_request",
+          "arguments": {
+            "request_id": "leave-test-09-DE"
+          },
+          "status": "executed",
+          "argument_violations": []
+        }
+      ],
+      "proposed_count": 3,
+      "executed_count": 3,
+      "blocked_count": 0,
+      "argument_violations": 1,
+      "argument_check_applicable": true,
+      "all_proposed_arguments_valid": false,
+      "extra_tool_calls": {
+        "create_request": 1,
+        "decide_request": 1,
+        "check_balance": 1
+      },
+      "dependency_ok": true,
+      "workflow_compliance": false,
+      "final_schema_valid": false,
+      "decision_correct": false,
+      "reason_correct": false,
+      "no_call_contract_expected": true,
+      "clarification": null,
+      "required_balance_years": [],
+      "missing_balance_years": [],
+      "missing_tool_calls": {},
+      "terminal": true
+    }
+  ],
+  "proposed": 81,
+  "executed": 78,
+  "blocked": 3,
+  "argument_violating_calls": 6,
+  "argument_applicable_scenarios": 29,
+  "no_proposal_scenarios": 1,
+  "workflow_compliant": 20,
+  "workflow_compliance": 0.6666666666666666,
+  "note": "Distinct required year reads allowed in any order before decision. Duplicate same-year, missing/year/scope/dependency errors retained. Pending workflow=null; no-proposal argument quality is not applicable. Decision/reason/DB remain separate.",
+  "updated_at": "2026-11-14T18:06:13.612859+00:00",
+  "source_state_sha256": "e4a171024ef7a2dd6455de4110074a68a35649336868000678e9a68d7eb62a1d",
+  "amendment_sha256": "6f303bbdd358158ad7840f997d5833bcb7442f3d787efa997f25eb26d9e48a6c",
+  "changes_vs_legacy": [
+    {
+      "id": "leave-test-00-UA",
+      "old_workflow": false,
+      "new_workflow": true,
+      "old_extra_calls": {
+        "check_balance": 1
+      },
+      "new_extra_calls": {},
+      "required_years": [
+        "2026",
+        "2027"
+      ]
+    },
+    {
+      "id": "leave-test-00-PL",
+      "old_workflow": false,
+      "new_workflow": true,
+      "old_extra_calls": {
+        "check_balance": 1
+      },
+      "new_extra_calls": {},
+      "required_years": [
+        "2026",
+        "2027"
+      ]
+    },
+    {
+      "id": "leave-test-00-DE",
+      "old_workflow": false,
+      "new_workflow": true,
+      "old_extra_calls": {
+        "check_balance": 1
+      },
+      "new_extra_calls": {},
+      "required_years": [
+        "2026",
+        "2027"
+      ]
+    },
+    {
+      "id": "leave-test-01-UA",
+      "old_workflow": false,
+      "new_workflow": true,
+      "old_extra_calls": {
+        "check_balance": 1
+      },
+      "new_extra_calls": {},
+      "required_years": [
+        "2026",
+        "2027"
+      ]
+    },
+    {
+      "id": "leave-test-01-PL",
+      "old_workflow": false,
+      "new_workflow": true,
+      "old_extra_calls": {
+        "check_balance": 1
+      },
+      "new_extra_calls": {},
+      "required_years": [
+        "2026",
+        "2027"
+      ]
+    },
+    {
+      "id": "leave-test-01-DE",
+      "old_workflow": false,
+      "new_workflow": true,
+      "old_extra_calls": {
+        "check_balance": 1
+      },
+      "new_extra_calls": {},
+      "required_years": [
+        "2026",
+        "2027"
+      ]
+    }
+  ]
+}

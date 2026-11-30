@@ -1,0 +1,183 @@
+{
+  "version": "nordlight-runtime-v2",
+  "fictional": true,
+  "components": {
+    "intent_classifier": {
+      "version": "intent-v1.0",
+      "prompt": {
+        "version": "intent-v1.0",
+        "sha256": "4cfd795ca71ffa11f120be6c6cd4d7b9ed97ee7349aade5cfc525cac4710cd29"
+      },
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": {
+        "order": [
+          "nvidia"
+        ],
+        "require_parameters": true,
+        "allow_fallbacks": false
+      },
+      "expected_provider": "Nvidia",
+      "temperature": 0,
+      "reasoning": "off",
+      "max_tokens": 2048,
+      "timeout": 60,
+      "max_retries": 0,
+      "provenance": "evals/results/intent_nemotron_v1_2026-11-14/results.json",
+      "model_change": "Explicit user-approved promotion after full dev macro-F1>=.90 and valid30/30;not fallback."
+    },
+    "slot_extractor": {
+      "version": "slots-v1.1",
+      "prompt": {
+        "version": "slots-v1.1",
+        "sha256": "759b61534532a923ed61bbfbfcc62f35831b8c3e5c6e99e0a8ccefed137402bb"
+      },
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": {
+        "order": [
+          "nvidia"
+        ],
+        "require_parameters": true,
+        "allow_fallbacks": false
+      },
+      "expected_provider": "Nvidia",
+      "temperature": 0,
+      "reasoning": "off",
+      "max_tokens": 2048,
+      "timeout": 60,
+      "max_retries": 0,
+      "provenance": "evals/results/preintegration_checks_v1_2026-11-14/slots_results.json"
+    },
+    "answer_generator": {
+      "version": "generator-v1.0",
+      "prompt": {
+        "version": "generator-v1.0",
+        "sha256": "3d7a0ec3790cd4cc0c13a1816b9f0bf92bcd3cf73c111e992a8c6644159604da"
+      },
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": {
+        "order": [
+          "nvidia"
+        ],
+        "require_parameters": true,
+        "allow_fallbacks": false
+      },
+      "expected_provider": "Nvidia",
+      "temperature": 0,
+      "reasoning": "off",
+      "max_tokens": 2048,
+      "timeout": 60,
+      "max_retries": 0,
+      "provenance": "evals/results/evidence_dev_v1_2026-11-13/results.json"
+    },
+    "escalation_router": {
+      "version": "gate-v1.0",
+      "prompt": {
+        "version": "gate-v1.0",
+        "sha256": "18367914d53c38613f6964aecfff39a41b48d5ffe46b6da40fb933856bf2b257"
+      },
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": {
+        "order": [
+          "nvidia"
+        ],
+        "require_parameters": true,
+        "allow_fallbacks": false
+      },
+      "expected_provider": "Nvidia",
+      "temperature": 0,
+      "reasoning": "off",
+      "max_tokens": 2048,
+      "timeout": 60,
+      "max_retries": 0,
+      "provenance": "evals/results/evidence_dev_v1_2026-11-13/results.json"
+    },
+    "leave_agent": {
+      "version": "leave-agent-v1.1",
+      "prompt": {
+        "version": "leave-agent-v1.0",
+        "sha256": "8c9ca654c1454e1cf7474ddb84dfb65d34447b67506107aafeec4b2c77974122"
+      },
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": {
+        "order": [
+          "nvidia"
+        ],
+        "require_parameters": true,
+        "allow_fallbacks": false
+      },
+      "expected_provider": "Nvidia",
+      "temperature": 0,
+      "reasoning": "off",
+      "max_tokens": 2048,
+      "timeout": 60,
+      "max_retries": 0,
+      "provenance": "evals/results/leave_agent_dev_v1_1_2026-11-14/results.json"
+    },
+    "retriever": {
+      "version": "hybrid-baseline-2026-11-13",
+      "model": "minishlab/potion-base-8M",
+      "revision": "bf8b056651a2c21b8d2565580b8569da283cab23",
+      "model_files_sha256": {
+        "README.md": "de8ec91bf63c5f4c0e20751c227b2d049953e1cab5f8d5d44211c59a44795bdd",
+        "config.json": "2a6ac0e9aaa356a68a5688070db78fc3a464fefe85d2f06a1905ce3718687553",
+        "model.safetensors": "f65d0f325faadc1e121c319e2faa41170d3fa07d8c89abd48ca5358d9a223de2",
+        "modules.json": "a68dcbed0429dcdd5bfdca92b0b03cc30d09122c0a3fcf4758787d4b244e45b2",
+        "special_tokens_map.json": "a9e8fb6f99fb0b8803f0e6942fdf4d95d6645204620b67dc3310a1024bcbac59",
+        "tokenizer.json": "e67e803f624fb4d67dea1c730d06e1067e1b14d830e2c2202569e3ef0f70bb50",
+        "tokenizer_config.json": "6725995e3ab3039857ff5bd99178a7cdf42863abb04449e7bb31feb1f55fe567"
+      },
+      "package_versions": {
+        "rank-bm25": "0.2.2",
+        "numpy": "2.4.6",
+        "model2vec": "0.10.0"
+      },
+      "fusion": "equal RRF k=60",
+      "top_k": 3,
+      "bm25": {
+        "k1": 1.5,
+        "b": 0.75
+      }
+    }
+  },
+  "excluded": "Evaluator-v1.2, rejected gate-v1.1, all test data",
+  "hashes": {
+    "src/llm.py": "2cde3e83f9abf020fb66812988733b32fe551c2825bd1de3b76b5fea569056c6",
+    "src/intent_classifier.py": "2cae088944836656e6be3a37100fd3aedc3148b890dd73b50c9c4730aa5492ee",
+    "src/slot_extractor.py": "9d4e2efbdabecfee8768e1d7ef4b1ed6ae3be822f3e687698879f21b3f4bcf71",
+    "src/retriever.py": "a15f8380b8c14e94f708ec83cf0be7b208c1c712db91e87226449d851b0af0b0",
+    "src/answer_generator.py": "c0beb230f691e0ae52332e2fc1c2d6036b22ac021b53272b97c7f900de90ff47",
+    "src/escalation_router.py": "fc7c37352f9a1a08434b77b304ffa141f939d30686330baedb68a78cb25daddf",
+    "src/leave_agent.py": "4bfaf645d6ae790b1629c98d980d479baedb73ac5c2b73871edf0eaa5a24acd4",
+    "src/leave_agent_v1_1.py": "a878532b2e871536ac98226453edcd15821712d859193806591b9c3737d67afb",
+    "src/db_tools.py": "668697a414379ebddf0d43db43fe2ce14fc76629c60c044f51e0bc0cc44ca031",
+    "data/policies/source_catalog.json": "a8e06a9a030011c8087ab3e31ed24e7e060806aed0714b4879ad578d6e32813c",
+    "data/calendars/company_holidays.json": "f89636d3757f5eff4f2bc0b566b6872dd986f594e52c97da91a4628b22b487f3",
+    "src/prompts/slot_extractor.md": "759b61534532a923ed61bbfbfcc62f35831b8c3e5c6e99e0a8ccefed137402bb",
+    "src/prompts/escalation_router_v1_1.md": "087a9d73abfda995e6b72233336673200835165add4e1be0f502627a5f01f034",
+    "src/prompts/evidence_judge.md": "2bf46a7aa50e849f84a530742ba4a163fba6fb84bad30c6c0763cd4b17a9ad7e",
+    "src/prompts/escalation_router.md": "18367914d53c38613f6964aecfff39a41b48d5ffe46b6da40fb933856bf2b257",
+    "src/prompts/intent_classifier.md": "4cfd795ca71ffa11f120be6c6cd4d7b9ed97ee7349aade5cfc525cac4710cd29",
+    "src/prompts/evidence_judge_v1_2.md": "433334449ec28d075edf90d572b7333cc77bb49be38404b81e29a8718ac3091d",
+    "src/prompts/leave_agent.md": "8c9ca654c1454e1cf7474ddb84dfb65d34447b67506107aafeec4b2c77974122",
+    "src/prompts/evidence_judge_v1_1.md": "a8f56da730a549b98654edd100c30d9eced79190f38238283455dd904e75206f",
+    "src/prompts/answer_generator.md": "3d7a0ec3790cd4cc0c13a1816b9f0bf92bcd3cf73c111e992a8c6644159604da",
+    "data/policies/benefits.md": "aedd91b797338a9fb6f6e0a43fabf4038ad329bc3f9c5c09ac8042f77d8490f1",
+    "data/policies/leave.md": "06609f3dfb58b59159a0536b68d60ac6f99aa72434e41945373053614be1b076",
+    "data/policies/expenses.md": "249cce21354553dc999a196d6f752b323cac6a78bd0c7fd34eda53e53c18e7ad",
+    "data/policies/remote_work.md": "3e39419383661af76add1c464f92a69c19a1dc4640cd5900c61ccb84fc059dd3",
+    "data/policies/training.md": "dd6612acca08b8d68c2cae7bb71ddc17fdaad122a339ec16faec878e70afa808",
+    "data/policies/calendars.md": "5d539d57d20b71ccf8fb1f00ecb193267f02b7cdcb7ccc36c4a073df832133ff",
+    "data/policies/onboarding.md": "8837d31cb78b8a533b57d0eac945a311433016611db4fac22f9f218edcf97fbe",
+    "src/assistant.py": "2ab1a36f794975ca0cde0c14a6b68ca7502cec4b946f07a876b68412388185d6",
+    "src/runtime_clients.py": "40f7bf941d92a7e8e0036193eed3e078449bf563ce3cecddea22db1028a05db0",
+    "src/demo_store.py": "debed2f6ffe8c569a712b734846a32e2b6beed68fad14d49466b5320723d8d06",
+    "app.py": "59169a8c97d79c9fe64973e6eea7d966071a595859d19740ae0777623bb41fec"
+  },
+  "leave_limits": {
+    "turns": 6,
+    "tools_per_turn": 4,
+    "tools_total": 12
+  },
+  "historical_metrics_scope": "isolated component dev, not integrated end-to-end metrics",
+  "parent_manifest": "config/archive/runtime_v1/config/runtime_manifest.json"
+}

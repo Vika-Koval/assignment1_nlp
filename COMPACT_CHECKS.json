@@ -1,0 +1,85 @@
+{
+  "local_tests": {
+    "tests_run": 149,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "successful": true,
+    "network_attempts_blocked": 0,
+    "model_requests": 0
+  },
+  "offline_metrics_and_imports": {
+    "files": {
+      "frozen_files": 111,
+      "test_hashes": 4,
+      "active_and_default_hashes": true,
+      "amendments": true,
+      "datasets": 8,
+      "test_DBs": 30
+    },
+    "references": {
+      "local_runtime_import_edges": 65,
+      "current_document_links": 12,
+      "optional_history": "HISTORY_INDEX.md declares deliberately external historical paths",
+      "model_weights": "Intentionally external pinned download"
+    },
+    "model_requests": 0,
+    "imports": [
+      "src.assistant_v4_1",
+      "src.app_cli_v4_1",
+      "src.intent_classifier",
+      "src.slot_extractor",
+      "src.retriever",
+      "src.answer_generator",
+      "src.escalation_router",
+      "src.leave_agent_v1_1",
+      "src.db_tools",
+      "evals.final_evaluation",
+      "evals.final_report",
+      "evals.readiness_amendment_v1",
+      "evals.leave_trace_audit_v1_2"
+    ],
+    "metrics": {
+      "raw_metrics_match": true,
+      "corrected_workflow": 0.6666666666666666,
+      "workflow_N": 30,
+      "judge_coverage": 29,
+      "full_judge_means": null,
+      "saved_results_unchanged": true
+    },
+    "network_attempts_blocked": 0
+  },
+  "UI": {
+    "entrypoint": "app_v4_1.py",
+    "method": "Actual Streamlit ScriptRunner/AppTest,no assistant/client stubs,no chat submitted",
+    "exceptions": 0,
+    "chat_input": 1,
+    "employee_selector": "DEMO-UA-01",
+    "messages": 0,
+    "CLI_init_db_passed": true,
+    "demo_profiles": 3,
+    "requests": 0,
+    "receipts": 0,
+    "used_reserved": [
+      0,
+      0
+    ],
+    "network_attempts_blocked": 0,
+    "model_requests": 0
+  },
+  "server": {
+    "entrypoint": "app_v4_1.py",
+    "real_Streamlit_server_started": true,
+    "health_HTTP": 200,
+    "app_UI_rendered_separately_by_AppTest": true,
+    "chat_submissions": 0,
+    "model_requests": 0,
+    "API_keys_supplied": false,
+    "outbound_network_disabled": true
+  },
+  "API_requests": 0,
+  "source_results_and_frozen_files_unchanged": true,
+  "full_backup_sha256_unchanged": "78dcd47863ba50da71033e43be03333f3fc09acd9c2ebecf872f70a7c8cda10d",
+  "initial_packaging_dependency_fix": "Added unchanged evals/results/retriever.json after local test revealed dynamic read;no runtime/test/scoring fix",
+  "historical_paths": "Optional history and full backup;not needed for active runtime/main metric checks"
+}

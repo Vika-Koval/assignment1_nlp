@@ -1,0 +1,198 @@
+{
+  "altair": {
+    "name": "altair",
+    "version": "6.3.0"
+  },
+  "idna": {
+    "name": "idna",
+    "version": "3.20"
+  },
+  "tzdata": {
+    "name": "tzdata",
+    "version": "2026.6"
+  },
+  "python-dateutil": {
+    "name": "python-dateutil",
+    "version": "4.0.0"
+  },
+  "markupsafe": {
+    "name": "MarkupSafe",
+    "version": "3.0.4"
+  },
+  "watchdog": {
+    "name": "watchdog",
+    "version": "7.1.0"
+  },
+  "pandas": {
+    "name": "pandas",
+    "version": "3.1.1"
+  },
+  "uvicorn": {
+    "name": "uvicorn",
+    "version": "0.54.0"
+  },
+  "pydeck": {
+    "name": "pydeck",
+    "version": "0.9.3"
+  },
+  "jsonschema-specifications": {
+    "name": "jsonschema-specifications",
+    "version": "2025.9.1"
+  },
+  "protobuf": {
+    "name": "protobuf",
+    "version": "7.36.2"
+  },
+  "jinja2": {
+    "name": "Jinja2",
+    "version": "3.1.6"
+  },
+  "urllib3": {
+    "name": "urllib3",
+    "version": "2.8.0"
+  },
+  "h11": {
+    "name": "h11",
+    "version": "0.16.0"
+  },
+  "jsonschema": {
+    "name": "jsonschema",
+    "version": "4.26.0"
+  },
+  "pyarrow": {
+    "name": "pyarrow",
+    "version": "26.0.1"
+  },
+  "typing_extensions": {
+    "name": "typing_extensions",
+    "version": "4.16.0"
+  },
+  "rpds-py": {
+    "name": "rpds-py",
+    "version": "2026.9.1"
+  },
+  "numpy": {
+    "name": "numpy",
+    "version": "2.4.6"
+  },
+  "certifi": {
+    "name": "certifi",
+    "version": "2026.10.23"
+  },
+  "websockets": {
+    "name": "websockets",
+    "version": "17.4"
+  },
+  "python-multipart": {
+    "name": "python-multipart",
+    "version": "0.0.33"
+  },
+  "click": {
+    "name": "click",
+    "version": "8.5.1"
+  },
+  "requests": {
+    "name": "requests",
+    "version": "2.34.2"
+  },
+  "narwhals": {
+    "name": "narwhals",
+    "version": "2.28.0"
+  },
+  "referencing": {
+    "name": "referencing",
+    "version": "0.37.0"
+  },
+  "pillow": {
+    "name": "pillow",
+    "version": "13.0.0"
+  },
+  "packaging": {
+    "name": "packaging",
+    "version": "26.3"
+  },
+  "attrs": {
+    "name": "attrs",
+    "version": "26.1.0"
+  },
+  "itsdangerous": {
+    "name": "itsdangerous",
+    "version": "2.2.0"
+  },
+  "charset-normalizer": {
+    "name": "charset-normalizer",
+    "version": "3.5.2"
+  },
+  "starlette": {
+    "name": "starlette",
+    "version": "1.10.0"
+  },
+  "streamlit": {
+    "name": "streamlit",
+    "version": "1.67.0"
+  },
+  "anyio": {
+    "name": "anyio",
+    "version": "4.16.0"
+  },
+  "rank-bm25": {
+    "name": "rank-bm25",
+    "version": "0.2.2"
+  },
+  "safetensors": {
+    "name": "safetensors",
+    "version": "0.8.0"
+  },
+  "httpx2": {
+    "name": "httpx2",
+    "version": "2.16.0"
+  },
+  "tokenizers": {
+    "name": "tokenizers",
+    "version": "0.23.3"
+  },
+  "model2vec": {
+    "name": "model2vec",
+    "version": "0.10.0"
+  },
+  "huggingface_hub": {
+    "name": "huggingface_hub",
+    "version": "2.4.0"
+  },
+  "fsspec": {
+    "name": "fsspec",
+    "version": "2026.9.0"
+  },
+  "tqdm": {
+    "name": "tqdm",
+    "version": "4.70.1"
+  },
+  "httpcore2": {
+    "name": "httpcore2",
+    "version": "2.16.0"
+  },
+  "cloudpickle": {
+    "name": "cloudpickle",
+    "version": "3.1.2"
+  },
+  "filelock": {
+    "name": "filelock",
+    "version": "4.2.10"
+  },
+  "truststore": {
+    "name": "truststore",
+    "version": "0.10.5"
+  },
+  "hf-xet": {
+    "name": "hf-xet",
+    "version": "1.8.0"
+  },
+  "pyyaml": {
+    "name": "PyYAML",
+    "version": "6.0.3"
+  },
+  "joblib": {
+    "name": "joblib",
+    "version": "1.6.0"
+  }
+}

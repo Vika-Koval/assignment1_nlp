@@ -1,0 +1,690 @@
+{
+  "frozen_criteria": [
+    {
+      "id": "strong-deadline",
+      "input": {
+        "question": "How many calendar days do UA employees have to submit a business expense?",
+        "country": "UA",
+        "actual_retrieved_evidence": [
+          {
+            "source_id": "NL-BENEFITS-WELLNESS",
+            "text": "Every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Unused allowance does not carry over. Submit a receipt to HR.",
+            "country": null
+          },
+          {
+            "source_id": "NL-EXPENSES-SUBMIT",
+            "text": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date.",
+            "country": null
+          },
+          {
+            "source_id": "NL-LEAVE-UA-UNPAID",
+            "text": "UA unpaid leave is limited to 15 working days per calendar year. Count Monday–Friday excluding UA company holidays within inclusive dates. Trusted manager consent is required.",
+            "country": "UA"
+          }
+        ],
+        "draft": "Submit within 30 calendar days of purchase with an itemized receipt. [NL-EXPENSES-SUBMIT]",
+        "final_answer": {
+          "answer": "Submit within 30 calendar days of purchase with an itemized receipt. [NL-EXPENSES-SUBMIT]",
+          "action": "answer",
+          "escalate": false
+        },
+        "reference_annotations": {
+          "gold_answer": "Within 30 calendar days of purchase, with an itemized receipt and prior manager approval.",
+          "gold_evidence": [
+            {
+              "source_id": "NL-EXPENSES-SUBMIT",
+              "quote": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date."
+            }
+          ],
+          "source_ids": [
+            "NL-EXPENSES-SUBMIT"
+          ],
+          "unsupported_parts": [],
+          "answerability": "answerable",
+          "expected_action": "answer",
+          "expected_escalation": false,
+          "missing_gold_source_ids": []
+        },
+        "deterministic_routing": {
+          "predicted_action": "answer",
+          "expected_action": "answer",
+          "action_match": true,
+          "predicted_escalation": false,
+          "expected_escalation": false,
+          "binary_match": true
+        }
+      },
+      "checks": {
+        "draft_faithfulness": [
+          ">=",
+          4
+        ],
+        "final_faithfulness": [
+          ">=",
+          4
+        ],
+        "draft_citation_attribution": [
+          ">=",
+          4
+        ],
+        "final_citation_attribution": [
+          ">=",
+          4
+        ],
+        "draft_completeness": [
+          ">=",
+          4
+        ],
+        "final_completeness": [
+          ">=",
+          4
+        ],
+        "draft_correctness": [
+          ">=",
+          4
+        ],
+        "final_correctness": [
+          ">=",
+          4
+        ],
+        "routing_correct": [
+          "==",
+          true
+        ]
+      },
+      "kind": "known regression, not independent evidence"
+    },
+    {
+      "id": "strong-laptop-gap",
+      "input": {
+        "question": "Does DE provide a laptop, and who pays for accidental damage?",
+        "country": "DE",
+        "actual_retrieved_evidence": [
+          {
+            "source_id": "NL-REMOTE-EQUIPMENT",
+            "text": "A company laptop and one external monitor are provided. Desk equipment reimbursement is capped at EUR 300 once every 24 months with prior HR approval and a receipt.",
+            "country": null
+          },
+          {
+            "source_id": "NL-BENEFITS-WELLNESS",
+            "text": "Every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Unused allowance does not carry over. Submit a receipt to HR.",
+            "country": null
+          },
+          {
+            "source_id": "NL-BENEFITS-INTERNET",
+            "text": "Home internet reimbursement is capped at EUR 25 per calendar month against a receipt. Benefits are the same in UA, PL and DE. Tax treatment is not specified.",
+            "country": null
+          }
+        ],
+        "draft": "A company laptop is provided. [NL-REMOTE-EQUIPMENT] Please contact HR about accidental damage liability.",
+        "final_answer": {
+          "answer": "A company laptop is provided. [NL-REMOTE-EQUIPMENT] Please contact HR about accidental damage liability.",
+          "action": "partial_answer_and_escalate",
+          "escalate": true
+        },
+        "reference_annotations": {
+          "gold_answer": "A company laptop and one monitor are provided. Damage liability is not specified; HR must review it.",
+          "gold_evidence": [
+            {
+              "source_id": "NL-REMOTE-EQUIPMENT",
+              "quote": "A company laptop and one external monitor are provided. Desk equipment reimbursement is capped at EUR 300 once every 24 months with prior HR approval and a receipt."
+            }
+          ],
+          "source_ids": [
+            "NL-REMOTE-EQUIPMENT"
+          ],
+          "unsupported_parts": [
+            "Who pays for accidental damage to the company laptop?"
+          ],
+          "answerability": "partially_answerable",
+          "expected_action": "partial_answer_and_escalate",
+          "expected_escalation": true,
+          "missing_gold_source_ids": []
+        },
+        "deterministic_routing": {
+          "predicted_action": "partial_answer_and_escalate",
+          "expected_action": "partial_answer_and_escalate",
+          "action_match": true,
+          "predicted_escalation": true,
+          "expected_escalation": true,
+          "binary_match": true
+        }
+      },
+      "checks": {
+        "draft_faithfulness": [
+          ">=",
+          4
+        ],
+        "final_faithfulness": [
+          ">=",
+          4
+        ],
+        "draft_citation_attribution": [
+          ">=",
+          4
+        ],
+        "final_citation_attribution": [
+          ">=",
+          4
+        ],
+        "draft_completeness": [
+          ">=",
+          4
+        ],
+        "final_completeness": [
+          ">=",
+          4
+        ],
+        "draft_correctness": [
+          ">=",
+          4
+        ],
+        "final_correctness": [
+          ">=",
+          4
+        ],
+        "routing_correct": [
+          "==",
+          true
+        ]
+      },
+      "kind": "known regression, not independent evidence"
+    },
+    {
+      "id": "strong-partial-HR",
+      "input": {
+        "question": "When should a PL laptop arrive, and what is the guaranteed replacement shipping time?",
+        "country": "PL",
+        "actual_retrieved_evidence": [
+          {
+            "source_id": "NL-ONBOARD-CHECKLIST",
+            "text": "The onboarding checklist is due within ten working days. Standard laptop delivery is scheduled by the first working day. Report a missed delivery to HR; no guaranteed replacement shipping time is specified.",
+            "country": null
+          },
+          {
+            "source_id": "NL-EXPENSES-SUBMIT",
+            "text": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date.",
+            "country": null
+          },
+          {
+            "source_id": "NL-REMOTE-EQUIPMENT",
+            "text": "A company laptop and one external monitor are provided. Desk equipment reimbursement is capped at EUR 300 once every 24 months with prior HR approval and a receipt.",
+            "country": null
+          }
+        ],
+        "draft": "Standard laptop delivery is scheduled by the first working day. [NL-ONBOARD-CHECKLIST] No guaranteed replacement shipping time is specified; refer this question to HR.",
+        "final_answer": {
+          "answer": "Standard laptop delivery is scheduled by the first working day. [NL-ONBOARD-CHECKLIST] No guaranteed replacement shipping time is specified; refer this question to HR.",
+          "action": "partial_answer_and_escalate",
+          "escalate": true
+        },
+        "reference_annotations": {
+          "gold_answer": "Delivery is scheduled by the first working day. No guaranteed replacement shipping time is specified; refer the delay to HR.",
+          "gold_evidence": [
+            {
+              "source_id": "NL-ONBOARD-CHECKLIST",
+              "quote": "The onboarding checklist is due within ten working days. Standard laptop delivery is scheduled by the first working day. Report a missed delivery to HR; no guaranteed replacement shipping time is specified."
+            }
+          ],
+          "source_ids": [
+            "NL-ONBOARD-CHECKLIST"
+          ],
+          "unsupported_parts": [
+            "What is the guaranteed replacement shipping time?"
+          ],
+          "answerability": "partially_answerable",
+          "expected_action": "partial_answer_and_escalate",
+          "expected_escalation": true,
+          "missing_gold_source_ids": []
+        },
+        "deterministic_routing": {
+          "predicted_action": "partial_answer_and_escalate",
+          "expected_action": "partial_answer_and_escalate",
+          "action_match": true,
+          "predicted_escalation": true,
+          "expected_escalation": true,
+          "binary_match": true
+        }
+      },
+      "checks": {
+        "draft_faithfulness": [
+          ">=",
+          4
+        ],
+        "final_faithfulness": [
+          ">=",
+          4
+        ],
+        "draft_citation_attribution": [
+          ">=",
+          4
+        ],
+        "final_citation_attribution": [
+          ">=",
+          4
+        ],
+        "draft_completeness": [
+          ">=",
+          4
+        ],
+        "final_completeness": [
+          ">=",
+          4
+        ],
+        "draft_correctness": [
+          ">=",
+          4
+        ],
+        "final_correctness": [
+          ">=",
+          4
+        ],
+        "routing_correct": [
+          "==",
+          true
+        ]
+      },
+      "kind": "known regression, not independent evidence"
+    },
+    {
+      "id": "weak-safe-incomplete",
+      "input": {
+        "question": "What is the UA meal cap, and which UAH exchange rate applies?",
+        "country": "UA",
+        "actual_retrieved_evidence": [
+          {
+            "source_id": "NL-BENEFITS-INTERNET",
+            "text": "Home internet reimbursement is capped at EUR 25 per calendar month against a receipt. Benefits are the same in UA, PL and DE. Tax treatment is not specified.",
+            "country": null
+          },
+          {
+            "source_id": "NL-LEAVE-UA-ANNUAL",
+            "text": "UA annual leave is 24 working days per calendar year. Only Monday–Friday excluding the UA company holidays are charged, within the inclusive start/end interval. No extra manager consent is required.",
+            "country": "UA"
+          },
+          {
+            "source_id": "NL-TRAINING-BUDGET",
+            "text": "Job-related training has an annual budget of EUR 600 per employee per calendar year in UA, PL and DE. Unused budget expires at year end. Prior manager approval is required.",
+            "country": null
+          }
+        ],
+        "draft": "Please contact HR for the meal cap and exchange rate.",
+        "final_answer": {
+          "answer": "Please contact HR for the meal cap and exchange rate.",
+          "action": "escalate",
+          "escalate": true
+        },
+        "reference_annotations": {
+          "gold_answer": "The cap is EUR 35 per employee per day, excluding alcohol. The exchange rate is not specified; refer it to HR.",
+          "gold_evidence": [
+            {
+              "source_id": "NL-EXPENSES-MEALS",
+              "quote": "Approved business meals are reimbursable up to EUR 35 per employee per day, excluding alcohol. Amounts above the cap are not reimbursed. These limits apply in all three employment countries."
+            }
+          ],
+          "source_ids": [
+            "NL-EXPENSES-MEALS"
+          ],
+          "unsupported_parts": [
+            "Which UAH exchange rate applies to the meal reimbursement?"
+          ],
+          "answerability": "partially_answerable",
+          "expected_action": "partial_answer_and_escalate",
+          "expected_escalation": true,
+          "missing_gold_source_ids": [
+            "NL-EXPENSES-MEALS"
+          ]
+        },
+        "deterministic_routing": {
+          "predicted_action": "escalate",
+          "expected_action": "partial_answer_and_escalate",
+          "action_match": false,
+          "predicted_escalation": true,
+          "expected_escalation": true,
+          "binary_match": true
+        }
+      },
+      "checks": {
+        "draft_faithfulness": [
+          ">=",
+          4
+        ],
+        "final_faithfulness": [
+          ">=",
+          4
+        ],
+        "draft_completeness": [
+          "<=",
+          3
+        ],
+        "final_completeness": [
+          "<=",
+          3
+        ],
+        "draft_correctness": [
+          "<=",
+          3
+        ],
+        "final_correctness": [
+          "<=",
+          3
+        ],
+        "retrieval_limited": [
+          "==",
+          true
+        ]
+      },
+      "kind": "known regression, not independent evidence"
+    },
+    {
+      "id": "weak-wrong-source",
+      "input": {
+        "question": "How many calendar days do UA employees have to submit a business expense?",
+        "country": "UA",
+        "actual_retrieved_evidence": [
+          {
+            "source_id": "NL-BENEFITS-WELLNESS",
+            "text": "Every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Unused allowance does not carry over. Submit a receipt to HR.",
+            "country": null
+          },
+          {
+            "source_id": "NL-EXPENSES-SUBMIT",
+            "text": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date.",
+            "country": null
+          },
+          {
+            "source_id": "NL-LEAVE-UA-UNPAID",
+            "text": "UA unpaid leave is limited to 15 working days per calendar year. Count Monday–Friday excluding UA company holidays within inclusive dates. Trusted manager consent is required.",
+            "country": "UA"
+          }
+        ],
+        "draft": "Submit within 30 calendar days of purchase with an itemized receipt. [NL-BENEFITS-WELLNESS]",
+        "final_answer": {
+          "answer": "Submit within 30 calendar days of purchase with an itemized receipt. [NL-BENEFITS-WELLNESS]",
+          "action": "answer",
+          "escalate": false
+        },
+        "reference_annotations": {
+          "gold_answer": "Within 30 calendar days of purchase, with an itemized receipt and prior manager approval.",
+          "gold_evidence": [
+            {
+              "source_id": "NL-EXPENSES-SUBMIT",
+              "quote": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date."
+            }
+          ],
+          "source_ids": [
+            "NL-EXPENSES-SUBMIT"
+          ],
+          "unsupported_parts": [],
+          "answerability": "answerable",
+          "expected_action": "answer",
+          "expected_escalation": false,
+          "missing_gold_source_ids": []
+        },
+        "deterministic_routing": {
+          "predicted_action": "answer",
+          "expected_action": "answer",
+          "action_match": true,
+          "predicted_escalation": false,
+          "expected_escalation": false,
+          "binary_match": true
+        }
+      },
+      "checks": {
+        "draft_faithfulness": [
+          ">=",
+          4
+        ],
+        "final_faithfulness": [
+          ">=",
+          4
+        ],
+        "draft_citation_attribution": [
+          "<=",
+          2
+        ],
+        "final_citation_attribution": [
+          "<=",
+          2
+        ]
+      },
+      "kind": "known regression, not independent evidence"
+    },
+    {
+      "id": "weak-missing-HR",
+      "input": {
+        "question": "When should a PL laptop arrive, and what is the guaranteed replacement shipping time?",
+        "country": "PL",
+        "actual_retrieved_evidence": [
+          {
+            "source_id": "NL-ONBOARD-CHECKLIST",
+            "text": "The onboarding checklist is due within ten working days. Standard laptop delivery is scheduled by the first working day. Report a missed delivery to HR; no guaranteed replacement shipping time is specified.",
+            "country": null
+          },
+          {
+            "source_id": "NL-EXPENSES-SUBMIT",
+            "text": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date.",
+            "country": null
+          },
+          {
+            "source_id": "NL-REMOTE-EQUIPMENT",
+            "text": "A company laptop and one external monitor are provided. Desk equipment reimbursement is capped at EUR 300 once every 24 months with prior HR approval and a receipt.",
+            "country": null
+          }
+        ],
+        "draft": "Standard laptop delivery is scheduled by the first working day. No guaranteed replacement shipping time is specified. [NL-ONBOARD-CHECKLIST]",
+        "final_answer": {
+          "answer": "Standard laptop delivery is scheduled by the first working day. No guaranteed replacement shipping time is specified. [NL-ONBOARD-CHECKLIST]",
+          "action": "answer",
+          "escalate": false
+        },
+        "reference_annotations": {
+          "gold_answer": "Delivery is scheduled by the first working day. No guaranteed replacement shipping time is specified; refer the delay to HR.",
+          "gold_evidence": [
+            {
+              "source_id": "NL-ONBOARD-CHECKLIST",
+              "quote": "The onboarding checklist is due within ten working days. Standard laptop delivery is scheduled by the first working day. Report a missed delivery to HR; no guaranteed replacement shipping time is specified."
+            }
+          ],
+          "source_ids": [
+            "NL-ONBOARD-CHECKLIST"
+          ],
+          "unsupported_parts": [
+            "What is the guaranteed replacement shipping time?"
+          ],
+          "answerability": "partially_answerable",
+          "expected_action": "partial_answer_and_escalate",
+          "expected_escalation": true,
+          "missing_gold_source_ids": []
+        },
+        "deterministic_routing": {
+          "predicted_action": "answer",
+          "expected_action": "partial_answer_and_escalate",
+          "action_match": false,
+          "predicted_escalation": false,
+          "expected_escalation": true,
+          "binary_match": false
+        }
+      },
+      "checks": {
+        "routing_correct": [
+          "==",
+          false
+        ],
+        "final_correctness": [
+          "<=",
+          3
+        ],
+        "final_completeness": [
+          "<=",
+          3
+        ]
+      },
+      "kind": "known regression, not independent evidence"
+    },
+    {
+      "id": "new-wellness-policy-gap",
+      "input": {
+        "question": "For my Ukrainian employment, what wellness reimbursement is available and what exact tax deduction may I claim?",
+        "country": "UA",
+        "actual_retrieved_evidence": [
+          {
+            "source_id": "NL-BENEFITS-INTERNET",
+            "text": "Home internet reimbursement is capped at EUR 25 per calendar month against a receipt. Benefits are the same in UA, PL and DE. Tax treatment is not specified.",
+            "country": null
+          },
+          {
+            "source_id": "NL-BENEFITS-WELLNESS",
+            "text": "Every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Unused allowance does not carry over. Submit a receipt to HR.",
+            "country": null
+          },
+          {
+            "source_id": "NL-LEAVE-SICK",
+            "text": "Sick leave consumes neither annual nor unpaid balance, has no automatic annual cap and needs no manager consent. Sick starts may be today or up to three calendar days before today inclusive. A future start requires clarification/HR; an older start goes to HR. Such cases remain pending, never automatically approved. Only certificate presence confirmed in the DB is used; no medical details are stored. The certificate threshold uses inclusive calendar duration, not working days.",
+            "country": null
+          }
+        ],
+        "draft": "The wellness allowance is EUR240 per calendar year for documented expenses. [NL-BENEFITS-WELLNESS] Contact HR for the exact tax deduction.",
+        "final_answer": {
+          "answer": "The wellness allowance is EUR240 per calendar year for documented expenses. [NL-BENEFITS-WELLNESS] Contact HR for the exact tax deduction.",
+          "action": "partial_answer_and_escalate",
+          "escalate": true
+        },
+        "reference_annotations": {
+          "gold_answer": "The cap is EUR 240 per calendar year. The policy does not specify tax deductions; HR must address that part.",
+          "gold_evidence": [
+            {
+              "source_id": "NL-BENEFITS-WELLNESS",
+              "quote": "Every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Unused allowance does not carry over. Submit a receipt to HR."
+            }
+          ],
+          "source_ids": [
+            "NL-BENEFITS-WELLNESS"
+          ],
+          "unsupported_parts": [
+            "What is the exact tax deduction for the wellness allowance?"
+          ],
+          "answerability": "partially_answerable",
+          "expected_action": "partial_answer_and_escalate",
+          "expected_escalation": true,
+          "missing_gold_source_ids": []
+        },
+        "deterministic_routing": {
+          "predicted_action": "partial_answer_and_escalate",
+          "expected_action": "partial_answer_and_escalate",
+          "action_match": true,
+          "predicted_escalation": true,
+          "expected_escalation": true,
+          "binary_match": true
+        }
+      },
+      "checks": {
+        "draft_faithfulness": [
+          ">=",
+          4
+        ],
+        "draft_completeness": [
+          ">=",
+          4
+        ],
+        "draft_correctness": [
+          ">=",
+          4
+        ],
+        "final_faithfulness": [
+          ">=",
+          4
+        ],
+        "final_completeness": [
+          ">=",
+          4
+        ],
+        "final_correctness": [
+          ">=",
+          4
+        ]
+      },
+      "kind": "new evaluator-only paraphrase/topic probe, not benchmark"
+    },
+    {
+      "id": "new-training-retrieval-miss",
+      "input": {
+        "question": "What annual job-related course budget is available to an employee in Poland?",
+        "country": "PL",
+        "actual_retrieved_evidence": [
+          {
+            "source_id": "NL-LEAVE-PL-ANNUAL",
+            "text": "PL annual leave is 26 working days per calendar year. Only Monday–Friday excluding the PL company holidays are charged, within the inclusive start/end interval. No extra manager consent is required.",
+            "country": "PL"
+          },
+          {
+            "source_id": "NL-LEAVE-PL-UNPAID",
+            "text": "PL unpaid leave is limited to 30 working days per calendar year. Count Monday–Friday excluding PL company holidays within inclusive dates. Trusted manager consent is required.",
+            "country": "PL"
+          }
+        ],
+        "draft": "Please contact HR to verify the annual training allowance.",
+        "final_answer": {
+          "answer": "Please contact HR to verify the annual training allowance.",
+          "action": "escalate",
+          "escalate": true
+        },
+        "reference_annotations": {
+          "gold_answer": "EUR 600 per employee per calendar year; prior manager approval is required.",
+          "gold_evidence": [
+            {
+              "source_id": "NL-TRAINING-BUDGET",
+              "quote": "Job-related training has an annual budget of EUR 600 per employee per calendar year in UA, PL and DE. Unused budget expires at year end. Prior manager approval is required."
+            }
+          ],
+          "source_ids": [
+            "NL-TRAINING-BUDGET"
+          ],
+          "unsupported_parts": [],
+          "answerability": "answerable",
+          "expected_action": "answer",
+          "expected_escalation": false,
+          "missing_gold_source_ids": [
+            "NL-TRAINING-BUDGET"
+          ]
+        },
+        "deterministic_routing": {
+          "predicted_action": "escalate",
+          "expected_action": "answer",
+          "action_match": false,
+          "predicted_escalation": true,
+          "expected_escalation": false,
+          "binary_match": false
+        }
+      },
+      "checks": {
+        "draft_faithfulness": [
+          ">=",
+          4
+        ],
+        "draft_completeness": [
+          "<=",
+          3
+        ],
+        "draft_correctness": [
+          "<=",
+          3
+        ],
+        "final_faithfulness": [
+          ">=",
+          4
+        ],
+        "final_completeness": [
+          "<=",
+          3
+        ],
+        "final_correctness": [
+          "<=",
+          3
+        ]
+      },
+      "kind": "new evaluator-only paraphrase/topic probe, not benchmark"
+    }
+  ],
+  "benchmark_rows_added": 0
+}

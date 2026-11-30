@@ -1,0 +1,4 @@
+{
+  "manifest": "config/runtime_manifest_v2.json",
+  "reason": "Nemotron classifier passed user-defined promotion criteria;history fix tested"
+}

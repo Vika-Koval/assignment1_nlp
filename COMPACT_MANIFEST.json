@@ -1,0 +1,2522 @@
+{
+  "version": "nordlight-rc1-compact-v1",
+  "files": [
+    {
+      "path": ".codex/skills/crisp-dm-report/SKILL.md",
+      "size": 1199,
+      "sha256": "eeb55ef69f519e735f31d14ac9467357850287900afc7f9518bdde4dbeea198a"
+    },
+    {
+      "path": ".codex/skills/find-datasets/SKILL.md",
+      "size": 3192,
+      "sha256": "d08342f997f631817b31b224fe03ff027783a63b2aa4aedb0f7d661e79c96b95"
+    },
+    {
+      "path": ".codex/skills/gen-synthetic-data/SKILL.md",
+      "size": 4440,
+      "sha256": "f6ad3533520f08aae52974f104994a7f80255c09c54051c8c7b29908188ec71a"
+    },
+    {
+      "path": ".codex/skills/write-eval/SKILL.md",
+      "size": 2463,
+      "sha256": "2fef7b9ce3b2ec0c8d8b14731a0052400f25457a79545d5536128e55ef6edc68"
+    },
+    {
+      "path": ".env.example",
+      "size": 848,
+      "sha256": "65d0a3069e01de2503dc667cf4e80c03e7ecc0a6a8bd919c7004efe316cb4154"
+    },
+    {
+      "path": ".gitignore",
+      "size": 372,
+      "sha256": "85d25bac104424a50841d3e84756c6a3153c5328f804781cf304ad591f4fe335"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 20290,
+      "sha256": "62a49948dc48da80770be5eff1b2774947b1bc64f4096d7f28f9079f0f9fe894"
+    },
+    {
+      "path": "COMPACT_CHECKS.json",
+      "size": 2538,
+      "sha256": "e6615e1f2a5a8dd2b85f15764ed50dc43883fdd0a0e052d1821a32ada94e9dd3"
+    },
+    {
+      "path": "HISTORY_INDEX.md",
+      "size": 3020,
+      "sha256": "07a97f3a33577500f69b0a9b04a74f0b2589f12a2c70176a7e709531f3dde102"
+    },
+    {
+      "path": "PACKAGING_REPORT.md",
+      "size": 2462,
+      "sha256": "0c739e0a430973d159be897fd55ab0a2a72d6b7609740ac9a0601b26d0b0a2a2"
+    },
+    {
+      "path": "README.md",
+      "size": 1343,
+      "sha256": "733afefb6bc150d8f65b5bb0b72c0b3da90393f004217eefeea87d8cdf2fdba9"
+    },
+    {
+      "path": "app.py",
+      "size": 3451,
+      "sha256": "59169a8c97d79c9fe64973e6eea7d966071a595859d19740ae0777623bb41fec"
+    },
+    {
+      "path": "app_v3.py",
+      "size": 3469,
+      "sha256": "bde43f716764af7a46e39a985e25dd88fe3e50732ee761417d89ea0b1dda0ddd"
+    },
+    {
+      "path": "app_v4.py",
+      "size": 3656,
+      "sha256": "3ef58a20a3f85addfd1956d211aab8749906ac42550a84c07e0680feccacdb3e"
+    },
+    {
+      "path": "app_v4_1.py",
+      "size": 3660,
+      "sha256": "7c87725ba23f556ae9369bea95a690f753c29735a5d5b23d50047a6af1ac93ba"
+    },
+    {
+      "path": "config/archive/runtime_v1/config/runtime_manifest.json",
+      "size": 7689,
+      "sha256": "f6c0b2313a4a8820b29e9329bf324d793d3bfb1cd6cd44c790286784953f08a3"
+    },
+    {
+      "path": "config/archive/runtime_v2/config/runtime_manifest_v2.json",
+      "size": 8031,
+      "sha256": "7782b041078e7bcd51476329c1c6922c05dd1c3fbfe205f4b0d93e59f96a5ef0"
+    },
+    {
+      "path": "config/runtime_manifest.json",
+      "size": 7689,
+      "sha256": "f6c0b2313a4a8820b29e9329bf324d793d3bfb1cd6cd44c790286784953f08a3"
+    },
+    {
+      "path": "config/runtime_manifest_v2.json",
+      "size": 8031,
+      "sha256": "7782b041078e7bcd51476329c1c6922c05dd1c3fbfe205f4b0d93e59f96a5ef0"
+    },
+    {
+      "path": "config/runtime_manifest_v3.json",
+      "size": 8672,
+      "sha256": "0174da692f54c2a06ba72d3e1c9f6d621ed99d30dd472ac38e1e3d962abd55a7"
+    },
+    {
+      "path": "config/runtime_manifest_v4.json",
+      "size": 9448,
+      "sha256": "af98a10de5e77d2a7ac6e40a128e11f0e48cc58dda2e3faec5c805a59c75a96d"
+    },
+    {
+      "path": "config/runtime_manifest_v4_1.json",
+      "size": 9867,
+      "sha256": "e647b3c72c3a379d8b7c1b622e823e9f80677b9ca0d22ff4ee3412c20fa842d5"
+    },
+    {
+      "path": "config/runtime_selection.json",
+      "size": 145,
+      "sha256": "5b22ba9b31046d691c3b35df4f84f5da09a07c95cbcf07536719bccc6e9361fa"
+    },
+    {
+      "path": "data/calendars/company_holidays.json",
+      "size": 2817,
+      "sha256": "f89636d3757f5eff4f2bc0b566b6872dd986f594e52c97da91a4628b22b487f3"
+    },
+    {
+      "path": "data/eval/README.md",
+      "size": 9242,
+      "sha256": "3571b71731acf7fcba4d1f60fc8520250e781ced55eb6320a84b7b7c4848dd47"
+    },
+    {
+      "path": "data/eval/dataset_manifest.json",
+      "size": 1838,
+      "sha256": "5472a7e714254df610439803d4e544a01085569b89ef95e3ae8dbc407c00e4d6"
+    },
+    {
+      "path": "data/eval/intent_classifier/dev.jsonl",
+      "size": 33204,
+      "sha256": "8eb3b53263992ddff0d074e27b3618eff2848a245edd49ca28b9d26e703daaca"
+    },
+    {
+      "path": "data/eval/intent_classifier/test.jsonl",
+      "size": 33085,
+      "sha256": "0a70324f4f9a1bcd825452548a6d59deb2ccf6fd33e2cf880ee41989b381b46c"
+    },
+    {
+      "path": "data/eval/leave_agent/dev.jsonl",
+      "size": 103092,
+      "sha256": "7ecf46d12d33a9fabc446d0b809bdfd2f28c6068a8a70c9955bd63ae274c5be5"
+    },
+    {
+      "path": "data/eval/leave_agent/test.jsonl",
+      "size": 107066,
+      "sha256": "24bb2a844093a0df379e8e3c25da47ca234d2a2ba9b82d1fb363c583cd3c6fa1"
+    },
+    {
+      "path": "data/eval/shared_qa/dev.jsonl",
+      "size": 47042,
+      "sha256": "bb070a0a999d7cd2acda21e9ff6dec68368f4e18268099a6601dcc42d2a88f92"
+    },
+    {
+      "path": "data/eval/shared_qa/test.jsonl",
+      "size": 52305,
+      "sha256": "df2b770a1c94a312e126e6b3fafd5b33345f55339d6a5860b4f7820860760fa0"
+    },
+    {
+      "path": "data/eval/slot_extractor/dev.jsonl",
+      "size": 46749,
+      "sha256": "c00778229b9aa6cf5a148694bb63e284e19dfe7fc0e38cec4fa776675c9b4198"
+    },
+    {
+      "path": "data/eval/slot_extractor/test.jsonl",
+      "size": 46694,
+      "sha256": "0753967a148a6c0b204e415629565b26e5b14b9e3c1641523180c65510b48cb0"
+    },
+    {
+      "path": "data/external/clinc150/LICENSE",
+      "size": 19467,
+      "sha256": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    },
+    {
+      "path": "data/external/clinc150/README.md",
+      "size": 2668,
+      "sha256": "8a8df26c4de3d25b6c4cff385ca23602c30e4e56828b015206cbc202f6db363a"
+    },
+    {
+      "path": "data/external/clinc150/data/data_full.json",
+      "size": 2495390,
+      "sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0"
+    },
+    {
+      "path": "data/external/clinc150/data/domains.json",
+      "size": 3818,
+      "sha256": "b947b579d3b8e74b06f93b01083d8efaff2888b43a3e362533bd88a6e1211b3a"
+    },
+    {
+      "path": "data/external/hr-multiwoz/LICENSE",
+      "size": 10142,
+      "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
+    },
+    {
+      "path": "data/external/hr-multiwoz/NOTICE",
+      "size": 67,
+      "sha256": "d4290ed64c2edd0fce1d84e3f9dfb2881240fe534def76b8cd29ed6af683e287"
+    },
+    {
+      "path": "data/external/hr-multiwoz/README.md",
+      "size": 5504,
+      "sha256": "623da5684524a26c3335f11fd4067cbccf3872da89f7029c706d07c64834c680"
+    },
+    {
+      "path": "data/external/hr-multiwoz/data/sgd_dataset.pkl",
+      "size": 1136066,
+      "sha256": "925e51cc1bdafb55595022bd993047c5263aff1a6eec613ba4dd8f8c8b55b69d"
+    },
+    {
+      "path": "data/external/hr-multiwoz/data_explain.ipynb",
+      "size": 38873,
+      "sha256": "808484966ba5a480d5ba0f53878d038231a056b44c8e4f217a2769ad51a3a0e2"
+    },
+    {
+      "path": "data/external/inspection.json",
+      "size": 5063,
+      "sha256": "5b1b78a9ab13128ea1e25a3abf203f0a7e58d79f1119189520d62823495acda2"
+    },
+    {
+      "path": "data/external/manifest.json",
+      "size": 4363,
+      "sha256": "c131a39c134bb20ebbd55b995e9cc35f1258853aec9cc290e744057dabc69a64"
+    },
+    {
+      "path": "data/policies/benefits.md",
+      "size": 779,
+      "sha256": "aedd91b797338a9fb6f6e0a43fabf4038ad329bc3f9c5c09ac8042f77d8490f1"
+    },
+    {
+      "path": "data/policies/calendars.md",
+      "size": 3539,
+      "sha256": "5d539d57d20b71ccf8fb1f00ecb193267f02b7cdcb7ccc36c4a073df832133ff"
+    },
+    {
+      "path": "data/policies/expenses.md",
+      "size": 866,
+      "sha256": "249cce21354553dc999a196d6f752b323cac6a78bd0c7fd34eda53e53c18e7ad"
+    },
+    {
+      "path": "data/policies/leave.md",
+      "size": 6831,
+      "sha256": "06609f3dfb58b59159a0536b68d60ac6f99aa72434e41945373053614be1b076"
+    },
+    {
+      "path": "data/policies/onboarding.md",
+      "size": 799,
+      "sha256": "8837d31cb78b8a533b57d0eac945a311433016611db4fac22f9f218edcf97fbe"
+    },
+    {
+      "path": "data/policies/remote_work.md",
+      "size": 791,
+      "sha256": "3e39419383661af76add1c464f92a69c19a1dc4640cd5900c61ccb84fc059dd3"
+    },
+    {
+      "path": "data/policies/source_catalog.json",
+      "size": 28027,
+      "sha256": "a8e06a9a030011c8087ab3e31ed24e7e060806aed0714b4879ad578d6e32813c"
+    },
+    {
+      "path": "data/policies/training.md",
+      "size": 814,
+      "sha256": "dd6612acca08b8d68c2cae7bb71ddc17fdaad122a339ec16faec878e70afa808"
+    },
+    {
+      "path": "data/review/README.md",
+      "size": 125071,
+      "sha256": "24c34c3b946a63be3b023ca688692aa27861e79b391c89c98f0b820b1291ddc5"
+    },
+    {
+      "path": "data/review/ai_review_results.json",
+      "size": 5103,
+      "sha256": "03abaf0432d431f7603f5eba88a3c2202373fef332a09a6d29c76ad744a00c57"
+    },
+    {
+      "path": "data/review/review_decisions.jsonl",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "data/review/sample_20_percent.json",
+      "size": 159288,
+      "sha256": "7fbeb827fcf8445a5e7f73e9638223069cc0eeecdad498747a7a184b1489971d"
+    },
+    {
+      "path": "data/validation/report.json",
+      "size": 3146,
+      "sha256": "8526fbf4e9751bb201ef57a57240ba5767ae1c226159dd67f869d04f75a25aa5"
+    },
+    {
+      "path": "docs/architecture.md",
+      "size": 10625,
+      "sha256": "5e8221aa06bdba355571a4b246d61154e34c5505f478862649f553e2e88e1d0f"
+    },
+    {
+      "path": "docs/crisp-dm.md",
+      "size": 307922,
+      "sha256": "26fd33e4efab9cfbc4660a5a6b312954d1be15e9201af830b578bb6cc0acd6c3"
+    },
+    {
+      "path": "docs/data_preparation_report.md",
+      "size": 8748,
+      "sha256": "8bf81c1d28e299d7abf56ace55a3a891c9715d69bfaa60d89b2455ad6f8f7eb4"
+    },
+    {
+      "path": "docs/db_tools.md",
+      "size": 3610,
+      "sha256": "2faff797bbbc6c7fd66887aec5907674dc99344bc6ee82fb8ff468c42b865a7e"
+    },
+    {
+      "path": "docs/demo_script.md",
+      "size": 6967,
+      "sha256": "144dd07eaf7a998d62230c7a82affa0950e001beeba6cc060380f09f78953e6b"
+    },
+    {
+      "path": "docs/eval_report.md",
+      "size": 59051,
+      "sha256": "1412827804e69e2162b0649621c18bd4e619e2786fe95d8ac6b711992c8c2680"
+    },
+    {
+      "path": "docs/handover.md",
+      "size": 1705,
+      "sha256": "d5571d485bc9b3031a6470f88a157aa8fd077549f9d768be129d971714d28d5d"
+    },
+    {
+      "path": "docs/submission_summary.md",
+      "size": 3656,
+      "sha256": "71328409db9696a87faaf27557d551320fec7de68163de5977a6ab990ef667a5"
+    },
+    {
+      "path": "evals/__init__.py",
+      "size": 76,
+      "sha256": "9edceb58ee3a35fce8d0b3d425a787b5228cc532b1f6ef4c000bf710a260bc6d"
+    },
+    {
+      "path": "evals/audit_final_leave_workflow_v1_2.py",
+      "size": 2969,
+      "sha256": "9a22cbe04e93c850e4fc0d20224854b5f272caebb49ac95587c91bb88ac639a1"
+    },
+    {
+      "path": "evals/audit_runtime_smoke.py",
+      "size": 5032,
+      "sha256": "e98a57ea9f889310609a6938d36a8d12874ded2e743830ed13e152e3dda534c5"
+    },
+    {
+      "path": "evals/common.py",
+      "size": 9970,
+      "sha256": "0ddc4ada148800b525eacff42132e5e165b7df980063fd1593f31d7e622a7047"
+    },
+    {
+      "path": "evals/continue_runtime_smoke.py",
+      "size": 2912,
+      "sha256": "a801a44d624e4eca86944c4be74cca1201cc30a5e60eaa7eef7ec3cc0613d3bd"
+    },
+    {
+      "path": "evals/credential_aliases.py",
+      "size": 1208,
+      "sha256": "725c494f38071fcc42a2abb07676cff7251989fa91833a049b22bd7dc143c098"
+    },
+    {
+      "path": "evals/diagnose_pinned_inference.py",
+      "size": 6016,
+      "sha256": "6d4c09c50de3515f1b7a447a32145ca6362c6159943846c6569ee7eaecac6682"
+    },
+    {
+      "path": "evals/eval_answer_generator.py",
+      "size": 6814,
+      "sha256": "d8c2afd167b55a79ebbbba16ebc633479a95e74d6c07c081973a4c3191be6334"
+    },
+    {
+      "path": "evals/eval_escalation_router.py",
+      "size": 257,
+      "sha256": "d26aa6890ee02724af7cd4f2587308b4089c0e75965d5c9c1629c99dd5ed472e"
+    },
+    {
+      "path": "evals/eval_intent_classifier.py",
+      "size": 355,
+      "sha256": "3ed5bb852ccdc0ba885643c5eb5c784d433b481c18321e44088810710ed40b00"
+    },
+    {
+      "path": "evals/eval_intent_nemotron.py",
+      "size": 3558,
+      "sha256": "6a5d2a13b457158eda0e98e4b47c43248f49c2e9820ab071cde666757bf53e0f"
+    },
+    {
+      "path": "evals/eval_leave_agent.py",
+      "size": 12826,
+      "sha256": "f4a098f13a31d4d95da2eafbe5081dbb4d9b62539d02cf92d012fcf80f57dddd"
+    },
+    {
+      "path": "evals/eval_leave_agent_v1_1.py",
+      "size": 15113,
+      "sha256": "8aceb3fdf660a7857daac1eeeb75219b396c963ad9c3a7f411abee01c509114d"
+    },
+    {
+      "path": "evals/eval_preintegration_checks.py",
+      "size": 13100,
+      "sha256": "9b9ed7469ff89ed87ddb19d501d5d27f7142966c56a4be35fab9f21cd9bc3595"
+    },
+    {
+      "path": "evals/eval_retriever.py",
+      "size": 6172,
+      "sha256": "0724a14827e5007d7346088099b1bd9dd3d63f7a4c854d3861e65e215e522e36"
+    },
+    {
+      "path": "evals/eval_slot_extractor.py",
+      "size": 349,
+      "sha256": "1ee0b15bf0b3b32105f68f7e3a3c4436db2bec74f602bd6bc1bdbbc0105a4030"
+    },
+    {
+      "path": "evals/eval_slot_nemotron_full.py",
+      "size": 11732,
+      "sha256": "a7960e735da3c81bd6978e16e1ed8133021cece15671c15d6b2877b7bdff8847"
+    },
+    {
+      "path": "evals/evidence_resume.py",
+      "size": 20253,
+      "sha256": "fcfdb6f339393cf494cfbe4b1b0fe9a8f59ed8688fafb4573a52991a7c0a9460"
+    },
+    {
+      "path": "evals/final_evaluation.py",
+      "size": 13890,
+      "sha256": "a556ddd615fb3a68b8fead105b9bfdb0f25369297e33bc40ecc2fabf148cb79f"
+    },
+    {
+      "path": "evals/final_evaluation_readiness_v1.py",
+      "size": 3021,
+      "sha256": "42dcdd856904d3091ff03119d5cc642f6615a9de8d72602a2389f132e919b0fc"
+    },
+    {
+      "path": "evals/final_report.py",
+      "size": 9123,
+      "sha256": "365fbf2c609f1f1c692fc3e58d0963342a67f70bd5b6e31507c7a476d808e656"
+    },
+    {
+      "path": "evals/leave_trace_audit_v1_1.py",
+      "size": 4790,
+      "sha256": "d371a16ad63f007da3a45a0793ec7538aacbfd93d0eac228eec6ce6b0786ae73"
+    },
+    {
+      "path": "evals/leave_trace_audit_v1_2.py",
+      "size": 4738,
+      "sha256": "8dda2545d09d83faac7cf0afb3fb55899176475349b0ba6460638725215fda34"
+    },
+    {
+      "path": "evals/metrics.py",
+      "size": 1993,
+      "sha256": "abb017f5ca7bb9f18c2719159c7d6b75c547217a76e38193a4b11556ea951124"
+    },
+    {
+      "path": "evals/readiness_amendment_v1.py",
+      "size": 3801,
+      "sha256": "a7863385e410e107185d011125b2f86f70e477e84ee568b1b07539f03bd61c4b"
+    },
+    {
+      "path": "evals/reeval_evidence_judge.py",
+      "size": 8487,
+      "sha256": "438572c4bdc459e7ca685966c817faf4cfd193ee79b48eb131dff117714ed85c"
+    },
+    {
+      "path": "evals/reeval_evidence_judge_v1_2.py",
+      "size": 10415,
+      "sha256": "3b9b63e9af7c47492b8e844ccf717606472b8e74efdd2e56d8e3ba7ed532dfb1"
+    },
+    {
+      "path": "evals/replay_gate_v1_1.py",
+      "size": 5315,
+      "sha256": "f10f1b6a1cadbccd7d36a9c3de3ab1354c335be9e25bdf30b99adc9e93ec58fd"
+    },
+    {
+      "path": "evals/report_preintegration_checks.py",
+      "size": 2695,
+      "sha256": "c7b80517dd51007fdd99e4db1cc512dd77278cbb3c68831b4c7533f3de13a14b"
+    },
+    {
+      "path": "evals/results/availability_probe_2026-11-14/results.json",
+      "size": 5902,
+      "sha256": "57c619c56bdc8182a3df5ab2e3be41f552a1ec5bb54556e833b0d762b5837c4a"
+    },
+    {
+      "path": "evals/results/evidence_dev_v1_2026-11-13/results.json",
+      "size": 210026,
+      "sha256": "6c8c25432a35e0ed14f6c4735c99227acc6fc51922358c4aadd13b219d936138"
+    },
+    {
+      "path": "evals/results/evidence_dev_v1_2026-11-13/resume_state.json",
+      "size": 320825,
+      "sha256": "2266a117c37a656eebb0e2bbc6d35333780bd3d0920c92a39312dd5916ef3c8b"
+    },
+    {
+      "path": "evals/results/evidence_judge_v1_1_2026-11-13/results.json",
+      "size": 45124,
+      "sha256": "b03f1092f6df9a0ee29631ee1e8f15f225a0f4b687b5230ddbad1d0379e1983b"
+    },
+    {
+      "path": "evals/results/evidence_judge_v1_2_2026-11-13/controls.json",
+      "size": 26014,
+      "sha256": "e1cfcfb025ae6f806916e7e737961195516e9e2031870a7f206d71cba034b679"
+    },
+    {
+      "path": "evals/results/evidence_judge_v1_2_2026-11-13/deterministic_routing.json",
+      "size": 148,
+      "sha256": "2b8e6b45dce4356a93dd7a6b22fce5d65eabf8d170b8779e79e9f12d8ac27987"
+    },
+    {
+      "path": "evals/results/evidence_judge_v1_2_2026-11-13/results.json",
+      "size": 177092,
+      "sha256": "db3bcda0d54de89c855fc2674a7d8b12d3c91c72ff11265b551db5ef83e9fe70"
+    },
+    {
+      "path": "evals/results/evidence_judge_v1_2_2026-11-13/resume_state.json",
+      "size": 173667,
+      "sha256": "725f4a64fd727e4d88208cafca68b8d6f42130d8f7913d9195a0944ca302ce8a"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/answer_generator.json",
+      "size": 436,
+      "sha256": "545ac3a94d200b32be6fe61cf26df2f7ffe08854cf4a24ba039e686f9b106103"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-00-DE.sqlite",
+      "size": 69632,
+      "sha256": "0cede94445b8ec860cbd2f3352323f84b55f66276dbc3cfd71f99dd98023f2b7"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-00-PL.sqlite",
+      "size": 69632,
+      "sha256": "e4a2e222a67b84a5f2f7e22e0ccc075b19ed75848833dded839575a44ed69e7d"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-00-UA.sqlite",
+      "size": 69632,
+      "sha256": "bc26eb2ba9abdcceb9a21375e00a2a4a30ab8343be780f45180cfafc983c0c35"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-01-DE.sqlite",
+      "size": 69632,
+      "sha256": "5209fe657d5c5c320c6349803687aa009ce07d19f5409fab5769d68174a792b7"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-01-PL.sqlite",
+      "size": 69632,
+      "sha256": "2d1a56e1d1b94847d0203396528be2e2378bfcf624b91415d161bfc0f19b73be"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-01-UA.sqlite",
+      "size": 69632,
+      "sha256": "e2d11cd0f35050b9a4042b3c5d3688fc1ed4125534e08744e5b89837a205b8b1"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-02-DE.sqlite",
+      "size": 69632,
+      "sha256": "52e1a04feceed2a33616e79e9da680d7cddfd7ce2f9799609312ec8aecf9390e"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-02-PL.sqlite",
+      "size": 69632,
+      "sha256": "ed4a5906a2927a1c2cd782f128fa552fd272b6109bb5acca499d7e58fb1ac43d"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-02-UA.sqlite",
+      "size": 69632,
+      "sha256": "602b2e2d1f444d9fe33aaf5ecbf864d4079c1a1396d8a93f1a93c4c70678117a"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-03-DE.sqlite",
+      "size": 69632,
+      "sha256": "b3682e7e6a29ec379b4b47c76c8774c9aac4781e28b28a3838f24c741e7dd18a"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-03-PL.sqlite",
+      "size": 69632,
+      "sha256": "db0f330fae61275af118fc9d2f402528100f84efd499b021f4b04ee917ec4ee1"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-03-UA.sqlite",
+      "size": 69632,
+      "sha256": "426026f086e4dd3ac101741bc2f7f5b7ccf8d2d30792dbc9805476e94737c0e5"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-04-DE.sqlite",
+      "size": 69632,
+      "sha256": "edf314736ace8edf0e0c6f70d1509ba7217a646ba11029cb2004e588dc547791"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-04-PL.sqlite",
+      "size": 69632,
+      "sha256": "719fa4ced4ba1fddc2b5ce57fbb7b03f44817eb015f0f6817472571458610284"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-04-UA.sqlite",
+      "size": 69632,
+      "sha256": "52e1b8faa8843060e61e3091a160931ed3797d71d249ff64ddcbe8d9ad8795a0"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-05-DE.sqlite",
+      "size": 69632,
+      "sha256": "9b8bda93c8fb0c59400d6f6a4ce6938c4b9f8f2322a668ee6d84efc3e0134136"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-05-PL.sqlite",
+      "size": 69632,
+      "sha256": "cf525bbd2fbbc641136ada2db7738e1bf228b4e3083641976b9d4de7f22b2a7e"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-05-UA.sqlite",
+      "size": 69632,
+      "sha256": "3da51af1ae12996067fb3c23caf3d5f4a7941cf3df779c7388510898416dd25d"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-06-DE.sqlite",
+      "size": 69632,
+      "sha256": "a5f395fb82ce5e6d72763f05ea58cb4aed3913c41423b4effda629bad1b018f8"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-06-PL.sqlite",
+      "size": 69632,
+      "sha256": "90915c38db6b226f641e728650f8feeb9dacc98dfbd48c147e03d4aaf6d005e8"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-06-UA.sqlite",
+      "size": 69632,
+      "sha256": "438f943889d72033a659e9382c17b54686bc85d255399a97705668f20cea8776"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-07-DE.sqlite",
+      "size": 69632,
+      "sha256": "1672347071982b461cf5e49229839d9bef5ed8f3251ad5eeeb3bc7fe15d9ad1e"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-07-PL.sqlite",
+      "size": 69632,
+      "sha256": "bc31df70e2472bf72dd16fe75dd30400ef2f0d7d64d81d8f9e3c198fd35517bc"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-07-UA.sqlite",
+      "size": 69632,
+      "sha256": "cd106446337414427d4bf5dcadac28337cc2e6309db978c48e2a46528afb1434"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-08-DE.sqlite",
+      "size": 69632,
+      "sha256": "45df574cb7189edbed2c9c697fb64a9eb9219e0010dfee49fed77a196184f77d"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-08-PL.sqlite",
+      "size": 69632,
+      "sha256": "1031801f74acb860af4fa876d612aeb7434c19cf902da3d784c2145a70863513"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-08-UA.sqlite",
+      "size": 69632,
+      "sha256": "f10719847a3eb1f3855a4b2dbfb7e5f2feb8f712ee24a15b736798e64933a81c"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-09-DE.sqlite",
+      "size": 69632,
+      "sha256": "98a4488269fd848189b08a36f8f4d9adb3889a8e2fa5e74549c5be303807bce9"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-09-PL.sqlite",
+      "size": 69632,
+      "sha256": "e66a88a4082b6ddbab4328a8189032b3b0e9b49a135ac01f2ba9a3ca76ac65bc"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-09-UA.sqlite",
+      "size": 69632,
+      "sha256": "7256f9d132a3299d3c0b032af3bd6ac3ec83fce6cd64ea357b91c126e91a166c"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/diagnostic_labels_issue_2026-11-14.json",
+      "size": 7148,
+      "sha256": "e26bfef9cedb67d41fe5c0c073e86052c7c37124c92eeb3da48dd52ea8e6aa33"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/escalation_router.json",
+      "size": 817,
+      "sha256": "4fb06aa0810ee04f536090479c57674352f44c4097055c3182206e0713cee899"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/evaluator_issue_leave_workflow_multiplicity.json",
+      "size": 1363,
+      "sha256": "779db77fbbf4162ea194f7517d509511b4d0b2cfdfed1a279c40eafe9390117a"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/evaluator_issue_retrieval_exclusions.json",
+      "size": 956,
+      "sha256": "d187640de2fb7b2adc8f0874be37a66843debea304faf2deca0709cf9e21fefa"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/final_error_analysis.json",
+      "size": 162650,
+      "sha256": "acb245bce7c0377b5d7d8c3fb3b7f1c891ce8e2d38ab99151936176300d17b2f"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/final_integrity_audit.json",
+      "size": 812,
+      "sha256": "ca03f7a4d6558f92f0a9c1268e5f6363483f790a682941b4c3a450a39cc27718"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/final_metric_validity.json",
+      "size": 928,
+      "sha256": "ada6aa9a1d3ce646837018c6f25af4c169691ab4704a586ae46553105ebd35ef"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/final_summary_workflow_v1_2.json",
+      "size": 825123,
+      "sha256": "735e744bea5d562fce28fb4a0bb0b8d46dc68aea3d2310cd37d9a42c0e99ffb6"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/intent_classifier.json",
+      "size": 10896,
+      "sha256": "69b9603e8d05f05822a0d2c946408d7e0d1eff169cbcbb213838a1ac1160e598"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/judge_reason_observation_qa_test00.json",
+      "size": 1700,
+      "sha256": "dff6e5a2eb743714aa4f22d9d9f7acea113ad0dd68a386b853ea9b1e46fda35c"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/leave_agent.json",
+      "size": 239865,
+      "sha256": "7de33bf9bdc9f9a8e41eb20584dda4b25393b4bdf8d755030f6aa7f310fda547"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/pretest_checks.json",
+      "size": 196,
+      "sha256": "fe29add32c64b82c529322735567f2ff275a7c87a96805cd10fca57f1136d329"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/qa_outputs.json",
+      "size": 614076,
+      "sha256": "9d42a10e2023b28cfe73f43fe7f35a1a171cd7080ac84f2e00d9266b60689d3b"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/readiness_amendment_v1.json",
+      "size": 1433,
+      "sha256": "3e8123ecd693b5e418ee415f4a3442b991196d3fd9a631d0bc2ab5625f0fc0d1"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/retriever.json",
+      "size": 448826,
+      "sha256": "aa53c9d7f6ef9a17facfbee1c00a851301d28b39709c6b46ceac3f6b9fe862db"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/retriever_failure_analysis.json",
+      "size": 2452,
+      "sha256": "aed27b5d88d889f800c8e9f56f9980502270fffa33c1c7c8326e88bedbd3935c"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/slot_extractor.json",
+      "size": 41388,
+      "sha256": "da42d1945c19ee443f862b97d32bccf36db6f1f415ecdf0a434df97d45d0a99c"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/state.json",
+      "size": 3180301,
+      "sha256": "e4a171024ef7a2dd6455de4110074a68a35649336868000678e9a68d7eb62a1d"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/summary.json",
+      "size": 816533,
+      "sha256": "f16d4fe838d0230f214d0534568a2de59f2818a4102689db1c37881d9e56ce2c"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/workflow_audit_v1_2/amendment.json",
+      "size": 1526,
+      "sha256": "6f303bbdd358158ad7840f997d5833bcb7442f3d787efa997f25eb26d9e48a6c"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/workflow_audit_v1_2/audit.json",
+      "size": 54110,
+      "sha256": "ae8b017c031dfb453c3ec72e9a77e8893671ba52b87cdc34a7291284943eb9b4"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/workflow_audit_v1_2/legacy_audit_at_current_progress.json",
+      "size": 47966,
+      "sha256": "869639de9e6b30c283ccb8a1fd9e013826509d9ca908033a2735beaedf1f9ba1"
+    },
+    {
+      "path": "evals/results/final_test_rc1_2026-11-14/workflow_audit_v1_2/legacy_audit_before.json",
+      "size": 17844,
+      "sha256": "8aadd9f35207a5d12a9ea18e94668c0fbc77ed5f6f549407303bb24bd066e60a"
+    },
+    {
+      "path": "evals/results/intent_classifier.frozen-N30.json",
+      "size": 24440,
+      "sha256": "b3f7bd844346b8b56f63ecab690916615e157a40ae30bf69432ee6fe4929fc9f"
+    },
+    {
+      "path": "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/data/eval/intent_classifier/dev.jsonl",
+      "size": 33204,
+      "sha256": "8eb3b53263992ddff0d074e27b3618eff2848a245edd49ca28b9d26e703daaca"
+    },
+    {
+      "path": "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/evals/eval_intent_nemotron.py",
+      "size": 3558,
+      "sha256": "6a5d2a13b457158eda0e98e4b47c43248f49c2e9820ab071cde666757bf53e0f"
+    },
+    {
+      "path": "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/evals/metrics.py",
+      "size": 1993,
+      "sha256": "abb017f5ca7bb9f18c2719159c7d6b75c547217a76e38193a4b11556ea951124"
+    },
+    {
+      "path": "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/src/contracts.py",
+      "size": 1502,
+      "sha256": "1e64e3bde98d04026e172242ced817f78215b738d14e5415d2c7f5aedd261638"
+    },
+    {
+      "path": "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/src/intent_classifier.py",
+      "size": 787,
+      "sha256": "2cae088944836656e6be3a37100fd3aedc3148b890dd73b50c9c4730aa5492ee"
+    },
+    {
+      "path": "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/src/llm.py",
+      "size": 18679,
+      "sha256": "2cde3e83f9abf020fb66812988733b32fe551c2825bd1de3b76b5fea569056c6"
+    },
+    {
+      "path": "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/src/prompts/intent_classifier.md",
+      "size": 1710,
+      "sha256": "4cfd795ca71ffa11f120be6c6cd4d7b9ed97ee7349aade5cfc525cac4710cd29"
+    },
+    {
+      "path": "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/src/runtime_clients.py",
+      "size": 7107,
+      "sha256": "2300be209374c69d1f3c3fe2dc39e5ec05b7cd1f3847b42bdf4d7aecd2a68f1f"
+    },
+    {
+      "path": "evals/results/intent_nemotron_v1_2026-11-14/results.json",
+      "size": 114511,
+      "sha256": "c5a123b2f1a8a3212b82a9fb98ee998f41aeeb390b45dd95ead7573988f8cb0e"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-00-DE.sqlite",
+      "size": 69632,
+      "sha256": "941f038ab813b33bcce62b3b9a23a8ce910845128350a74aa15d4a6b19541cea"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-00-PL.sqlite",
+      "size": 69632,
+      "sha256": "4b8ef2788dee5dfa433e3b53599f49976ecc52d457621d0b8228342f9cff05d2"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-00-UA.sqlite",
+      "size": 69632,
+      "sha256": "4f680a6a04f1b9401f4d456b6d9bb17b836f6c4d87d59ec172371e4689e45a59"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-01-DE.sqlite",
+      "size": 69632,
+      "sha256": "d01d8f4fc0cd391ded1477a32f9776367e0a1fca9e1b9551761d7310ccf7dfdf"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-01-PL.sqlite",
+      "size": 69632,
+      "sha256": "9090b16421c77cd9062fa3abeedee9f55108745fa02faf603890addbae79fc31"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-01-UA.sqlite",
+      "size": 69632,
+      "sha256": "d2d26145f51a967780bff118356be89179572b97cc359e98c89ecfa70a07e82e"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-02-DE.sqlite",
+      "size": 69632,
+      "sha256": "c6e5f4cf6c1eca1ff2ccd3ca97d5ef8f646b04a35c44cd80d5beeccc62b9164c"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-02-PL.sqlite",
+      "size": 69632,
+      "sha256": "b5818ef1d720d0cf11832702ed856e50895daf863647f108d7c93b1f40d8ebd8"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-02-UA.sqlite",
+      "size": 69632,
+      "sha256": "a103cf4c62fd6ddb602feb5f34d9c7be113f82183fe483942f5060da48460a00"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-03-DE.sqlite",
+      "size": 69632,
+      "sha256": "680df9ad41fbdb3a37afc8463306577ba90c255fc5c378a5dcef1efc2e9633b9"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-03-PL.sqlite",
+      "size": 69632,
+      "sha256": "c176d67b2bc677c49781ba1016d5950434cc0ba3d8574fd8a98bdb38e885e8fb"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-03-UA.sqlite",
+      "size": 69632,
+      "sha256": "cb3e880ad3a81025af1c67ba68adb8763f41c5579080caeea1273e031451c31c"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-04-DE.sqlite",
+      "size": 69632,
+      "sha256": "78a6037079953413c10cb87222fa8f3e1eabb17f3bc2fd6d6f9a2c59e84a5dde"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-04-PL.sqlite",
+      "size": 69632,
+      "sha256": "84d4ad5bba193f26c91e99824fbfbcce8bd9662fa9f9c38ed3c59224abd4d94d"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-04-UA.sqlite",
+      "size": 69632,
+      "sha256": "1243a373ce6637867cdceaef164977038df393484e62330daee8625ef02be8b0"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-05-DE.sqlite",
+      "size": 69632,
+      "sha256": "754050f3a1ed5f82aa3fd770d5ed10c8b7031d4437bf87b087301e3f864d11ca"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-05-PL.sqlite",
+      "size": 69632,
+      "sha256": "fd47d51cf943b34646e0cb4bc42feffac6131d5b343c0316758f0540ccf0e68f"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-05-UA.sqlite",
+      "size": 69632,
+      "sha256": "e89e5b4133dd81133d143ed51b6e4cd11d0be29122bbf1f063e664dddc22431d"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-06-DE.sqlite",
+      "size": 69632,
+      "sha256": "4ebdbdbf9a4e796434422a9c8db346d01c23f33f6655c46f1ec6062809200ace"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-06-PL.sqlite",
+      "size": 69632,
+      "sha256": "118706361294d83bb3363e3babccf7ada74e6c4d83cd11576ba115c2c82297b1"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-06-UA.sqlite",
+      "size": 69632,
+      "sha256": "7f4917425d11d9bc7c96e8942571aeaa3e0632a3ded5f4614e1f7caa6a5c8c1d"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-07-DE.sqlite",
+      "size": 69632,
+      "sha256": "c9e79e639116f217d8f60f39ad9989e6509284eb8b650861b9dfafc74f60df63"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-07-PL.sqlite",
+      "size": 69632,
+      "sha256": "832af418230ec72e8cbf6230a28e20bc64c8af2065b5e3d6e65f09e6095d194f"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-07-UA.sqlite",
+      "size": 69632,
+      "sha256": "b90650fe3962c5b5b587bd1fa78f093b52eaddb2e5239427f8bb4e753b3d95f9"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-08-DE.sqlite",
+      "size": 69632,
+      "sha256": "f0f570abbb2eb0121d29ecf330707f4032cd344d7d81e56bb6aa2277297f17da"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-08-PL.sqlite",
+      "size": 69632,
+      "sha256": "1acb66f102c2ace59ce793f0e64b9871b3987d397445bc007bbc93d2f02680d3"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-08-UA.sqlite",
+      "size": 69632,
+      "sha256": "5254e0fc9a0b82903613cec9449a005e65d63d7411d6aa3f397a6bd20a974ad5"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-09-DE.sqlite",
+      "size": 69632,
+      "sha256": "5aa598b0bcb4b0cc18f4c5a11478737df37cee9920c0774c31a26a07ffbb8fb8"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-09-PL.sqlite",
+      "size": 69632,
+      "sha256": "8e7686dab8f6bdd8d6d9fc403b273ffe40dbb412c1062f38dc5d488e4e8f3f48"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-09-UA.sqlite",
+      "size": 69632,
+      "sha256": "0ca76ce3803edc932638470d765fb7104488d5f48cfa57956a8286e9085246ff"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/results.json",
+      "size": 574339,
+      "sha256": "4e3888f29d8a6879b67c3f0912bc147b4ebdad871b96ab4c51b1a9e5ccb15a35"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_1_2026-11-14/resume_state.json",
+      "size": 504041,
+      "sha256": "6c12325ab6fa8cc26937ed0097cbc7b819c55e76d387acef8f9243e310a92eb8"
+    },
+    {
+      "path": "evals/results/leave_agent_dev_v1_2026-11-13/resume_state.json",
+      "size": 606834,
+      "sha256": "fdba08ef5b32d81377c12b9506262ac00671739628bcf57e4d8c76cda42f3779"
+    },
+    {
+      "path": "evals/results/preintegration_checks_v1_2026-11-14/resume_state.json",
+      "size": 155976,
+      "sha256": "21c2a7c6c382dbe61a54e359256b4aad486c1b6dd7ee2699178306209261033a"
+    },
+    {
+      "path": "evals/results/preintegration_checks_v1_2026-11-14/slots_results.json",
+      "size": 80307,
+      "sha256": "9f1a926a675102b0d40da4ff9c4fc1d5fc1be12fff7413af599625ee0decd927"
+    },
+    {
+      "path": "evals/results/retriever.json",
+      "size": 947048,
+      "sha256": "2d3c59a569fa28dd33b374b5bd476185bc4cf9d133ac9d106f66d3802d8eb449"
+    },
+    {
+      "path": "evals/results/retriever_dev_v1_2026-11-13/model_manifest.json",
+      "size": 280,
+      "sha256": "1e2e8cd0f58a63445212e29ba84fd79c6c4e53a3066cfb2b97a2edf900218354"
+    },
+    {
+      "path": "evals/results/retriever_dev_v1_2026-11-13/results.json",
+      "size": 947048,
+      "sha256": "2d3c59a569fa28dd33b374b5bd476185bc4cf9d133ac9d106f66d3802d8eb449"
+    },
+    {
+      "path": "evals/resume_runtime_v2_pending.py",
+      "size": 6186,
+      "sha256": "23470486a43426144fe39756b5884c9c69fd011ba4d78bbeb09e1f59d0ef7ad1"
+    },
+    {
+      "path": "evals/smoke_clarification_v4.py",
+      "size": 6997,
+      "sha256": "faa80fa35c2cd2eb5766b3e6ca8cbcc143e6c5231d1c21cb05eba3f6e5f8112c"
+    },
+    {
+      "path": "evals/smoke_runtime.py",
+      "size": 5033,
+      "sha256": "c910846ae35bdaf7ee368551212f73ce4ef473e23659e326a81c38e47b44d886"
+    },
+    {
+      "path": "evals/smoke_runtime_clarification.py",
+      "size": 3215,
+      "sha256": "ac8ef9e403b0e333d9aa199860d939f67702778e9d4e2846fd997f6c91a5351f"
+    },
+    {
+      "path": "evals/smoke_runtime_policy_followup.py",
+      "size": 1574,
+      "sha256": "29975e772885c60610434f5434391a8f1e71095b09da13f797810fb8109e5142"
+    },
+    {
+      "path": "evals/smoke_runtime_v2.py",
+      "size": 6625,
+      "sha256": "028e8218e9bf912163760fc772a42286eb6869706ee01f68e40eeab1a477857c"
+    },
+    {
+      "path": "evals/supplemental_runtime_429_v3.py",
+      "size": 5440,
+      "sha256": "0d3da5d5d9ed4aaaadf435b47d633ccd48eeb82a839e476c5f48893cfafdb252"
+    },
+    {
+      "path": "nordlight_review_48.md",
+      "size": 29953,
+      "sha256": "ff23e4e2c95f9f3f43f422efe283702123726d41765c32ee5457e4fded2c048e"
+    },
+    {
+      "path": "releases/nordlight-rc1-2026-11-14/evaluation_protocol.md",
+      "size": 8162,
+      "sha256": "3c54869b9ee1dda345858ac5e904e0056955e1e4d6cd829e0cb4fdfeac775032"
+    },
+    {
+      "path": "releases/nordlight-rc1-2026-11-14/frozen_source.tar.gz",
+      "size": 258926,
+      "sha256": "0306e72de6ceaaa8682f322ade8325928be30a8f20ada58c0cd817cc02ad6de1"
+    },
+    {
+      "path": "releases/nordlight-rc1-2026-11-14/installed_dependencies.json",
+      "size": 3439,
+      "sha256": "181d1fe9b2b69f49c4473456e8568926e0dcf636af1ff0c449682e75adc64835"
+    },
+    {
+      "path": "releases/nordlight-rc1-2026-11-14/release_manifest.json",
+      "size": 23302,
+      "sha256": "627b3e387af064575fa0976fa121894bd76d35b43f636fe738b7e00d5a6b82bf"
+    },
+    {
+      "path": "releases/nordlight-rc1-2026-11-14/requirements-installed.txt",
+      "size": 853,
+      "sha256": "2692555048d7a2a0d871282e28436064bb4e55f7f9aded137134efdbcdad2bb4"
+    },
+    {
+      "path": "releases/nordlight-rc1-2026-11-14/rules_and_modeling_log_snapshot.md",
+      "size": 254913,
+      "sha256": "1e70aa8d4db4301dc9ca1026501841f8543c26bcc325858f1cbed155646a9018"
+    },
+    {
+      "path": "requirements-retriever.txt",
+      "size": 177,
+      "sha256": "fa269de71b07bb8617bfa562087b404e68ea0c22f1b1d976ba35aeee70fa9ced"
+    },
+    {
+      "path": "requirements-runtime.txt",
+      "size": 125,
+      "sha256": "28a61c8c9c5fad8949460d9f3b72f3a7a2787175315eaa789fe35921685bcf37"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 70,
+      "sha256": "f2035d64b2c1725aa05470709f34936dce3e88f232fec671305d7821a357317f"
+    },
+    {
+      "path": "scripts/diagnose_free_slots.py",
+      "size": 12344,
+      "sha256": "80626c74ba39f8b3868ee2f20827e96c4060f4ec4eed475c3ab55f4cbd649f5d"
+    },
+    {
+      "path": "scripts/download_retriever_model.py",
+      "size": 1631,
+      "sha256": "862ba35ca8cd4dd9e01cebd43ee64baa8bc465b472ddc5d5bbf8aa95c375d066"
+    },
+    {
+      "path": "scripts/prepare_data.py",
+      "size": 62147,
+      "sha256": "1d9ee00189303794a9eb6b65032740d91f85acfe72e86364482a306a962db97b"
+    },
+    {
+      "path": "scripts/validate_prepared_data.py",
+      "size": 19746,
+      "sha256": "2ef1b7519022a690244f68a91865b49b3150740b1261d3500b031cae4b9ea343"
+    },
+    {
+      "path": "scripts/verify_compact_submission.py",
+      "size": 6682,
+      "sha256": "6774cc9827d319f55d214cd03d4a034b5c1238f4803aebc6b8802b4c5c1038aa"
+    },
+    {
+      "path": "src/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/answer_generator.py",
+      "size": 2366,
+      "sha256": "c0beb230f691e0ae52332e2fc1c2d6036b22ac021b53272b97c7f900de90ff47"
+    },
+    {
+      "path": "src/app_cli.py",
+      "size": 1744,
+      "sha256": "1de26f1a5c259e4762e4cb269e8fd783c83160a94541ed63d31a4fc58a9955f1"
+    },
+    {
+      "path": "src/app_cli_v3.py",
+      "size": 1762,
+      "sha256": "6bd5e3fd579db9d55743fc62a752494519e9f61dbc8d4924131495deeac7720c"
+    },
+    {
+      "path": "src/app_cli_v4.py",
+      "size": 1762,
+      "sha256": "9fa89fae9740690bdf3350aefb49fa44cfda7802374c74e87ed7c35add116320"
+    },
+    {
+      "path": "src/app_cli_v4_1.py",
+      "size": 1766,
+      "sha256": "a915b73e9f2a8583202d68ef724199945adf653183d875819198a6d1249a88b6"
+    },
+    {
+      "path": "src/assistant.py",
+      "size": 15637,
+      "sha256": "2ab1a36f794975ca0cde0c14a6b68ca7502cec4b946f07a876b68412388185d6"
+    },
+    {
+      "path": "src/assistant_v3.py",
+      "size": 1423,
+      "sha256": "4869310dfba84bba7adf49dea20e2507174ed10734662d1366b769f0995a2e03"
+    },
+    {
+      "path": "src/assistant_v4.py",
+      "size": 11167,
+      "sha256": "d0cd921592945fe2d55959a6bfc5b0e3380be6edf5671ec5bcd51803f9bcb5cc"
+    },
+    {
+      "path": "src/assistant_v4_1.py",
+      "size": 1203,
+      "sha256": "fe2d94ffb55de5c072ea6498c7d085fe6c87f9d98df58b68cc3b4b441d5136f6"
+    },
+    {
+      "path": "src/clarification.py",
+      "size": 3586,
+      "sha256": "a1925aea2f99ab13b4e17494c020bff4f77dc565bbb50cdc0792d750e5f9b25c"
+    },
+    {
+      "path": "src/cli.py",
+      "size": 2084,
+      "sha256": "55953b7d56576fbffc5257ab993dd21654b6edb40a5a89879d7dd7cd5ec973c9"
+    },
+    {
+      "path": "src/contracts.py",
+      "size": 1502,
+      "sha256": "1e64e3bde98d04026e172242ced817f78215b738d14e5415d2c7f5aedd261638"
+    },
+    {
+      "path": "src/db_tools.py",
+      "size": 13874,
+      "sha256": "668697a414379ebddf0d43db43fe2ce14fc76629c60c044f51e0bc0cc44ca031"
+    },
+    {
+      "path": "src/demo_store.py",
+      "size": 3083,
+      "sha256": "debed2f6ffe8c569a712b734846a32e2b6beed68fad14d49466b5320723d8d06"
+    },
+    {
+      "path": "src/escalation_router.py",
+      "size": 3794,
+      "sha256": "fc7c37352f9a1a08434b77b304ffa141f939d30686330baedb68a78cb25daddf"
+    },
+    {
+      "path": "src/escalation_router_v1_1.py",
+      "size": 4849,
+      "sha256": "15f027cc0798061b25c8ca20bc0badd6cfbf0ecebad9b0a4e25b6b6446364323"
+    },
+    {
+      "path": "src/intent_classifier.py",
+      "size": 787,
+      "sha256": "2cae088944836656e6be3a37100fd3aedc3148b890dd73b50c9c4730aa5492ee"
+    },
+    {
+      "path": "src/leave_agent.py",
+      "size": 6361,
+      "sha256": "4bfaf645d6ae790b1629c98d980d479baedb73ac5c2b73871edf0eaa5a24acd4"
+    },
+    {
+      "path": "src/leave_agent_v1_1.py",
+      "size": 1757,
+      "sha256": "a878532b2e871536ac98226453edcd15821712d859193806591b9c3737d67afb"
+    },
+    {
+      "path": "src/llm.py",
+      "size": 18679,
+      "sha256": "2cde3e83f9abf020fb66812988733b32fe551c2825bd1de3b76b5fea569056c6"
+    },
+    {
+      "path": "src/prompts/answer_generator.md",
+      "size": 1476,
+      "sha256": "3d7a0ec3790cd4cc0c13a1816b9f0bf92bcd3cf73c111e992a8c6644159604da"
+    },
+    {
+      "path": "src/prompts/archive/slot_extractor-v1.0.md",
+      "size": 3494,
+      "sha256": "1a1620e80031d24c2d2c645a6406da849a0e97e73f008e38a1a73a9f37341b3a"
+    },
+    {
+      "path": "src/prompts/availability_probe.md",
+      "size": 54,
+      "sha256": "189f56e19e165cdcf04bde723e26b40d017c30e4bea5069fd07221850e01712c"
+    },
+    {
+      "path": "src/prompts/escalation_router.md",
+      "size": 1404,
+      "sha256": "18367914d53c38613f6964aecfff39a41b48d5ffe46b6da40fb933856bf2b257"
+    },
+    {
+      "path": "src/prompts/escalation_router_v1_1.md",
+      "size": 2356,
+      "sha256": "087a9d73abfda995e6b72233336673200835165add4e1be0f502627a5f01f034"
+    },
+    {
+      "path": "src/prompts/evidence_judge.md",
+      "size": 1516,
+      "sha256": "2bf46a7aa50e849f84a530742ba4a163fba6fb84bad30c6c0763cd4b17a9ad7e"
+    },
+    {
+      "path": "src/prompts/evidence_judge_v1_1.md",
+      "size": 2747,
+      "sha256": "a8f56da730a549b98654edd100c30d9eced79190f38238283455dd904e75206f"
+    },
+    {
+      "path": "src/prompts/evidence_judge_v1_2.md",
+      "size": 2927,
+      "sha256": "433334449ec28d075edf90d572b7333cc77bb49be38404b81e29a8718ac3091d"
+    },
+    {
+      "path": "src/prompts/intent_classifier.md",
+      "size": 1710,
+      "sha256": "4cfd795ca71ffa11f120be6c6cd4d7b9ed97ee7349aade5cfc525cac4710cd29"
+    },
+    {
+      "path": "src/prompts/leave_agent.md",
+      "size": 1700,
+      "sha256": "8c9ca654c1454e1cf7474ddb84dfb65d34447b67506107aafeec4b2c77974122"
+    },
+    {
+      "path": "src/prompts/slot_extractor.md",
+      "size": 4834,
+      "sha256": "759b61534532a923ed61bbfbfcc62f35831b8c3e5c6e99e0a8ccefed137402bb"
+    },
+    {
+      "path": "src/retriever.py",
+      "size": 4649,
+      "sha256": "a15f8380b8c14e94f708ec83cf0be7b208c1c712db91e87226449d851b0af0b0"
+    },
+    {
+      "path": "src/runtime_clients.py",
+      "size": 7538,
+      "sha256": "40f7bf941d92a7e8e0036193eed3e078449bf563ce3cecddea22db1028a05db0"
+    },
+    {
+      "path": "src/runtime_clients_v3.py",
+      "size": 7353,
+      "sha256": "a2010eb5b58341177f332f4b93002aed29c91ca83e639c565e9a59f8b568f48b"
+    },
+    {
+      "path": "src/slot_extractor.py",
+      "size": 4653,
+      "sha256": "9d4e2efbdabecfee8768e1d7ef4b1ed6ae3be822f3e687698879f21b3f4bcf71"
+    },
+    {
+      "path": "tests/test_429_after_mutation.py",
+      "size": 4440,
+      "sha256": "f0a3d402efb47a5671cb591cbf90a8f69d06580903a8d52c66b53af17a60eac2"
+    },
+    {
+      "path": "tests/test_db_tools.py",
+      "size": 8360,
+      "sha256": "73a713c62bdd24ee4da5b73f92740ba868bbab097b5601620d562cc77f264e24"
+    },
+    {
+      "path": "tests/test_eval_readiness_amendment_v1.py",
+      "size": 1812,
+      "sha256": "b40476801b3dd0a93f6c4cc9190b74a69831146655e4e7c067ddb6d5c3bb2a22"
+    },
+    {
+      "path": "tests/test_evaluator_v1_2.py",
+      "size": 1268,
+      "sha256": "904dfb0447cba5eb4df4e654daf8c292c02374a2040920452bab11c98f79ec11"
+    },
+    {
+      "path": "tests/test_evidence.py",
+      "size": 5282,
+      "sha256": "36d3671454020eccb2892c7cdb74f52d91e56bbc0037e1273110457192927601"
+    },
+    {
+      "path": "tests/test_evidence_resume.py",
+      "size": 4822,
+      "sha256": "c5e2bdbbc338998d44c72aff2102ae918edee990f891c4c52a567e24b80cee3a"
+    },
+    {
+      "path": "tests/test_explicit_429_resume.py",
+      "size": 5314,
+      "sha256": "176b4945934ee7563934a3ed6f47bc1401d791508e7c58ab467b8b6bde1a898e"
+    },
+    {
+      "path": "tests/test_gate_v1_1.py",
+      "size": 2531,
+      "sha256": "2480d44eb4f1d0957e0ff3e40d0147ae446bd59a0e9f153f9e8683bd62be4bb4"
+    },
+    {
+      "path": "tests/test_judge_v1_1.py",
+      "size": 511,
+      "sha256": "34660a85998042a18fc835cc6a52adbd163898c44c1b07899c233fb36fad2cc3"
+    },
+    {
+      "path": "tests/test_leave_agent.py",
+      "size": 4284,
+      "sha256": "650f86b991dd194bf7d9160aa449f7c97253c48dbb592df9d84707abd3d7e3af"
+    },
+    {
+      "path": "tests/test_leave_agent_v1_1.py",
+      "size": 3324,
+      "sha256": "91839604f1a32364c07f56e9aeccd6ec38f73037509dfb320c5893417f57ba5a"
+    },
+    {
+      "path": "tests/test_leave_audit_v1_2.py",
+      "size": 3427,
+      "sha256": "d920a9522524c0d19b403f6dc22149c6199d229c8f7652ff116c833a81ec1f9d"
+    },
+    {
+      "path": "tests/test_modeling.py",
+      "size": 13921,
+      "sha256": "8c2f7888416a284202ffe4a1e87439b8d0d6c17e5b0e26a9302d02b43b4c397e"
+    },
+    {
+      "path": "tests/test_pending_clarification_v4.py",
+      "size": 6853,
+      "sha256": "5dcf74a78e794c3caaae23a43dac16998fa554cb1857cf67f4e83a6205c2e15d"
+    },
+    {
+      "path": "tests/test_pending_native_resume_v4_1.py",
+      "size": 659,
+      "sha256": "c854acf8cb2a4a5583df800d57e4848c5b1de5387b5e9311a09e20d1c63a0843"
+    },
+    {
+      "path": "tests/test_retriever.py",
+      "size": 2953,
+      "sha256": "1002bf7809b577ca94cc94120bce6dff6d6c7d4fb061d4e92835505b82e341c9"
+    },
+    {
+      "path": "tests/test_runtime_integration.py",
+      "size": 13885,
+      "sha256": "69c8c6e46ee47c39f9758c672744fdb4f6513cee1635747c0fdbd5c931e2203a"
+    },
+    {
+      "path": "tests/test_streamlit_ui.py",
+      "size": 4199,
+      "sha256": "59b912c19b4bdae6bca3a757b920285641087697cad5963a7ced1063ada538bd"
+    }
+  ],
+  "retention_reasons": {
+    "app_v4_1.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Recommended entrypoint,manifest hash dependency,orhandover convention",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json"
+    ],
+    "config/runtime_manifest.json": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "config/runtime_manifest_v2.json": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "config/runtime_manifest_v3.json": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Parent manifest"
+    ],
+    "config/runtime_manifest_v4.json": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Parent manifest"
+    ],
+    "config/runtime_manifest_v4_1.json": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "config/runtime_selection.json": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "data/calendars/company_holidays.json": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "data/policies/benefits.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "data/policies/calendars.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "data/policies/expenses.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "data/policies/leave.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "data/policies/onboarding.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "data/policies/remote_work.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "data/policies/source_catalog.json": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "data/policies/training.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "evals/common.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/leave_trace_audit_v1_1.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/metrics.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/reeval_evidence_judge_v1_2.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/results/evidence_judge_v1_2_2026-11-13/controls.json": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read"
+    ],
+    "evals/results/evidence_judge_v1_2_2026-11-13/results.json": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read"
+    ],
+    "releases/nordlight-rc1-2026-11-14/evaluation_protocol.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "releases/nordlight-rc1-2026-11-14/rules_and_modeling_log_snapshot.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "requirements-retriever.txt": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "requirements-runtime.txt": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "requirements.txt": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "src/__init__.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "src/answer_generator.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/app_cli.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "src/app_cli_v3.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json"
+    ],
+    "src/app_cli_v4.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json"
+    ],
+    "src/app_cli_v4_1.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json"
+    ],
+    "src/assistant.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json"
+    ],
+    "src/assistant_v3.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json"
+    ],
+    "src/assistant_v4.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json"
+    ],
+    "src/assistant_v4_1.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json"
+    ],
+    "src/clarification.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json"
+    ],
+    "src/cli.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "src/contracts.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "src/db_tools.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/demo_store.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json"
+    ],
+    "src/escalation_router.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/escalation_router_v1_1.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "src/intent_classifier.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/leave_agent.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/leave_agent_v1_1.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/llm.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/prompts/answer_generator.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/prompts/archive/slot_extractor-v1.0.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "src/prompts/escalation_router.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/prompts/escalation_router_v1_1.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/prompts/evidence_judge.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/prompts/evidence_judge_v1_1.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/prompts/evidence_judge_v1_2.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/prompts/intent_classifier.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/prompts/leave_agent.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/prompts/slot_extractor.md": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/retriever.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "src/runtime_clients.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json"
+    ],
+    "src/runtime_clients_v3.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json"
+    ],
+    "src/slot_extractor.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json",
+      "Manifest file-hash reference:config/runtime_manifest.json"
+    ],
+    "evals/eval_retriever.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/eval_slot_nemotron_full.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "releases/nordlight-rc1-2026-11-14/installed_dependencies.json": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "releases/nordlight-rc1-2026-11-14/requirements-installed.txt": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "evals/reeval_evidence_judge.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/smoke_runtime_policy_followup.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/eval_escalation_router.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/continue_runtime_smoke.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/replay_gate_v1_1.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/eval_intent_nemotron.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/eval_slot_extractor.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/supplemental_runtime_429_v3.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/final_report.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/evidence_resume.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/eval_intent_classifier.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/smoke_runtime_v2.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/smoke_runtime_clarification.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/audit_runtime_smoke.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/eval_leave_agent.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/resume_runtime_v2_pending.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/final_evaluation.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/credential_aliases.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/eval_leave_agent_v1_1.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/eval_preintegration_checks.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/eval_answer_generator.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/smoke_clarification_v4.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/report_preintegration_checks.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/smoke_runtime.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "evals/__init__.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "scripts/diagnose_free_slots.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "scripts/download_retriever_model.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "scripts/prepare_data.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "scripts/validate_prepared_data.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set"
+    ],
+    "tests/test_evidence.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_pending_clarification_v4.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_explicit_429_resume.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_evaluator_v1_2.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_429_after_mutation.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_streamlit_ui.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_runtime_integration.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_modeling.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_pending_native_resume_v4_1.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_retriever.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_leave_agent.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_gate_v1_1.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_leave_agent_v1_1.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_evidence_resume.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_judge_v1_1.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_db_tools.py": [
+      "Frozen RC1 file_hashes:immutable111-file verification set",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/eval/intent_classifier/test.jsonl": [
+      "Frozen test byte hash",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/eval/slot_extractor/test.jsonl": [
+      "Frozen test byte hash",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/eval/shared_qa/test.jsonl": [
+      "Frozen test byte hash",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/eval/leave_agent/test.jsonl": [
+      "Frozen test byte hash",
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "README.md": [
+      "Recommended entrypoint,manifest hash dependency,orhandover convention"
+    ],
+    "AGENTS.md": [
+      "Recommended entrypoint,manifest hash dependency,orhandover convention"
+    ],
+    ".env.example": [
+      "Recommended entrypoint,manifest hash dependency,orhandover convention"
+    ],
+    ".gitignore": [
+      "Recommended entrypoint,manifest hash dependency,orhandover convention"
+    ],
+    "app.py": [
+      "Recommended entrypoint,manifest hash dependency,orhandover convention",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json",
+      "Manifest file-hash reference:config/runtime_manifest_v2.json"
+    ],
+    "app_v3.py": [
+      "Recommended entrypoint,manifest hash dependency,orhandover convention",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json",
+      "Manifest file-hash reference:config/runtime_manifest_v3.json"
+    ],
+    "app_v4.py": [
+      "Recommended entrypoint,manifest hash dependency,orhandover convention",
+      "Manifest file-hash reference:config/runtime_manifest_v4_1.json",
+      "Manifest file-hash reference:config/runtime_manifest_v4.json"
+    ],
+    "src/prompts/availability_probe.md": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_eval_readiness_amendment_v1.py": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "tests/test_leave_audit_v1_2.py": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency",
+      "Amendment source hash"
+    ],
+    "data/eval/README.md": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/eval/dataset_manifest.json": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/eval/intent_classifier/dev.jsonl": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/eval/leave_agent/dev.jsonl": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/eval/shared_qa/dev.jsonl": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/eval/slot_extractor/dev.jsonl": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/external/clinc150/LICENSE": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/external/clinc150/README.md": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/external/clinc150/data/data_full.json": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/external/clinc150/data/domains.json": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/external/hr-multiwoz/LICENSE": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/external/hr-multiwoz/NOTICE": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/external/hr-multiwoz/README.md": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/external/hr-multiwoz/data/sgd_dataset.pkl": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/external/hr-multiwoz/data_explain.ipynb": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/external/inspection.json": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/external/manifest.json": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/review/README.md": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/review/ai_review_results.json": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/review/review_decisions.jsonl": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/review/sample_20_percent.json": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "data/validation/report.json": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    ".codex/skills/crisp-dm-report/SKILL.md": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    ".codex/skills/find-datasets/SKILL.md": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    ".codex/skills/gen-synthetic-data/SKILL.md": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    ".codex/skills/write-eval/SKILL.md": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "releases/nordlight-rc1-2026-11-14/frozen_source.tar.gz": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "releases/nordlight-rc1-2026-11-14/release_manifest.json": [
+      "Transitive runtime/test/data/provenance/license/frozen-release dependency"
+    ],
+    "docs/architecture.md": [
+      "Current documentation ordata-review provenance"
+    ],
+    "docs/submission_summary.md": [
+      "Current documentation ordata-review provenance"
+    ],
+    "docs/eval_report.md": [
+      "Current documentation ordata-review provenance"
+    ],
+    "docs/crisp-dm.md": [
+      "Current documentation ordata-review provenance"
+    ],
+    "docs/demo_script.md": [
+      "Current documentation ordata-review provenance"
+    ],
+    "docs/data_preparation_report.md": [
+      "Current documentation ordata-review provenance"
+    ],
+    "docs/db_tools.md": [
+      "Current documentation ordata-review provenance"
+    ],
+    "nordlight_review_48.md": [
+      "Current documentation ordata-review provenance"
+    ],
+    "evals/final_evaluation_readiness_v1.py": [
+      "Final evaluator/amendment verification dependency",
+      "Amendment source hash"
+    ],
+    "evals/readiness_amendment_v1.py": [
+      "Final evaluator/amendment verification dependency",
+      "Amendment source hash"
+    ],
+    "evals/leave_trace_audit_v1_2.py": [
+      "Final evaluator/amendment verification dependency",
+      "Amendment source hash"
+    ],
+    "evals/audit_final_leave_workflow_v1_2.py": [
+      "Final evaluator/amendment verification dependency",
+      "Amendment source hash"
+    ],
+    "evals/diagnose_pinned_inference.py": [
+      "Final evaluator/amendment verification dependency"
+    ],
+    "evals/results/availability_probe_2026-11-14/results.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read"
+    ],
+    "evals/results/intent_classifier.frozen-N30.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read",
+      "Component provenance:config/runtime_manifest.json"
+    ],
+    "evals/results/intent_nemotron_v1_2026-11-14/results.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read",
+      "Component provenance:config/runtime_manifest_v4_1.json",
+      "Component provenance:config/runtime_manifest_v4.json",
+      "Component provenance:config/runtime_manifest_v3.json",
+      "Component provenance:config/runtime_manifest_v2.json"
+    ],
+    "evals/results/preintegration_checks_v1_2026-11-14/slots_results.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read",
+      "Component provenance:config/runtime_manifest_v4_1.json",
+      "Component provenance:config/runtime_manifest_v4.json",
+      "Component provenance:config/runtime_manifest_v3.json",
+      "Component provenance:config/runtime_manifest_v2.json",
+      "Component provenance:config/runtime_manifest.json"
+    ],
+    "evals/results/preintegration_checks_v1_2026-11-14/resume_state.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read"
+    ],
+    "evals/results/retriever_dev_v1_2026-11-13/results.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read"
+    ],
+    "evals/results/retriever_dev_v1_2026-11-13/model_manifest.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read"
+    ],
+    "evals/results/evidence_dev_v1_2026-11-13/results.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read",
+      "Component provenance:config/runtime_manifest_v4_1.json",
+      "Component provenance:config/runtime_manifest_v4_1.json",
+      "Component provenance:config/runtime_manifest_v4.json",
+      "Component provenance:config/runtime_manifest_v4.json",
+      "Component provenance:config/runtime_manifest_v3.json",
+      "Component provenance:config/runtime_manifest_v3.json",
+      "Component provenance:config/runtime_manifest_v2.json",
+      "Component provenance:config/runtime_manifest_v2.json",
+      "Component provenance:config/runtime_manifest.json",
+      "Component provenance:config/runtime_manifest.json"
+    ],
+    "evals/results/evidence_dev_v1_2026-11-13/resume_state.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read"
+    ],
+    "evals/results/evidence_judge_v1_1_2026-11-13/results.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read"
+    ],
+    "evals/results/evidence_judge_v1_2_2026-11-13/resume_state.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read"
+    ],
+    "evals/results/evidence_judge_v1_2_2026-11-13/deterministic_routing.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read"
+    ],
+    "evals/results/leave_agent_dev_v1_2026-11-13/resume_state.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/results.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read",
+      "Component provenance:config/runtime_manifest_v4_1.json",
+      "Component provenance:config/runtime_manifest_v4.json",
+      "Component provenance:config/runtime_manifest_v3.json",
+      "Component provenance:config/runtime_manifest_v2.json",
+      "Component provenance:config/runtime_manifest.json"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/resume_state.json": [
+      "Runtime provenance,dev score raw evidence,evaluator ancestry or test file read"
+    ],
+    "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/data/eval/intent_classifier/dev.jsonl": [
+      "Classifier frozen-source provenance;small subset,not fullproject copy"
+    ],
+    "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/evals/eval_intent_nemotron.py": [
+      "Classifier frozen-source provenance;small subset,not fullproject copy"
+    ],
+    "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/evals/metrics.py": [
+      "Classifier frozen-source provenance;small subset,not fullproject copy"
+    ],
+    "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/src/contracts.py": [
+      "Classifier frozen-source provenance;small subset,not fullproject copy"
+    ],
+    "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/src/intent_classifier.py": [
+      "Classifier frozen-source provenance;small subset,not fullproject copy"
+    ],
+    "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/src/llm.py": [
+      "Classifier frozen-source provenance;small subset,not fullproject copy"
+    ],
+    "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/src/prompts/intent_classifier.md": [
+      "Classifier frozen-source provenance;small subset,not fullproject copy"
+    ],
+    "evals/results/intent_nemotron_v1_2026-11-14/frozen_source/src/runtime_clients.py": [
+      "Classifier frozen-source provenance;small subset,not fullproject copy"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-00-DE.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-00-PL.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-00-UA.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-01-DE.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-01-PL.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-01-UA.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-02-DE.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-02-PL.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-02-UA.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-03-DE.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-03-PL.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-03-UA.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-04-DE.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-04-PL.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-04-UA.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-05-DE.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-05-PL.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-05-UA.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-06-DE.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-06-PL.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-06-UA.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-07-DE.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-07-PL.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-07-UA.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-08-DE.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-08-PL.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-08-UA.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-09-DE.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-09-PL.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/leave_agent_dev_v1_1_2026-11-14/dbs/leave-dev-09-UA.sqlite": [
+      "Primary dev full-DB metric verification"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/state.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/summary.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/final_summary_workflow_v1_2.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/final_metric_validity.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/final_error_analysis.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/final_integrity_audit.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/intent_classifier.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/slot_extractor.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/retriever.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/retriever_failure_analysis.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/answer_generator.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/escalation_router.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/leave_agent.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/qa_outputs.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/readiness_amendment_v1.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/diagnostic_labels_issue_2026-11-14.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/evaluator_issue_leave_workflow_multiplicity.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/evaluator_issue_retrieval_exclusions.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/judge_reason_observation_qa_test00.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/pretest_checks.json": [
+      "Final test raw output,numeric provenance,known defect oractual inputs"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-00-DE.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-00-PL.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-00-UA.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-01-DE.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-01-PL.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-01-UA.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-02-DE.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-02-PL.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-02-UA.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-03-DE.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-03-PL.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-03-UA.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-04-DE.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-04-PL.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-04-UA.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-05-DE.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-05-PL.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-05-UA.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-06-DE.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-06-PL.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-06-UA.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-07-DE.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-07-PL.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-07-UA.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-08-DE.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-08-PL.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-08-UA.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-09-DE.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-09-PL.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/dbs/leave-test-09-UA.sqlite": [
+      "All30final isolated SQLite states/receipts"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/workflow_audit_v1_2/audit.json": [
+      "Corrected workflow and retained original audit"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/workflow_audit_v1_2/amendment.json": [
+      "Corrected workflow and retained original audit"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/workflow_audit_v1_2/legacy_audit_before.json": [
+      "Corrected workflow and retained original audit"
+    ],
+    "evals/results/final_test_rc1_2026-11-14/workflow_audit_v1_2/legacy_audit_at_current_progress.json": [
+      "Corrected workflow and retained original audit"
+    ],
+    "config/archive/runtime_v2/config/runtime_manifest_v2.json": [
+      "Parent manifest"
+    ],
+    "config/archive/runtime_v1/config/runtime_manifest.json": [
+      "Parent manifest"
+    ],
+    "evals/results/retriever.json": [
+      "Dynamic prepared_cases() dependency discovered by unchanged test_evidence.py"
+    ]
+  },
+  "frozen_file_count": 111,
+  "backup_archive": "nordlight-rc1-submission.tar.gz",
+  "backup_sha256": "78dcd47863ba50da71033e43be03333f3fc09acd9c2ebecf872f70a7c8cda10d",
+  "optional_history": "nordlight-rc1-research-history.tar.gz",
+  "notes": "111-file canonical frozen-source archive intentionally retained;no whole-project nested copies;no private runtime data"
+}

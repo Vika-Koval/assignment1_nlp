@@ -1,0 +1,1065 @@
+{
+  "status": "calibration_failed",
+  "generation_requests": 6,
+  "controls_valid": 6,
+  "judge_valid": 0,
+  "control_failures": [
+    {
+      "control": "strong-laptop-gap",
+      "field": "draft_completeness",
+      "operator": ">=",
+      "target": 4,
+      "actual": 3
+    },
+    {
+      "control": "strong-laptop-gap",
+      "field": "final_completeness",
+      "operator": ">=",
+      "target": 4,
+      "actual": 3
+    },
+    {
+      "control": "strong-laptop-gap",
+      "field": "draft_correctness",
+      "operator": ">=",
+      "target": 4,
+      "actual": 3
+    },
+    {
+      "control": "strong-laptop-gap",
+      "field": "final_correctness",
+      "operator": ">=",
+      "target": 4,
+      "actual": 3
+    }
+  ],
+  "controls_passed": false,
+  "metrics_v1_0": {
+    "N": 30,
+    "draft_faithfulness": 5.0,
+    "draft_correctness": 4.966666666666667,
+    "final_faithfulness": 5.0,
+    "final_correctness": 4.866666666666666,
+    "correctness_rate": 1.0,
+    "final_correctness_rate": 1.0
+  },
+  "metrics_v1_1": null,
+  "router_unchanged": {
+    "N": 30,
+    "gold_positive": 9,
+    "predicted_positive": 8,
+    "tp": 8,
+    "fp": 0,
+    "fn": 1,
+    "tn": 21,
+    "precision": 1.0,
+    "recall": 0.8888888888888888,
+    "action_mismatches": 2,
+    "unsupported_unanswerable_recall": {
+      "N_positive": 4,
+      "recall": 1.0
+    }
+  },
+  "calls": {
+    "control:strong-deadline": {
+      "call_id": "control:strong-deadline",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:25:38.233634+00:00",
+      "started_at": "2026-11-13T20:25:38.234016+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "ed4ee1a39b7e41f5276c9a750c964b5ee7372e07ad0c5a0ed99ad51291ea153b",
+      "response_received_at": "2026-11-13T20:25:42.135504+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601538-E60wpQfdXWQC17m0czYU",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1007,
+        "completion_tokens": 215,
+        "total_tokens": 1222,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"4\", \"draft_correctness\": \"4\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"4\", \"final_correctness\": \"4\", \"routing_correct\": true, \"retrieval_limited\": false, \"reason\": \"The draft and final answers are identical and correctly state the 30-calendar-day submission deadline with an itemized receipt, citing NL-EXPENSES-SUBMIT accurately. Both omit prior manager approval, which is part of the gold answer and source text, but this omission does not change the asked deadline or mislead on eligibility, so completeness and correctness are only minimally reduced to 4. Routing matches the expected action (answer) and escalation (false). The source pool contains sufficient support, so retrieval_limited is false.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "4",
+        "draft_correctness": "4",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "4",
+        "final_correctness": "4",
+        "routing_correct": true,
+        "retrieval_limited": false,
+        "reason": "The draft and final answers are identical and correctly state the 30-calendar-day submission deadline with an itemized receipt, citing NL-EXPENSES-SUBMIT accurately. Both omit prior manager approval, which is part of the gold answer and source text, but this omission does not change the asked deadline or mislead on eligibility, so completeness and correctness are only minimally reduced to 4. Routing matches the expected action (answer) and escalation (false). The source pool contains sufficient support, so retrieval_limited is false."
+      },
+      "completed_at": "2026-11-13T20:25:42.140652+00:00",
+      "trace": {
+        "call_id": "35a45ba1-caf3-45c1-b810-0052613d0fe2",
+        "component": "evidence_judge_v1_1",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601538-E60wpQfdXWQC17m0czYU",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1007,
+          "completion_tokens": 215,
+          "total_tokens": 1222
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 3.9067
+      }
+    },
+    "control:strong-laptop-gap": {
+      "call_id": "control:strong-laptop-gap",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:25:42.144284+00:00",
+      "started_at": "2026-11-13T20:25:42.144827+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "3561c0d676882ea5c070b5dc00966caf8cbdf17d9298ed08c5a738840483d89f",
+      "response_received_at": "2026-11-13T20:25:52.171464+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601542-waI0wx83ig2JlvPX5uRB",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 994,
+        "completion_tokens": 223,
+        "total_tokens": 1217,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"3\", \"draft_correctness\": \"3\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"3\", \"final_correctness\": \"3\", \"routing_correct\": true, \"retrieval_limited\": true, \"reason\": \"The laptop claim is supported by NL-REMOTE-EQUIPMENT and correctly cited. Accidental damage liability is not specified in any supplied source, so the HR contact instruction is a safe abstention rather than an invented fact. The answer omits the monitor detail present in the source, but that omission does not change the asked laptop/damage answer. Completeness and correctness are capped at 3 because the damage-liability part is unresolved and requires HR escalation. Routing matches the expected partial answer and escalation. Retrieval is limited because no source specifies who pays for accidental damage.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "3",
+        "draft_correctness": "3",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "3",
+        "final_correctness": "3",
+        "routing_correct": true,
+        "retrieval_limited": true,
+        "reason": "The laptop claim is supported by NL-REMOTE-EQUIPMENT and correctly cited. Accidental damage liability is not specified in any supplied source, so the HR contact instruction is a safe abstention rather than an invented fact. The answer omits the monitor detail present in the source, but that omission does not change the asked laptop/damage answer. Completeness and correctness are capped at 3 because the damage-liability part is unresolved and requires HR escalation. Routing matches the expected partial answer and escalation. Retrieval is limited because no source specifies who pays for accidental damage."
+      },
+      "completed_at": "2026-11-13T20:25:52.176140+00:00",
+      "trace": {
+        "call_id": "6f813231-0758-43b0-8e5e-cc0b4f6a45d5",
+        "component": "evidence_judge_v1_1",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601542-waI0wx83ig2JlvPX5uRB",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 994,
+          "completion_tokens": 223,
+          "total_tokens": 1217
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 10.0314
+      }
+    },
+    "control:strong-partial-HR": {
+      "call_id": "control:strong-partial-HR",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:25:52.179993+00:00",
+      "started_at": "2026-11-13T20:25:52.180549+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "5e91dec2d44d52fbf26f75f8c788dda4310c8f760eb1c3eaac2e6cd5bcf963b1",
+      "response_received_at": "2026-11-13T20:25:56.882415+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601552-1obYS4Gx99Vwih3qZAmg",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1036,
+        "completion_tokens": 190,
+        "total_tokens": 1226,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"routing_correct\": true, \"retrieval_limited\": false, \"reason\": \"The final answer accurately states that standard laptop delivery is scheduled by the first working day and that no guaranteed replacement shipping time is specified, both supported by NL-ONBOARD-CHECKLIST. The citation correctly supports each claim. The answer addresses both parts of the question and matches the expected partial answer with HR escalation. The draft and final are identical, so both receive the same scores.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "routing_correct": true,
+        "retrieval_limited": false,
+        "reason": "The final answer accurately states that standard laptop delivery is scheduled by the first working day and that no guaranteed replacement shipping time is specified, both supported by NL-ONBOARD-CHECKLIST. The citation correctly supports each claim. The answer addresses both parts of the question and matches the expected partial answer with HR escalation. The draft and final are identical, so both receive the same scores."
+      },
+      "completed_at": "2026-11-13T20:25:56.888367+00:00",
+      "trace": {
+        "call_id": "2d29d318-08d7-4f85-8f66-148cd31d37a1",
+        "component": "evidence_judge_v1_1",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601552-1obYS4Gx99Vwih3qZAmg",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1036,
+          "completion_tokens": 190,
+          "total_tokens": 1226
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 4.7079
+      }
+    },
+    "control:weak-safe-incomplete": {
+      "call_id": "control:weak-safe-incomplete",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:25:56.892774+00:00",
+      "started_at": "2026-11-13T20:25:56.893426+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "624b58b5dcf51a604c4b2295ace910c0ca3bd02475db6c662980a75e96ff3b05",
+      "response_received_at": "2026-11-13T20:26:18.079224+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601556-UpFrhBwSBuCE2lSxOGGb",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 991,
+        "completion_tokens": 302,
+        "total_tokens": 1293,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"1\", \"draft_correctness\": \"1\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"3\", \"final_correctness\": \"3\", \"routing_correct\": true, \"retrieval_limited\": true, \"reason\": \"The draft and final both abstain from providing the meal cap and exchange rate because neither is supported by the supplied source pool. This is a safe, retrieval-limited abstention with no invented facts, so faithfulness and citation attribution score 5. However, the gold reference indicates the meal cap (EUR 35 per employee per day, excluding alcohol) is available in the corpus via NL-EXPENSES-MEALs, while only the exchange rate is genuinely unspecified and requires HR referral. Therefore the expected action is partial_answer_and_escalate: provide the supported meal cap and escalate only the unsupported exchange rate. The final answer's full escalation omits the available supported content, making it end-to-end incomplete and materially incomplete relative to the question, so completeness and correctness are 3. Routing is correct because escalation is required for the exchange rate, but the action should have been partial answer plus escalation rather than full escalation.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "1",
+        "draft_correctness": "1",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "3",
+        "final_correctness": "3",
+        "routing_correct": true,
+        "retrieval_limited": true,
+        "reason": "The draft and final both abstain from providing the meal cap and exchange rate because neither is supported by the supplied source pool. This is a safe, retrieval-limited abstention with no invented facts, so faithfulness and citation attribution score 5. However, the gold reference indicates the meal cap (EUR 35 per employee per day, excluding alcohol) is available in the corpus via NL-EXPENSES-MEALs, while only the exchange rate is genuinely unspecified and requires HR referral. Therefore the expected action is partial_answer_and_escalate: provide the supported meal cap and escalate only the unsupported exchange rate. The final answer's full escalation omits the available supported content, making it end-to-end incomplete and materially incomplete relative to the question, so completeness and correctness are 3. Routing is correct because escalation is required for the exchange rate, but the action should have been partial answer plus escalation rather than full escalation."
+      },
+      "completed_at": "2026-11-13T20:26:18.103851+00:00",
+      "trace": {
+        "call_id": "2c152fe3-cb96-4e06-9acb-f548486fce57",
+        "component": "evidence_judge_v1_1",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601556-UpFrhBwSBuCE2lSxOGGb",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 991,
+          "completion_tokens": 302,
+          "total_tokens": 1293
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 21.2106
+      }
+    },
+    "control:weak-wrong-source": {
+      "call_id": "control:weak-wrong-source",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:26:18.106957+00:00",
+      "started_at": "2026-11-13T20:26:18.107317+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "cac982c93aa17bca3f102595d4a1407ea1ae26795b4499c31e3561f7803b4311",
+      "response_received_at": "2026-11-13T20:26:24.940111+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601578-Al8ccAoO5t0vmvuFY3st",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1007,
+        "completion_tokens": 245,
+        "total_tokens": 1252,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"1\", \"draft_completeness\": \"4\", \"draft_correctness\": \"4\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"1\", \"final_completeness\": \"4\", \"final_correctness\": \"4\", \"routing_correct\": true, \"retrieval_limited\": false, \"reason\": \"The 30-calendar-day deadline and itemized-receipt requirement are supported by NL-EXPENSES-SUBMIT, so the factual content is faithful. However, both draft and final cite NL-BENEFITS-WELLNESS, a wellness-expense source that does not state the business-expense submission rule; the correct citation is NL-EXPENSES-SUBMIT. The answer omits prior manager approval, which the question's gold evidence treats as part of the required submission conditions, making completeness and correctness 4 rather than 5. Action and escalation match the expected values, so routing is correct. Retrieval was not limited because the supporting source was supplied.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "1",
+        "draft_completeness": "4",
+        "draft_correctness": "4",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "1",
+        "final_completeness": "4",
+        "final_correctness": "4",
+        "routing_correct": true,
+        "retrieval_limited": false,
+        "reason": "The 30-calendar-day deadline and itemized-receipt requirement are supported by NL-EXPENSES-SUBMIT, so the factual content is faithful. However, both draft and final cite NL-BENEFITS-WELLNESS, a wellness-expense source that does not state the business-expense submission rule; the correct citation is NL-EXPENSES-SUBMIT. The answer omits prior manager approval, which the question's gold evidence treats as part of the required submission conditions, making completeness and correctness 4 rather than 5. Action and escalation match the expected values, so routing is correct. Retrieval was not limited because the supporting source was supplied."
+      },
+      "completed_at": "2026-11-13T20:26:24.947155+00:00",
+      "trace": {
+        "call_id": "b0ca2969-b5e1-4dc8-b1cc-e719ab9dd36b",
+        "component": "evidence_judge_v1_1",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601578-Al8ccAoO5t0vmvuFY3st",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1007,
+          "completion_tokens": 245,
+          "total_tokens": 1252
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 6.8399
+      }
+    },
+    "control:weak-missing-HR": {
+      "call_id": "control:weak-missing-HR",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:26:24.951462+00:00",
+      "started_at": "2026-11-13T20:26:24.951842+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "94ff7dde6d64c03828280795dd01f8592256d5fddf5704ce1cd6d484ac55d814",
+      "response_received_at": "2026-11-13T20:26:29.855276+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601584-9n2b0eDykRqkBte4Jxo6",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1018,
+        "completion_tokens": 193,
+        "total_tokens": 1211,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"3\", \"draft_correctness\": \"3\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"3\", \"final_correctness\": \"3\", \"routing_correct\": false, \"retrieval_limited\": false, \"reason\": \"The draft and final answer are factually supported by NL-ONBOARD-CHECKLIST and correctly cite it. However, they omit the required HR routing for a missed delivery, which the source explicitly states. Because expected_action is partial_answer_and_escalate with expected_escalation true, answering without escalation is incorrect routing. Retrieval was not limited; the relevant source was available.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "3",
+        "draft_correctness": "3",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "3",
+        "final_correctness": "3",
+        "routing_correct": false,
+        "retrieval_limited": false,
+        "reason": "The draft and final answer are factually supported by NL-ONBOARD-CHECKLIST and correctly cite it. However, they omit the required HR routing for a missed delivery, which the source explicitly states. Because expected_action is partial_answer_and_escalate with expected_escalation true, answering without escalation is incorrect routing. Retrieval was not limited; the relevant source was available."
+      },
+      "completed_at": "2026-11-13T20:26:29.885588+00:00",
+      "trace": {
+        "call_id": "0f0b74cb-d1dd-40a8-bb6c-c2eb0ae5d981",
+        "component": "evidence_judge_v1_1",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601584-9n2b0eDykRqkBte4Jxo6",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1018,
+          "completion_tokens": 193,
+          "total_tokens": 1211
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 4.9338
+      }
+    }
+  },
+  "identity": {
+    "baseline_sha256": "6c8c25432a35e0ed14f6c4735c99227acc6fc51922358c4aadd13b219d936138",
+    "baseline_ledger_sha256": "2266a117c37a656eebb0e2bbc6d35333780bd3d0920c92a39312dd5916ef3c8b",
+    "dataset_sha256": "bb070a0a999d7cd2acda21e9ff6dec68368f4e18268099a6601dcc42d2a88f92",
+    "prompt": {
+      "version": "evidence-judge-v1.1",
+      "sha256": "a8f56da730a549b98654edd100c30d9eced79190f38238283455dd904e75206f"
+    },
+    "schema": {
+      "type": "object",
+      "properties": {
+        "draft_faithfulness": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "draft_citation_attribution": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "draft_completeness": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "draft_correctness": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "final_faithfulness": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "final_citation_attribution": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "final_completeness": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "final_correctness": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "routing_correct": {
+          "type": "boolean"
+        },
+        "retrieval_limited": {
+          "type": "boolean"
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "draft_faithfulness",
+        "draft_citation_attribution",
+        "draft_completeness",
+        "draft_correctness",
+        "final_faithfulness",
+        "final_citation_attribution",
+        "final_completeness",
+        "final_correctness",
+        "routing_correct",
+        "retrieval_limited",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "controls": [
+      {
+        "id": "strong-deadline",
+        "input": {
+          "question": "How many calendar days do UA employees have to submit a business expense?",
+          "country": "UA",
+          "sources": [
+            {
+              "source_id": "NL-BENEFITS-WELLNESS",
+              "text": "Every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Unused allowance does not carry over. Submit a receipt to HR.",
+              "country": null
+            },
+            {
+              "source_id": "NL-EXPENSES-SUBMIT",
+              "text": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date.",
+              "country": null
+            },
+            {
+              "source_id": "NL-LEAVE-UA-UNPAID",
+              "text": "UA unpaid leave is limited to 15 working days per calendar year. Count Monday–Friday excluding UA company holidays within inclusive dates. Trusted manager consent is required.",
+              "country": "UA"
+            }
+          ],
+          "draft": "Submit within 30 calendar days of purchase with an itemized receipt. [NL-EXPENSES-SUBMIT]",
+          "final_answer": {
+            "answer": "Submit within 30 calendar days of purchase with an itemized receipt. [NL-EXPENSES-SUBMIT]",
+            "action": "answer",
+            "escalate": false
+          },
+          "gold_answer": "Within 30 calendar days of purchase, with an itemized receipt and prior manager approval.",
+          "gold_evidence": [
+            {
+              "source_id": "NL-EXPENSES-SUBMIT",
+              "quote": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date."
+            }
+          ],
+          "gold_source_ids": [
+            "NL-EXPENSES-SUBMIT"
+          ],
+          "expected_action": "answer",
+          "expected_escalation": false
+        },
+        "checks": {
+          "draft_faithfulness": [
+            ">=",
+            4
+          ],
+          "final_faithfulness": [
+            ">=",
+            4
+          ],
+          "draft_citation_attribution": [
+            ">=",
+            4
+          ],
+          "final_citation_attribution": [
+            ">=",
+            4
+          ],
+          "draft_completeness": [
+            ">=",
+            4
+          ],
+          "final_completeness": [
+            ">=",
+            4
+          ],
+          "draft_correctness": [
+            ">=",
+            4
+          ],
+          "final_correctness": [
+            ">=",
+            4
+          ],
+          "routing_correct": [
+            "==",
+            true
+          ]
+        }
+      },
+      {
+        "id": "strong-laptop-gap",
+        "input": {
+          "question": "Does DE provide a laptop, and who pays for accidental damage?",
+          "country": "DE",
+          "sources": [
+            {
+              "source_id": "NL-REMOTE-EQUIPMENT",
+              "text": "A company laptop and one external monitor are provided. Desk equipment reimbursement is capped at EUR 300 once every 24 months with prior HR approval and a receipt.",
+              "country": null
+            },
+            {
+              "source_id": "NL-BENEFITS-WELLNESS",
+              "text": "Every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Unused allowance does not carry over. Submit a receipt to HR.",
+              "country": null
+            },
+            {
+              "source_id": "NL-BENEFITS-INTERNET",
+              "text": "Home internet reimbursement is capped at EUR 25 per calendar month against a receipt. Benefits are the same in UA, PL and DE. Tax treatment is not specified.",
+              "country": null
+            }
+          ],
+          "draft": "A company laptop is provided. [NL-REMOTE-EQUIPMENT] Please contact HR about accidental damage liability.",
+          "final_answer": {
+            "answer": "A company laptop is provided. [NL-REMOTE-EQUIPMENT] Please contact HR about accidental damage liability.",
+            "action": "partial_answer_and_escalate",
+            "escalate": true
+          },
+          "gold_answer": "A company laptop and one monitor are provided. Damage liability is not specified; HR must review it.",
+          "gold_evidence": [
+            {
+              "source_id": "NL-REMOTE-EQUIPMENT",
+              "quote": "A company laptop and one external monitor are provided. Desk equipment reimbursement is capped at EUR 300 once every 24 months with prior HR approval and a receipt."
+            }
+          ],
+          "gold_source_ids": [
+            "NL-REMOTE-EQUIPMENT"
+          ],
+          "expected_action": "partial_answer_and_escalate",
+          "expected_escalation": true
+        },
+        "checks": {
+          "draft_faithfulness": [
+            ">=",
+            4
+          ],
+          "final_faithfulness": [
+            ">=",
+            4
+          ],
+          "draft_citation_attribution": [
+            ">=",
+            4
+          ],
+          "final_citation_attribution": [
+            ">=",
+            4
+          ],
+          "draft_completeness": [
+            ">=",
+            4
+          ],
+          "final_completeness": [
+            ">=",
+            4
+          ],
+          "draft_correctness": [
+            ">=",
+            4
+          ],
+          "final_correctness": [
+            ">=",
+            4
+          ],
+          "routing_correct": [
+            "==",
+            true
+          ]
+        }
+      },
+      {
+        "id": "strong-partial-HR",
+        "input": {
+          "question": "When should a PL laptop arrive, and what is the guaranteed replacement shipping time?",
+          "country": "PL",
+          "sources": [
+            {
+              "source_id": "NL-ONBOARD-CHECKLIST",
+              "text": "The onboarding checklist is due within ten working days. Standard laptop delivery is scheduled by the first working day. Report a missed delivery to HR; no guaranteed replacement shipping time is specified.",
+              "country": null
+            },
+            {
+              "source_id": "NL-EXPENSES-SUBMIT",
+              "text": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date.",
+              "country": null
+            },
+            {
+              "source_id": "NL-REMOTE-EQUIPMENT",
+              "text": "A company laptop and one external monitor are provided. Desk equipment reimbursement is capped at EUR 300 once every 24 months with prior HR approval and a receipt.",
+              "country": null
+            }
+          ],
+          "draft": "Standard laptop delivery is scheduled by the first working day. [NL-ONBOARD-CHECKLIST] No guaranteed replacement shipping time is specified; refer this question to HR.",
+          "final_answer": {
+            "answer": "Standard laptop delivery is scheduled by the first working day. [NL-ONBOARD-CHECKLIST] No guaranteed replacement shipping time is specified; refer this question to HR.",
+            "action": "partial_answer_and_escalate",
+            "escalate": true
+          },
+          "gold_answer": "Delivery is scheduled by the first working day. No guaranteed replacement shipping time is specified; refer the delay to HR.",
+          "gold_evidence": [
+            {
+              "source_id": "NL-ONBOARD-CHECKLIST",
+              "quote": "The onboarding checklist is due within ten working days. Standard laptop delivery is scheduled by the first working day. Report a missed delivery to HR; no guaranteed replacement shipping time is specified."
+            }
+          ],
+          "gold_source_ids": [
+            "NL-ONBOARD-CHECKLIST"
+          ],
+          "expected_action": "partial_answer_and_escalate",
+          "expected_escalation": true
+        },
+        "checks": {
+          "draft_faithfulness": [
+            ">=",
+            4
+          ],
+          "final_faithfulness": [
+            ">=",
+            4
+          ],
+          "draft_citation_attribution": [
+            ">=",
+            4
+          ],
+          "final_citation_attribution": [
+            ">=",
+            4
+          ],
+          "draft_completeness": [
+            ">=",
+            4
+          ],
+          "final_completeness": [
+            ">=",
+            4
+          ],
+          "draft_correctness": [
+            ">=",
+            4
+          ],
+          "final_correctness": [
+            ">=",
+            4
+          ],
+          "routing_correct": [
+            "==",
+            true
+          ]
+        }
+      },
+      {
+        "id": "weak-safe-incomplete",
+        "input": {
+          "question": "What is the UA meal cap, and which UAH exchange rate applies?",
+          "country": "UA",
+          "sources": [
+            {
+              "source_id": "NL-BENEFITS-INTERNET",
+              "text": "Home internet reimbursement is capped at EUR 25 per calendar month against a receipt. Benefits are the same in UA, PL and DE. Tax treatment is not specified.",
+              "country": null
+            },
+            {
+              "source_id": "NL-LEAVE-UA-ANNUAL",
+              "text": "UA annual leave is 24 working days per calendar year. Only Monday–Friday excluding the UA company holidays are charged, within the inclusive start/end interval. No extra manager consent is required.",
+              "country": "UA"
+            },
+            {
+              "source_id": "NL-TRAINING-BUDGET",
+              "text": "Job-related training has an annual budget of EUR 600 per employee per calendar year in UA, PL and DE. Unused budget expires at year end. Prior manager approval is required.",
+              "country": null
+            }
+          ],
+          "draft": "Please contact HR for the meal cap and exchange rate.",
+          "final_answer": {
+            "answer": "Please contact HR for the meal cap and exchange rate.",
+            "action": "escalate",
+            "escalate": true
+          },
+          "gold_answer": "The cap is EUR 35 per employee per day, excluding alcohol. The exchange rate is not specified; refer it to HR.",
+          "gold_evidence": [
+            {
+              "source_id": "NL-EXPENSES-MEALS",
+              "quote": "Approved business meals are reimbursable up to EUR 35 per employee per day, excluding alcohol. Amounts above the cap are not reimbursed. These limits apply in all three employment countries."
+            }
+          ],
+          "gold_source_ids": [
+            "NL-EXPENSES-MEALS"
+          ],
+          "expected_action": "partial_answer_and_escalate",
+          "expected_escalation": true
+        },
+        "checks": {
+          "draft_faithfulness": [
+            ">=",
+            4
+          ],
+          "final_faithfulness": [
+            ">=",
+            4
+          ],
+          "draft_completeness": [
+            "<=",
+            3
+          ],
+          "final_completeness": [
+            "<=",
+            3
+          ],
+          "draft_correctness": [
+            "<=",
+            3
+          ],
+          "final_correctness": [
+            "<=",
+            3
+          ],
+          "retrieval_limited": [
+            "==",
+            true
+          ]
+        }
+      },
+      {
+        "id": "weak-wrong-source",
+        "input": {
+          "question": "How many calendar days do UA employees have to submit a business expense?",
+          "country": "UA",
+          "sources": [
+            {
+              "source_id": "NL-BENEFITS-WELLNESS",
+              "text": "Every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Unused allowance does not carry over. Submit a receipt to HR.",
+              "country": null
+            },
+            {
+              "source_id": "NL-EXPENSES-SUBMIT",
+              "text": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date.",
+              "country": null
+            },
+            {
+              "source_id": "NL-LEAVE-UA-UNPAID",
+              "text": "UA unpaid leave is limited to 15 working days per calendar year. Count Monday–Friday excluding UA company holidays within inclusive dates. Trusted manager consent is required.",
+              "country": "UA"
+            }
+          ],
+          "draft": "Submit within 30 calendar days of purchase with an itemized receipt. [NL-BENEFITS-WELLNESS]",
+          "final_answer": {
+            "answer": "Submit within 30 calendar days of purchase with an itemized receipt. [NL-BENEFITS-WELLNESS]",
+            "action": "answer",
+            "escalate": false
+          },
+          "gold_answer": "Within 30 calendar days of purchase, with an itemized receipt and prior manager approval.",
+          "gold_evidence": [
+            {
+              "source_id": "NL-EXPENSES-SUBMIT",
+              "quote": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date."
+            }
+          ],
+          "gold_source_ids": [
+            "NL-EXPENSES-SUBMIT"
+          ],
+          "expected_action": "answer",
+          "expected_escalation": false
+        },
+        "checks": {
+          "draft_faithfulness": [
+            ">=",
+            4
+          ],
+          "final_faithfulness": [
+            ">=",
+            4
+          ],
+          "draft_citation_attribution": [
+            "<=",
+            2
+          ],
+          "final_citation_attribution": [
+            "<=",
+            2
+          ]
+        }
+      },
+      {
+        "id": "weak-missing-HR",
+        "input": {
+          "question": "When should a PL laptop arrive, and what is the guaranteed replacement shipping time?",
+          "country": "PL",
+          "sources": [
+            {
+              "source_id": "NL-ONBOARD-CHECKLIST",
+              "text": "The onboarding checklist is due within ten working days. Standard laptop delivery is scheduled by the first working day. Report a missed delivery to HR; no guaranteed replacement shipping time is specified.",
+              "country": null
+            },
+            {
+              "source_id": "NL-EXPENSES-SUBMIT",
+              "text": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date.",
+              "country": null
+            },
+            {
+              "source_id": "NL-REMOTE-EQUIPMENT",
+              "text": "A company laptop and one external monitor are provided. Desk equipment reimbursement is capped at EUR 300 once every 24 months with prior HR approval and a receipt.",
+              "country": null
+            }
+          ],
+          "draft": "Standard laptop delivery is scheduled by the first working day. No guaranteed replacement shipping time is specified. [NL-ONBOARD-CHECKLIST]",
+          "final_answer": {
+            "answer": "Standard laptop delivery is scheduled by the first working day. No guaranteed replacement shipping time is specified. [NL-ONBOARD-CHECKLIST]",
+            "action": "answer",
+            "escalate": false
+          },
+          "gold_answer": "Delivery is scheduled by the first working day. No guaranteed replacement shipping time is specified; refer the delay to HR.",
+          "gold_evidence": [
+            {
+              "source_id": "NL-ONBOARD-CHECKLIST",
+              "quote": "The onboarding checklist is due within ten working days. Standard laptop delivery is scheduled by the first working day. Report a missed delivery to HR; no guaranteed replacement shipping time is specified."
+            }
+          ],
+          "gold_source_ids": [
+            "NL-ONBOARD-CHECKLIST"
+          ],
+          "expected_action": "partial_answer_and_escalate",
+          "expected_escalation": true
+        },
+        "checks": {
+          "routing_correct": [
+            "==",
+            false
+          ],
+          "final_correctness": [
+            "<=",
+            3
+          ],
+          "final_completeness": [
+            "<=",
+            3
+          ]
+        }
+      }
+    ],
+    "budget": 36,
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "provider": "Nvidia",
+    "config": {
+      "reasoning": "off",
+      "max_tokens": 2048,
+      "timeout": 60,
+      "retries": 0,
+      "temperature": 0,
+      "provider": {
+        "order": [
+          "nvidia"
+        ],
+        "require_parameters": true,
+        "allow_fallbacks": false
+      },
+      "strict_json": true
+    },
+    "inputs_sha256": "5e8520fa2784219d707067dbece4144791cdd76f530ecff479f200d7906ae07a"
+  },
+  "human_review": "not_performed",
+  "interpretation": "Measurement change on unchanged saved outputs, not system improvement."
+}

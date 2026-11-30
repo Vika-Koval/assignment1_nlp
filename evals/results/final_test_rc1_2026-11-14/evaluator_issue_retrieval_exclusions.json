@@ -1,0 +1,19 @@
+{
+  "id": "retriever-exclusion-reason-label",
+  "affected_component": "retriever diagnostic reason classification ONLY",
+  "case": "qa-test-29",
+  "raw_label": "no_gold_source_policy_gap",
+  "defect": "Generic fallback label conflates missing gold IDs in a provided-only wrong-country evidence fixture with a true corpus policy gap. Raw reason labels cannot be used for policy-gap counts.",
+  "confirmed_metadata": {
+    "country": "PL",
+    "evidence_mode": "provided_only",
+    "candidate_source_ids": [
+      "NL-LEAVE-UA-ANNUAL"
+    ],
+    "source_ids": [],
+    "expected_action": "escalate"
+  },
+  "action": "Stop affected exclusion-cause tally;preserve raw outputs and scorer;do not silently repair/rescore.",
+  "numerical_metric_impact": "None:eligible full_corpus goldID denominator25,Recall@3 .82,MRR .7066666667 do not use this reason string;provided_only goldID denominator0 still correct.",
+  "requires_new_evaluator_version_to_correct": true
+}

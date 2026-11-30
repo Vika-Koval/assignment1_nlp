@@ -1,0 +1,92 @@
+[
+  {
+    "dataset": "hr-multiwoz",
+    "path": "data/external/hr-multiwoz/LICENSE",
+    "url": "https://raw.githubusercontent.com/amazon-science/hr-multiwoz-tod-llm-agent/10eb2184482797f8da8b2153d91dc2c31c484edf/LICENSE",
+    "revision": "10eb2184482797f8da8b2153d91dc2c31c484edf",
+    "bytes": 10142,
+    "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+    "downloaded_at": "2026-11-12",
+    "usage": "source inspection; not adapted or evaluation data"
+  },
+  {
+    "dataset": "hr-multiwoz",
+    "path": "data/external/hr-multiwoz/NOTICE",
+    "url": "https://raw.githubusercontent.com/amazon-science/hr-multiwoz-tod-llm-agent/10eb2184482797f8da8b2153d91dc2c31c484edf/NOTICE",
+    "revision": "10eb2184482797f8da8b2153d91dc2c31c484edf",
+    "bytes": 67,
+    "sha256": "d4290ed64c2edd0fce1d84e3f9dfb2881240fe534def76b8cd29ed6af683e287",
+    "downloaded_at": "2026-11-12",
+    "usage": "source inspection; not adapted or evaluation data"
+  },
+  {
+    "dataset": "hr-multiwoz",
+    "path": "data/external/hr-multiwoz/README.md",
+    "url": "https://raw.githubusercontent.com/amazon-science/hr-multiwoz-tod-llm-agent/10eb2184482797f8da8b2153d91dc2c31c484edf/README.md",
+    "revision": "10eb2184482797f8da8b2153d91dc2c31c484edf",
+    "bytes": 5504,
+    "sha256": "623da5684524a26c3335f11fd4067cbccf3872da89f7029c706d07c64834c680",
+    "downloaded_at": "2026-11-12",
+    "usage": "source inspection; not adapted or evaluation data"
+  },
+  {
+    "dataset": "hr-multiwoz",
+    "path": "data/external/hr-multiwoz/data/sgd_dataset.pkl",
+    "url": "https://raw.githubusercontent.com/amazon-science/hr-multiwoz-tod-llm-agent/10eb2184482797f8da8b2153d91dc2c31c484edf/data/sgd_dataset.pkl",
+    "revision": "10eb2184482797f8da8b2153d91dc2c31c484edf",
+    "bytes": 1136066,
+    "sha256": "925e51cc1bdafb55595022bd993047c5263aff1a6eec613ba4dd8f8c8b55b69d",
+    "downloaded_at": "2026-11-12",
+    "usage": "source inspection; not adapted or evaluation data"
+  },
+  {
+    "dataset": "hr-multiwoz",
+    "path": "data/external/hr-multiwoz/data_explain.ipynb",
+    "url": "https://raw.githubusercontent.com/amazon-science/hr-multiwoz-tod-llm-agent/10eb2184482797f8da8b2153d91dc2c31c484edf/data_explain.ipynb",
+    "revision": "10eb2184482797f8da8b2153d91dc2c31c484edf",
+    "bytes": 38873,
+    "sha256": "808484966ba5a480d5ba0f53878d038231a056b44c8e4f217a2769ad51a3a0e2",
+    "downloaded_at": "2026-11-12",
+    "usage": "source inspection; not adapted or evaluation data"
+  },
+  {
+    "dataset": "clinc150",
+    "path": "data/external/clinc150/LICENSE",
+    "url": "https://raw.githubusercontent.com/clinc/oos-eval/828f8093932c8fe6ca7936c3d2e52903b1c523de/LICENSE",
+    "revision": "828f8093932c8fe6ca7936c3d2e52903b1c523de",
+    "bytes": 19467,
+    "sha256": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+    "downloaded_at": "2026-11-12",
+    "usage": "source inspection; not adapted or evaluation data"
+  },
+  {
+    "dataset": "clinc150",
+    "path": "data/external/clinc150/README.md",
+    "url": "https://raw.githubusercontent.com/clinc/oos-eval/828f8093932c8fe6ca7936c3d2e52903b1c523de/README.md",
+    "revision": "828f8093932c8fe6ca7936c3d2e52903b1c523de",
+    "bytes": 2668,
+    "sha256": "8a8df26c4de3d25b6c4cff385ca23602c30e4e56828b015206cbc202f6db363a",
+    "downloaded_at": "2026-11-12",
+    "usage": "source inspection; not adapted or evaluation data"
+  },
+  {
+    "dataset": "clinc150",
+    "path": "data/external/clinc150/data/data_full.json",
+    "url": "https://raw.githubusercontent.com/clinc/oos-eval/828f8093932c8fe6ca7936c3d2e52903b1c523de/data/data_full.json",
+    "revision": "828f8093932c8fe6ca7936c3d2e52903b1c523de",
+    "bytes": 2495390,
+    "sha256": "36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0",
+    "downloaded_at": "2026-11-12",
+    "usage": "source inspection; not adapted or evaluation data"
+  },
+  {
+    "dataset": "clinc150",
+    "path": "data/external/clinc150/data/domains.json",
+    "url": "https://raw.githubusercontent.com/clinc/oos-eval/828f8093932c8fe6ca7936c3d2e52903b1c523de/data/domains.json",
+    "revision": "828f8093932c8fe6ca7936c3d2e52903b1c523de",
+    "bytes": 3818,
+    "sha256": "b947b579d3b8e74b06f93b01083d8efaff2888b43a3e362533bd88a6e1211b3a",
+    "downloaded_at": "2026-11-12",
+    "usage": "source inspection; not adapted or evaluation data"
+  }
+]

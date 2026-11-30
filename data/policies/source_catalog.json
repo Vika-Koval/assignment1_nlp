@@ -1,0 +1,622 @@
+{
+  "NL-LEAVE-SCOPE": {
+    "file": "data/policies/leave.md",
+    "section": 1,
+    "country": null,
+    "text": "FICTIONAL Nordlight rules, not national law. Only annual, sick and unpaid leave are supported. Employment country is UA, PL or DE, not travel destination. Ask for missing or ambiguous country, employee ID, leave type and dates before creating a request. A country conflicting with the employee DB requires clarification or HR before mutation. Dates are ISO full dates; both endpoints are included. Reversed dates are a validation error without mutation. Resolve relative dates using the supplied reference timestamp in Europe/Kyiv (UA), Europe/Warsaw (PL), or Europe/Berlin (DE); ask about ambiguity.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-LEAVE-UA-ANNUAL": {
+    "file": "data/policies/leave.md",
+    "section": 2,
+    "country": "UA",
+    "text": "UA annual leave is 24 working days per calendar year. Only Monday–Friday excluding the UA company holidays are charged, within the inclusive start/end interval. No extra manager consent is required.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-LEAVE-PL-ANNUAL": {
+    "file": "data/policies/leave.md",
+    "section": 3,
+    "country": "PL",
+    "text": "PL annual leave is 26 working days per calendar year. Only Monday–Friday excluding the PL company holidays are charged, within the inclusive start/end interval. No extra manager consent is required.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-LEAVE-DE-ANNUAL": {
+    "file": "data/policies/leave.md",
+    "section": 4,
+    "country": "DE",
+    "text": "DE annual leave is 30 working days per calendar year. Only Monday–Friday excluding the DE company holidays are charged, within the inclusive start/end interval. No extra manager consent is required.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-LEAVE-UA-UNPAID": {
+    "file": "data/policies/leave.md",
+    "section": 5,
+    "country": "UA",
+    "text": "UA unpaid leave is limited to 15 working days per calendar year. Count Monday–Friday excluding UA company holidays within inclusive dates. Trusted manager consent is required.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-LEAVE-PL-UNPAID": {
+    "file": "data/policies/leave.md",
+    "section": 6,
+    "country": "PL",
+    "text": "PL unpaid leave is limited to 30 working days per calendar year. Count Monday–Friday excluding PL company holidays within inclusive dates. Trusted manager consent is required.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-LEAVE-DE-UNPAID": {
+    "file": "data/policies/leave.md",
+    "section": 7,
+    "country": "DE",
+    "text": "DE unpaid leave is limited to 20 working days per calendar year. Count Monday–Friday excluding DE company holidays within inclusive dates. Trusted manager consent is required.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-LEAVE-BALANCE": {
+    "file": "data/policies/leave.md",
+    "section": 8,
+    "country": null,
+    "text": "Annual and unpaid grants are fixed on January 1, with no accrual, proration or carryover. Approved requests consume days; pending requests reserve days; rejected/cancelled requests consume none. Available balance = grant minus approved usage minus pending reservations, separately by year/type. For a cross-year request count each year separately and validate/reserve all years atomically. Insufficient balance in any year declines the entire request. A zero-working-day annual/unpaid request in any country is a validation error without mutation. Annual/unpaid must start today or later in the employee timezone; otherwise decline. There is no minimum notice period.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-LEAVE-CONFLICT": {
+    "file": "data/policies/leave.md",
+    "section": 9,
+    "country": null,
+    "text": "For the same employee, inclusive calendar intervals overlap when max(start dates) <= min(end dates), regardless of leave type, weekends or holidays. Pending/approved requests block; rejected/cancelled do not. Adjacent intervals without a shared date are allowed. Annual/unpaid overlap declines the new request; sick overlap stays pending and escalates to HR without changing the existing request. A repeat idempotency key returns the original request without double charging. Annual/unpaid is declined if any chargeable working date intersects an explicit country blackout interval. Sick is exempt from blackouts.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-LEAVE-UA-SICK": {
+    "file": "data/policies/leave.md",
+    "section": 10,
+    "country": "UA",
+    "text": "UA requires a trusted DB certificate flag for sick leave lasting 1 or more calendar days (inclusive start/end). A missing required certificate keeps the request pending with HR escalation, not automatic rejection.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-LEAVE-PL-SICK": {
+    "file": "data/policies/leave.md",
+    "section": 11,
+    "country": "PL",
+    "text": "PL requires a trusted DB certificate flag for sick leave lasting 1 or more calendar days (inclusive start/end). A missing required certificate keeps the request pending with HR escalation, not automatic rejection.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-LEAVE-DE-SICK": {
+    "file": "data/policies/leave.md",
+    "section": 12,
+    "country": "DE",
+    "text": "DE requires a trusted DB certificate flag for sick leave lasting 4 or more calendar days (inclusive start/end). One to three calendar days do not require a certificate. A missing required certificate keeps the request pending with HR escalation, not automatic rejection.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-LEAVE-SICK": {
+    "file": "data/policies/leave.md",
+    "section": 13,
+    "country": null,
+    "text": "Sick leave consumes neither annual nor unpaid balance, has no automatic annual cap and needs no manager consent. Sick starts may be today or up to three calendar days before today inclusive. A future start requires clarification/HR; an older start goes to HR. Such cases remain pending, never automatically approved. Only certificate presence confirmed in the DB is used; no medical details are stored. The certificate threshold uses inclusive calendar duration, not working days.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-LEAVE-DECISION": {
+    "file": "data/policies/leave.md",
+    "section": 14,
+    "country": null,
+    "text": "For unpaid in every country trusted DB manager consent is yes/no/unknown; employee statements are not proof. Consent no declines the request; unknown stays pending and escalates to HR; yes allows approval if other checks pass. For complete valid slots, hard annual/unpaid declines (insufficient balance/limit, past start, blackout, overlap, manager=no) take priority over missing consent. Otherwise unresolved HR requirements keep pending; otherwise approve. Unsupported leave type is declined with a policy citation. Clarification and validation errors create no DB request. All DB operations go through check_balance, create_request and decide_request only. Never invent balances or approvals.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-LEAVE-ESCALATE": {
+    "file": "data/policies/leave.md",
+    "section": 15,
+    "country": null,
+    "text": "Every factual answer must cite supporting source IDs for the employment country. Ask for unknown country when the answer depends on it. Evidence from a different country cannot justify an answer. For unsupported or partially supported HR questions, answer only the supported part and escalate the rest. Personal PTO balance/status/used operations unsupported by the current tools are temporarily policy_question with HR escalation; do not invent an account answer. No additional DB tools are authorized.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-ONBOARD-START": {
+    "file": "data/policies/onboarding.md",
+    "section": 1,
+    "country": null,
+    "text": "New hires receive a buddy on their first working day. The HR orientation is completed within five working days of the start date.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-ONBOARD-CHECKLIST": {
+    "file": "data/policies/onboarding.md",
+    "section": 2,
+    "country": null,
+    "text": "The onboarding checklist is due within ten working days. Standard laptop delivery is scheduled by the first working day. Report a missed delivery to HR; no guaranteed replacement shipping time is specified.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-BENEFITS-WELLNESS": {
+    "file": "data/policies/benefits.md",
+    "section": 1,
+    "country": null,
+    "text": "Every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Unused allowance does not carry over. Submit a receipt to HR.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-BENEFITS-INTERNET": {
+    "file": "data/policies/benefits.md",
+    "section": 2,
+    "country": null,
+    "text": "Home internet reimbursement is capped at EUR 25 per calendar month against a receipt. Benefits are the same in UA, PL and DE. Tax treatment is not specified.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-REMOTE-LOCATION": {
+    "file": "data/policies/remote_work.md",
+    "section": 1,
+    "country": null,
+    "text": "Employees may work remotely within their employment country. Work from another country needs HR review; this policy gives no automatic international-work allowance.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-REMOTE-EQUIPMENT": {
+    "file": "data/policies/remote_work.md",
+    "section": 2,
+    "country": null,
+    "text": "A company laptop and one external monitor are provided. Desk equipment reimbursement is capped at EUR 300 once every 24 months with prior HR approval and a receipt.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-EXPENSES-SUBMIT": {
+    "file": "data/policies/expenses.md",
+    "section": 1,
+    "country": null,
+    "text": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-EXPENSES-MEALS": {
+    "file": "data/policies/expenses.md",
+    "section": 2,
+    "country": null,
+    "text": "Approved business meals are reimbursable up to EUR 35 per employee per day, excluding alcohol. Amounts above the cap are not reimbursed. These limits apply in all three employment countries.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-TRAINING-BUDGET": {
+    "file": "data/policies/training.md",
+    "section": 1,
+    "country": null,
+    "text": "Job-related training has an annual budget of EUR 600 per employee per calendar year in UA, PL and DE. Unused budget expires at year end. Prior manager approval is required.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-TRAINING-TIME": {
+    "file": "data/policies/training.md",
+    "section": 2,
+    "country": null,
+    "text": "Up to 16 working hours per calendar year may be used for approved training. This is work activity, not a new leave type. Training requests go to HR; no additional leave DB tool is introduced.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-CALENDAR-UA-2026": {
+    "file": "data/policies/calendars.md",
+    "section": 1,
+    "country": "UA",
+    "text": "FICTIONAL UA company calendar for 2026: 2026-01-01 (Winter pause); 2026-05-08 (Nordlight community day); 2026-08-24 (Summer pause); 2026-12-25 (Year-end pause). Only these dates are holidays. Monday–Friday excluding these dates are working days. There are no regional variations, substitute holidays, bridge days or automatic transfers. A holiday on a weekend creates no extra day off. Unknown country/year or unavailable calendar requires clarification/HR.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-CALENDAR-UA-2027": {
+    "file": "data/policies/calendars.md",
+    "section": 2,
+    "country": "UA",
+    "text": "FICTIONAL UA company calendar for 2027: 2027-01-01 (Winter pause); 2027-05-08 (Nordlight community day); 2027-08-24 (Summer pause); 2027-12-25 (Year-end pause). Only these dates are holidays. Monday–Friday excluding these dates are working days. There are no regional variations, substitute holidays, bridge days or automatic transfers. A holiday on a weekend creates no extra day off. Unknown country/year or unavailable calendar requires clarification/HR.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-CALENDAR-PL-2026": {
+    "file": "data/policies/calendars.md",
+    "section": 3,
+    "country": "PL",
+    "text": "FICTIONAL PL company calendar for 2026: 2026-01-01 (Winter pause); 2026-05-04 (Nordlight community day); 2026-11-11 (Autumn pause); 2026-12-25 (Year-end pause). Only these dates are holidays. Monday–Friday excluding these dates are working days. There are no regional variations, substitute holidays, bridge days or automatic transfers. A holiday on a weekend creates no extra day off. Unknown country/year or unavailable calendar requires clarification/HR.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-CALENDAR-PL-2027": {
+    "file": "data/policies/calendars.md",
+    "section": 4,
+    "country": "PL",
+    "text": "FICTIONAL PL company calendar for 2027: 2027-01-01 (Winter pause); 2027-05-04 (Nordlight community day); 2027-11-11 (Autumn pause); 2027-12-25 (Year-end pause). Only these dates are holidays. Monday–Friday excluding these dates are working days. There are no regional variations, substitute holidays, bridge days or automatic transfers. A holiday on a weekend creates no extra day off. Unknown country/year or unavailable calendar requires clarification/HR.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-CALENDAR-DE-2026": {
+    "file": "data/policies/calendars.md",
+    "section": 5,
+    "country": "DE",
+    "text": "FICTIONAL DE company calendar for 2026: 2026-01-01 (Winter pause); 2026-05-01 (Nordlight community day); 2026-10-05 (Autumn pause); 2026-12-25 (Year-end pause). Only these dates are holidays. Monday–Friday excluding these dates are working days. There are no regional variations, substitute holidays, bridge days or automatic transfers. A holiday on a weekend creates no extra day off. Unknown country/year or unavailable calendar requires clarification/HR.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  },
+  "NL-CALENDAR-DE-2027": {
+    "file": "data/policies/calendars.md",
+    "section": 6,
+    "country": "DE",
+    "text": "FICTIONAL DE company calendar for 2027: 2027-01-01 (Winter pause); 2027-05-01 (Nordlight community day); 2027-10-05 (Autumn pause); 2027-12-25 (Year-end pause). Only these dates are holidays. Monday–Friday excluding these dates are working days. There are no regional variations, substitute holidays, bridge days or automatic transfers. A holiday on a weekend creates no extra day off. Unknown country/year or unavailable calendar requires clarification/HR.",
+    "data_kind": "synthetic",
+    "rationale_id": "S-POLICY",
+    "rule_version": "Nordlight-v1.0",
+    "creation": {
+      "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+      "model": "not exposed by session",
+      "prompt_version": "user-data-preparation-2026-11-12",
+      "created_at": "2026-11-12"
+    },
+    "human_review": {
+      "status": "not_performed",
+      "reviewer": null,
+      "required": false
+    }
+  }
+}

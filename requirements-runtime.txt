@@ -1,0 +1,3 @@
+# Runtime subset; all dependencies were already authorized for UI/retrieval.
+-r requirements-retriever.txt
+streamlit==1.67.0

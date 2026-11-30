@@ -1,0 +1,20 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+evals/results/*trace*.jsonl
+
+# Durable synthetic scenario DBs are local resume state.
+evals/results/leave_agent*/dbs/
+
+# Local fictional runtime state (conversations and demo DB).
+var/
+
+.local/
+.venv-runtime/
+
+# Generated allowlisted submission bundle; contains public evaluation evidence only.
+dist/

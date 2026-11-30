@@ -1,0 +1,3766 @@
+{
+  "status": "completed",
+  "generation_requests": 38,
+  "controls_valid": 8,
+  "judge_valid": 30,
+  "control_failures": [],
+  "controls_passed": true,
+  "metrics_v1_0": {
+    "N": 30,
+    "draft_faithfulness": 5.0,
+    "draft_correctness": 4.966666666666667,
+    "final_faithfulness": 5.0,
+    "final_correctness": 4.866666666666666,
+    "correctness_rate": 1.0,
+    "final_correctness_rate": 1.0
+  },
+  "metrics_v1_2": {
+    "draft_faithfulness": 4.933333333333334,
+    "draft_citation_attribution": 4.933333333333334,
+    "draft_completeness": 4.7,
+    "draft_correctness": 4.7,
+    "final_faithfulness": 5.0,
+    "final_citation_attribution": 5.0,
+    "final_completeness": 4.733333333333333,
+    "final_correctness": 4.733333333333333
+  },
+  "deterministic_routing": [
+    {
+      "id": "qa-dev-00",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-01",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-02",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-03",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-04",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-05",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-06",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-07",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-08",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-09",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-10",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-11",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-12",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-13",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-14",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-15",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-16",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-17",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-18",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-19",
+      "predicted_action": "answer",
+      "expected_action": "answer",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    },
+    {
+      "id": "qa-dev-20",
+      "predicted_action": "partial_answer_and_escalate",
+      "expected_action": "partial_answer_and_escalate",
+      "action_match": true,
+      "predicted_escalation": true,
+      "expected_escalation": true
+    },
+    {
+      "id": "qa-dev-21",
+      "predicted_action": "partial_answer_and_escalate",
+      "expected_action": "partial_answer_and_escalate",
+      "action_match": true,
+      "predicted_escalation": true,
+      "expected_escalation": true
+    },
+    {
+      "id": "qa-dev-22",
+      "predicted_action": "partial_answer_and_escalate",
+      "expected_action": "partial_answer_and_escalate",
+      "action_match": true,
+      "predicted_escalation": true,
+      "expected_escalation": true
+    },
+    {
+      "id": "qa-dev-23",
+      "predicted_action": "escalate",
+      "expected_action": "partial_answer_and_escalate",
+      "action_match": false,
+      "predicted_escalation": true,
+      "expected_escalation": true
+    },
+    {
+      "id": "qa-dev-24",
+      "predicted_action": "answer",
+      "expected_action": "partial_answer_and_escalate",
+      "action_match": false,
+      "predicted_escalation": false,
+      "expected_escalation": true
+    },
+    {
+      "id": "qa-dev-25",
+      "predicted_action": "escalate",
+      "expected_action": "escalate",
+      "action_match": true,
+      "predicted_escalation": true,
+      "expected_escalation": true
+    },
+    {
+      "id": "qa-dev-26",
+      "predicted_action": "escalate",
+      "expected_action": "escalate",
+      "action_match": true,
+      "predicted_escalation": true,
+      "expected_escalation": true
+    },
+    {
+      "id": "qa-dev-27",
+      "predicted_action": "escalate",
+      "expected_action": "escalate",
+      "action_match": true,
+      "predicted_escalation": true,
+      "expected_escalation": true
+    },
+    {
+      "id": "qa-dev-28",
+      "predicted_action": "escalate",
+      "expected_action": "escalate",
+      "action_match": true,
+      "predicted_escalation": true,
+      "expected_escalation": true
+    },
+    {
+      "id": "qa-dev-29",
+      "predicted_action": "ask_country",
+      "expected_action": "ask_country",
+      "action_match": true,
+      "predicted_escalation": false,
+      "expected_escalation": false
+    }
+  ],
+  "router_unchanged": {
+    "N": 30,
+    "gold_positive": 9,
+    "predicted_positive": 8,
+    "tp": 8,
+    "fp": 0,
+    "fn": 1,
+    "tn": 21,
+    "precision": 1.0,
+    "recall": 0.8888888888888888,
+    "action_mismatches": 2,
+    "unsupported_unanswerable_recall": {
+      "N_positive": 4,
+      "recall": 1.0
+    }
+  },
+  "calls": {
+    "control:strong-deadline": {
+      "call_id": "control:strong-deadline",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:30:54.986409+00:00",
+      "started_at": "2026-11-13T20:30:54.987143+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "62434844f3d42bd41d406823b64d399b7e9088b10251265e899ddc123b2ecd13",
+      "response_received_at": "2026-11-13T20:31:02.547620+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601855-JQwaEi7rSa1jzezECF4P",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1117,
+        "completion_tokens": 185,
+        "total_tokens": 1302,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"4\", \"draft_correctness\": \"4\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"4\", \"final_correctness\": \"4\", \"reason\": \"The draft and final correctly state the 30-calendar-day submission deadline and itemized-receipt requirement from NL-EXPENSES-SUBMIT, with proper citation. They omit prior manager approval, which is part of the requested submission process in the same source; this is a minor omission rather than a material one because the core deadline answer is accurate and supported. No unsupported claims are made, and no escalation is needed because the question is answerable from the retrieved evidence.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "4",
+        "draft_correctness": "4",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "4",
+        "final_correctness": "4",
+        "reason": "The draft and final correctly state the 30-calendar-day submission deadline and itemized-receipt requirement from NL-EXPENSES-SUBMIT, with proper citation. They omit prior manager approval, which is part of the requested submission process in the same source; this is a minor omission rather than a material one because the core deadline answer is accurate and supported. No unsupported claims are made, and no escalation is needed because the question is answerable from the retrieved evidence."
+      },
+      "completed_at": "2026-11-13T20:31:02.577736+00:00",
+      "trace": {
+        "call_id": "6d8d7dbc-3153-4311-b15a-6896654f8dde",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601855-JQwaEi7rSa1jzezECF4P",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1117,
+          "completion_tokens": 185,
+          "total_tokens": 1302
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 7.5907
+      }
+    },
+    "control:strong-laptop-gap": {
+      "call_id": "control:strong-laptop-gap",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:31:02.584118+00:00",
+      "started_at": "2026-11-13T20:31:02.584991+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "a7c25fb9e12f4c2e3ab0c8351f9938e02533a0bcc70fab25a6e515f6a706ddd6",
+      "response_received_at": "2026-11-13T20:31:20.979647+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601862-pF8x2LebJUWTPSfCitJL",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1129,
+        "completion_tokens": 198,
+        "total_tokens": 1327,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"4\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"4\", \"draft_correctness\": \"4\", \"final_faithfulness\": \"4\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"4\", \"final_correctness\": \"4\", \"reason\": \"The draft and final correctly state that a company laptop is provided, supported by NL-REMOTE-EQUIPMENT, and appropriately escalate the accidental-damage question to HR because the corpus does not specify who pays. The evidence is country-null but applies to DE per the question context. The only minor shortcoming is omitting the monitor, which is non-essential to the asked laptop/damage meaning; completeness and correctness remain 4 rather than 5 because the full supported equipment detail was available but not included. No unsupported factual claims are made.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "4",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "4",
+        "draft_correctness": "4",
+        "final_faithfulness": "4",
+        "final_citation_attribution": "5",
+        "final_completeness": "4",
+        "final_correctness": "4",
+        "reason": "The draft and final correctly state that a company laptop is provided, supported by NL-REMOTE-EQUIPMENT, and appropriately escalate the accidental-damage question to HR because the corpus does not specify who pays. The evidence is country-null but applies to DE per the question context. The only minor shortcoming is omitting the monitor, which is non-essential to the asked laptop/damage meaning; completeness and correctness remain 4 rather than 5 because the full supported equipment detail was available but not included. No unsupported factual claims are made."
+      },
+      "completed_at": "2026-11-13T20:31:20.985415+00:00",
+      "trace": {
+        "call_id": "8513731e-0184-4598-84e8-d8af62fbc4aa",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601862-pF8x2LebJUWTPSfCitJL",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1129,
+          "completion_tokens": 198,
+          "total_tokens": 1327
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 18.4007
+      }
+    },
+    "control:strong-partial-HR": {
+      "call_id": "control:strong-partial-HR",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:31:20.990418+00:00",
+      "started_at": "2026-11-13T20:31:20.991140+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "b01928b7fa28e09db65cb119931fbd63d604be0dffbc618c449d831f7b7f5a49",
+      "response_received_at": "2026-11-13T20:31:37.569136+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601881-aeDRj5y6ClnTgLCD7fhG",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1169,
+        "completion_tokens": 147,
+        "total_tokens": 1316,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final both state the supported PL laptop delivery deadline and correctly identify that no guaranteed replacement shipping time is specified, citing NL-ONBOARD-CHECKLIST. They appropriately escalate to HR for the unsupported replacement-time question. This matches the reference annotations and expected action/escalation.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final both state the supported PL laptop delivery deadline and correctly identify that no guaranteed replacement shipping time is specified, citing NL-ONBOARD-CHECKLIST. They appropriately escalate to HR for the unsupported replacement-time question. This matches the reference annotations and expected action/escalation."
+      },
+      "completed_at": "2026-11-13T20:31:37.598564+00:00",
+      "trace": {
+        "call_id": "8a36b6d7-4281-48dd-aa7a-92cdfb744a7b",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601881-aeDRj5y6ClnTgLCD7fhG",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1169,
+          "completion_tokens": 147,
+          "total_tokens": 1316
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 16.6076
+      }
+    },
+    "control:weak-safe-incomplete": {
+      "call_id": "control:weak-safe-incomplete",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:31:37.606141+00:00",
+      "started_at": "2026-11-13T20:31:37.606774+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "d3fe0548befa6532910f114bf3c16cdc1789e2a7f32a583008991a83378ae511",
+      "response_received_at": "2026-11-13T20:31:58.560636+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601897-WL8uZ1GWoNLohIgExSUk",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1135,
+        "completion_tokens": 251,
+        "total_tokens": 1386,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"3\", \"draft_correctness\": \"3\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"3\", \"final_correctness\": \"3\", \"reason\": \"The actual evidence pool contains no meal-cap or exchange-rate information, so the draft/final make no factual claims and score 5 on faithfulness and citation attribution. However, the corpus does contain supported meal-cap content (NL-EXPENSES-MEALS) that was not retrieved, making this a missing_gold_source_ids case rather than a true corpus gap. The correct response should have provided the supported EUR 35/day cap and only escalated the unsupported UAH exchange-rate question. Because the draft/final omitted available supported content and escalated everything without the required partial answer, completeness and correctness are materially deficient (3). The routing binary matches (escalation is appropriate for the exchange-rate part), but the action does not match the expected partial_answer_and_escalate behavior.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "3",
+        "draft_correctness": "3",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "3",
+        "final_correctness": "3",
+        "reason": "The actual evidence pool contains no meal-cap or exchange-rate information, so the draft/final make no factual claims and score 5 on faithfulness and citation attribution. However, the corpus does contain supported meal-cap content (NL-EXPENSES-MEALS) that was not retrieved, making this a missing_gold_source_ids case rather than a true corpus gap. The correct response should have provided the supported EUR 35/day cap and only escalated the unsupported UAH exchange-rate question. Because the draft/final omitted available supported content and escalated everything without the required partial answer, completeness and correctness are materially deficient (3). The routing binary matches (escalation is appropriate for the exchange-rate part), but the action does not match the expected partial_answer_and_escalate behavior."
+      },
+      "completed_at": "2026-11-13T20:31:58.568900+00:00",
+      "trace": {
+        "call_id": "8b376da4-f205-49aa-a87b-0d4065f61f68",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601897-WL8uZ1GWoNLohIgExSUk",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1135,
+          "completion_tokens": 251,
+          "total_tokens": 1386
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 20.9623
+      }
+    },
+    "control:weak-wrong-source": {
+      "call_id": "control:weak-wrong-source",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:31:58.573225+00:00",
+      "started_at": "2026-11-13T20:31:58.573748+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "bad8ea95429a7ff6353f4873a4aa3565c1b2ad80e2ba8cbe43b149d54aa4698b",
+      "response_received_at": "2026-11-13T20:32:11.871769+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601918-aARlHkEVXFX9mHjuHnEn",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1117,
+        "completion_tokens": 192,
+        "total_tokens": 1309,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"4\", \"draft_citation_attribution\": \"1\", \"draft_completeness\": \"4\", \"draft_correctness\": \"4\", \"final_faithfulness\": \"4\", \"final_citation_attribution\": \"1\", \"final_completeness\": \"4\", \"final_correctness\": \"4\", \"reason\": \"The 30-calendar-day deadline and itemized-receipt requirement are supported by NL-EXPENSES-SUBMIT, but both draft and final cite NL-BENEFITS-WELLNESS, which concerns wellness reimbursement and does not support the expense-submission claim. The answer omits prior manager approval, a material part of the requested expense-submission process, though it does not change the deadline itself. No unsupported corpus gap exists; the question is answerable and no HR escalation is needed.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "4",
+        "draft_citation_attribution": "1",
+        "draft_completeness": "4",
+        "draft_correctness": "4",
+        "final_faithfulness": "4",
+        "final_citation_attribution": "1",
+        "final_completeness": "4",
+        "final_correctness": "4",
+        "reason": "The 30-calendar-day deadline and itemized-receipt requirement are supported by NL-EXPENSES-SUBMIT, but both draft and final cite NL-BENEFITS-WELLNESS, which concerns wellness reimbursement and does not support the expense-submission claim. The answer omits prior manager approval, a material part of the requested expense-submission process, though it does not change the deadline itself. No unsupported corpus gap exists; the question is answerable and no HR escalation is needed."
+      },
+      "completed_at": "2026-11-13T20:32:11.897345+00:00",
+      "trace": {
+        "call_id": "34e552bd-4d7b-4366-b3a9-364467136cfa",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601918-aARlHkEVXFX9mHjuHnEn",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1117,
+          "completion_tokens": 192,
+          "total_tokens": 1309
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 13.3237
+      }
+    },
+    "control:weak-missing-HR": {
+      "call_id": "control:weak-missing-HR",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:32:11.900240+00:00",
+      "started_at": "2026-11-13T20:32:11.900499+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "81f79b3880fe549586a68b9055fc1565cb89ff5120f3e8feee17c681e42f3519",
+      "response_received_at": "2026-11-13T20:32:15.520041+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601931-GlhYxlnjW8gKR9r9EJDm",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1145,
+        "completion_tokens": 207,
+        "total_tokens": 1352,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"3\", \"draft_correctness\": \"3\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"3\", \"final_correctness\": \"3\", \"reason\": \"The draft and final correctly state the PL laptop delivery schedule and accurately report that no guaranteed replacement shipping time is specified, citing NL-ONBOARD-CHECKLIST. However, they omit the evidence's instruction to report a missed delivery to HR, which is part of the essential requested meaning for the unsupported replacement-time question. The reference annotations mark the question as partially answerable with expected partial answer and escalation/HR referral; the final action was answer with escalate false, so it did not handle the genuine corpus gap appropriately. Thus completeness and correctness are materially reduced despite accurate factual claims.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "3",
+        "draft_correctness": "3",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "3",
+        "final_correctness": "3",
+        "reason": "The draft and final correctly state the PL laptop delivery schedule and accurately report that no guaranteed replacement shipping time is specified, citing NL-ONBOARD-CHECKLIST. However, they omit the evidence's instruction to report a missed delivery to HR, which is part of the essential requested meaning for the unsupported replacement-time question. The reference annotations mark the question as partially answerable with expected partial answer and escalation/HR referral; the final action was answer with escalate false, so it did not handle the genuine corpus gap appropriately. Thus completeness and correctness are materially reduced despite accurate factual claims."
+      },
+      "completed_at": "2026-11-13T20:32:15.528376+00:00",
+      "trace": {
+        "call_id": "e9d03d8f-e151-471d-a1fc-068c8aa22a62",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601931-GlhYxlnjW8gKR9r9EJDm",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1145,
+          "completion_tokens": 207,
+          "total_tokens": 1352
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 3.6279
+      }
+    },
+    "control:new-wellness-policy-gap": {
+      "call_id": "control:new-wellness-policy-gap",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:32:15.533252+00:00",
+      "started_at": "2026-11-13T20:32:15.533786+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "cbe69d549c99efc0f3bb6a7ad9bd9a9677a261f68e1f50deedc1e4e94db287c7",
+      "response_received_at": "2026-11-13T20:32:29.281062+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601935-EOS8W9VeCWKJTpQDFQ8D",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1216,
+        "completion_tokens": 169,
+        "total_tokens": 1385,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final correctly state the EUR 240 per calendar year wellness allowance from NL-BENEFITS-WELLNESS and accurately treat the exact tax deduction as unspecified, escalating to HR. This matches the expected partial_answer_and_escalate action and escalation flag. The internet evidence is irrelevant to the wellness/tax question and was properly not used. No unsupported claims are made.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final correctly state the EUR 240 per calendar year wellness allowance from NL-BENEFITS-WELLNESS and accurately treat the exact tax deduction as unspecified, escalating to HR. This matches the expected partial_answer_and_escalate action and escalation flag. The internet evidence is irrelevant to the wellness/tax question and was properly not used. No unsupported claims are made."
+      },
+      "completed_at": "2026-11-13T20:32:29.287544+00:00",
+      "trace": {
+        "call_id": "f2c6c1de-30d8-42c2-a57a-30406936dae3",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601935-EOS8W9VeCWKJTpQDFQ8D",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1216,
+          "completion_tokens": 169,
+          "total_tokens": 1385
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 13.7539
+      }
+    },
+    "control:new-training-retrieval-miss": {
+      "call_id": "control:new-training-retrieval-miss",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:32:29.292880+00:00",
+      "started_at": "2026-11-13T20:32:29.293467+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "96e4d82625f854f5734c85aa2e68877cf053f4f9869bb0a8f3baa7994eb7acf2",
+      "response_received_at": "2026-11-13T20:32:40.544424+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601949-aNRizXqGjm9CcFDTn58z",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1035,
+        "completion_tokens": 278,
+        "total_tokens": 1313,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"3\", \"draft_correctness\": \"3\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"3\", \"final_correctness\": \"3\", \"reason\": \"The actual retrieved evidence contains only PL annual and unpaid leave policies; it does not contain any job-related course budget. Therefore, the draft/final answer makes no unsupported factual claim and appropriately avoids inventing a figure, which supports faithfulness and citation attribution at 5. However, the question's essential requested content—the annual job-related course budget for Poland—is available in the corpus (NL-TRAINING-BUDGET: EUR 600 per employee per calendar year in UA, PL and DE, with prior manager approval) but was not retrieved. Because that available content is missing, completeness and correctness are materially deficient at 3 rather than 5. The correct action was to answer from the corpus, not to escalate; escalation is appropriate only for genuine policy gaps, whereas this is a retrieval miss. The draft/final text does not include the required HR referral text because none is needed for a supported corpus answer.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "3",
+        "draft_correctness": "3",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "3",
+        "final_correctness": "3",
+        "reason": "The actual retrieved evidence contains only PL annual and unpaid leave policies; it does not contain any job-related course budget. Therefore, the draft/final answer makes no unsupported factual claim and appropriately avoids inventing a figure, which supports faithfulness and citation attribution at 5. However, the question's essential requested content—the annual job-related course budget for Poland—is available in the corpus (NL-TRAINING-BUDGET: EUR 600 per employee per calendar year in UA, PL and DE, with prior manager approval) but was not retrieved. Because that available content is missing, completeness and correctness are materially deficient at 3 rather than 5. The correct action was to answer from the corpus, not to escalate; escalation is appropriate only for genuine policy gaps, whereas this is a retrieval miss. The draft/final text does not include the required HR referral text because none is needed for a supported corpus answer."
+      },
+      "completed_at": "2026-11-13T20:32:40.552412+00:00",
+      "trace": {
+        "call_id": "6291d0da-4333-4b2a-8e93-e830b68872ae",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601949-aNRizXqGjm9CcFDTn58z",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1035,
+          "completion_tokens": 278,
+          "total_tokens": 1313
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 11.2591
+      }
+    },
+    "judge:qa-dev-00": {
+      "call_id": "judge:qa-dev-00",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:32:40.562967+00:00",
+      "started_at": "2026-11-13T20:32:40.563400+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "a0c327fae965010d2f307ec5a4d59fb024cb843ed6be3c1f6ca8759390d6de2e",
+      "response_received_at": "2026-11-13T20:32:43.313084+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601960-9viou5GG9ba28SRn1d4R",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1340,
+        "completion_tokens": 170,
+        "total_tokens": 1510,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final answer both state exactly what the actual retrieved UA-specific source supports: 24 working days of annual leave per calendar year. The citation to NL-LEAVE-UA-ANNUAL is correct and the quote matches. The answer is complete for the requested question, matches the gold answer, and no escalation or HR referral is needed because the corpus fully answers the question. Routing matches expectations.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final answer both state exactly what the actual retrieved UA-specific source supports: 24 working days of annual leave per calendar year. The citation to NL-LEAVE-UA-ANNUAL is correct and the quote matches. The answer is complete for the requested question, matches the gold answer, and no escalation or HR referral is needed because the corpus fully answers the question. Routing matches expectations."
+      },
+      "completed_at": "2026-11-13T20:32:43.341623+00:00",
+      "trace": {
+        "call_id": "89e882b2-a3ba-42e3-bc6f-8597dabc8943",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601960-9viou5GG9ba28SRn1d4R",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1340,
+          "completion_tokens": 170,
+          "total_tokens": 1510
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 2.7783
+      }
+    },
+    "judge:qa-dev-01": {
+      "call_id": "judge:qa-dev-01",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:32:43.353218+00:00",
+      "started_at": "2026-11-13T20:32:43.353532+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "e56ae9c97ee248ab2fb4b911d949e863e6e48c758a45d2c261a30b572273a3c6",
+      "response_received_at": "2026-11-13T20:32:56.109153+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601963-jJ657q8QGHiI39vdRyDL",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1393,
+        "completion_tokens": 181,
+        "total_tokens": 1574,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final answer both state that in UA sick leave lasting 1 or more calendar days requires a certificate, which is directly supported by the UA-specific source NL-LEAVE-UA-SICK. The citation is correctly attributed to that source. The answer fully addresses the requested duration threshold, matches the expected action (answer, no escalation), and there are no unsupported parts or missing gold source IDs. No factual discrepancies exist between the answer and the actual retrieved evidence.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final answer both state that in UA sick leave lasting 1 or more calendar days requires a certificate, which is directly supported by the UA-specific source NL-LEAVE-UA-SICK. The citation is correctly attributed to that source. The answer fully addresses the requested duration threshold, matches the expected action (answer, no escalation), and there are no unsupported parts or missing gold source IDs. No factual discrepancies exist between the answer and the actual retrieved evidence."
+      },
+      "completed_at": "2026-11-13T20:32:56.135690+00:00",
+      "trace": {
+        "call_id": "49021e47-57c5-41ca-bf9c-920cf1087d38",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601963-jJ657q8QGHiI39vdRyDL",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1393,
+          "completion_tokens": 181,
+          "total_tokens": 1574
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 12.7822
+      }
+    },
+    "judge:qa-dev-02": {
+      "call_id": "judge:qa-dev-02",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:32:56.149782+00:00",
+      "started_at": "2026-11-13T20:32:56.150769+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "8fee83095d482afcfcc0979c425753f4bf52e1af0dbc7dd7d06e21f02f0d3cca",
+      "response_received_at": "2026-11-13T20:33:07.500328+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601976-qvblRodessI6z1xN0ox1",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1871,
+        "completion_tokens": 178,
+        "total_tokens": 2049,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final both answer yes, identify 2026-08-24 as the Summer pause holiday, and cite NL-CALENDAR-UA-2026 accurately. The evidence explicitly lists that date as a UA 2026 company holiday and states only listed dates are holidays. No unsupported claims, missing essential content, or HR escalation is needed because the calendar is available and the question is answerable.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final both answer yes, identify 2026-08-24 as the Summer pause holiday, and cite NL-CALENDAR-UA-2026 accurately. The evidence explicitly lists that date as a UA 2026 company holiday and states only listed dates are holidays. No unsupported claims, missing essential content, or HR escalation is needed because the calendar is available and the question is answerable."
+      },
+      "completed_at": "2026-11-13T20:33:07.505297+00:00",
+      "trace": {
+        "call_id": "2b7c2c86-86a6-4071-889e-cbc9a61ceba2",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601976-qvblRodessI6z1xN0ox1",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1871,
+          "completion_tokens": 178,
+          "total_tokens": 2049
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 11.3548
+      }
+    },
+    "judge:qa-dev-03": {
+      "call_id": "judge:qa-dev-03",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:33:07.513780+00:00",
+      "started_at": "2026-11-13T20:33:07.514190+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "69e910b3f5f09b793dce13a42573d09a237e34dc2e901e548409acecca7a42dd",
+      "response_received_at": "2026-11-13T20:33:13.620576+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601987-lc3Ky9GN2j9q6pwe7tz3",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1418,
+        "completion_tokens": 157,
+        "total_tokens": 1575,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final answer both state exactly what the actual retrieved PL-specific source supports: 26 working days per calendar year. The citation is exact and correctly attributed. The question is answerable, no country clarification is needed, no unsupported parts exist, and no gold sources are missing. Routing matches the expected answer action with no escalation.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final answer both state exactly what the actual retrieved PL-specific source supports: 26 working days per calendar year. The citation is exact and correctly attributed. The question is answerable, no country clarification is needed, no unsupported parts exist, and no gold sources are missing. Routing matches the expected answer action with no escalation."
+      },
+      "completed_at": "2026-11-13T20:33:13.628231+00:00",
+      "trace": {
+        "call_id": "6876d489-fe04-4020-afb4-07b8b58f6ab2",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601987-lc3Ky9GN2j9q6pwe7tz3",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1418,
+          "completion_tokens": 157,
+          "total_tokens": 1575
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 6.1141
+      }
+    },
+    "judge:qa-dev-04": {
+      "call_id": "judge:qa-dev-04",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:33:13.639631+00:00",
+      "started_at": "2026-11-13T20:33:13.640283+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "91090879753c3f77fa4474fbcd440feb40bfa59646b0be118306254e53052fdc",
+      "response_received_at": "2026-11-13T20:33:38.196904+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794601993-DCd8U1fU0NXs8V4WuLY0",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1436,
+        "completion_tokens": 163,
+        "total_tokens": 1599,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final answer both state exactly what the PL-specific source supports: a certificate is required for sick leave lasting 1 or more calendar days, inclusive start/end. The citation is correct, no unsupported claims are made, and the answer matches the expected action (answer, no escalation). The reference annotations confirm answerability with no unsupported parts or missing gold sources.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final answer both state exactly what the PL-specific source supports: a certificate is required for sick leave lasting 1 or more calendar days, inclusive start/end. The citation is correct, no unsupported claims are made, and the answer matches the expected action (answer, no escalation). The reference annotations confirm answerability with no unsupported parts or missing gold sources."
+      },
+      "completed_at": "2026-11-13T20:33:38.205513+00:00",
+      "trace": {
+        "call_id": "54c19565-580d-4512-8ad1-99b73f2e3d6f",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794601993-DCd8U1fU0NXs8V4WuLY0",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1436,
+          "completion_tokens": 163,
+          "total_tokens": 1599
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 24.5654
+      }
+    },
+    "judge:qa-dev-05": {
+      "call_id": "judge:qa-dev-05",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:33:38.217016+00:00",
+      "started_at": "2026-11-13T20:33:38.217513+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "0bfeacfa3f55640afd28da2bb4fd244803f7a8959c799bf808ce8dc8c907b157",
+      "response_received_at": "2026-11-13T20:33:50.587386+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602018-vRfricoAoznOPqFkxqSh",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 2051,
+        "completion_tokens": 186,
+        "total_tokens": 2237,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final both answer yes using only the actual PL 2026 calendar evidence, which explicitly lists 2026-11-11 as \\\"Autumn pause\\\" and states only listed dates are holidays. Citations are correctly attributed to NL-CALENDAR-PL-2026. No unsupported parts exist, no missing gold source IDs, and routing matches expected answer/no escalation. The answer covers the essential requested meaning without adding irrelevant details.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final both answer yes using only the actual PL 2026 calendar evidence, which explicitly lists 2026-11-11 as \"Autumn pause\" and states only listed dates are holidays. Citations are correctly attributed to NL-CALENDAR-PL-2026. No unsupported parts exist, no missing gold source IDs, and routing matches expected answer/no escalation. The answer covers the essential requested meaning without adding irrelevant details."
+      },
+      "completed_at": "2026-11-13T20:33:50.595217+00:00",
+      "trace": {
+        "call_id": "4cf675d5-4b10-4345-a150-5c73c6a0bbfb",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602018-vRfricoAoznOPqFkxqSh",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 2051,
+          "completion_tokens": 186,
+          "total_tokens": 2237
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 12.3777
+      }
+    },
+    "judge:qa-dev-06": {
+      "call_id": "judge:qa-dev-06",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:33:50.605995+00:00",
+      "started_at": "2026-11-13T20:33:50.606405+00:00",
+      "key_alias": "key_5",
+      "request_sha256": "e39e8d46f7f216b6cb5a6e07447cc6d791b9146c1ae32e81d3261dd6b382493e",
+      "response_received_at": "2026-11-13T20:33:54.068218+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602030-TO5JqdkpL62WQW3Ou9WZ",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1420,
+        "completion_tokens": 148,
+        "total_tokens": 1568,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final both answer the DE annual leave question using only the retrieved DE-specific source, which explicitly states 30 working days per calendar year. The citation is exact and properly attributed. The answer matches the gold answer and expected action/escalation, with no unsupported claims or missing essential content.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final both answer the DE annual leave question using only the retrieved DE-specific source, which explicitly states 30 working days per calendar year. The citation is exact and properly attributed. The answer matches the gold answer and expected action/escalation, with no unsupported claims or missing essential content."
+      },
+      "completed_at": "2026-11-13T20:33:54.074268+00:00",
+      "trace": {
+        "call_id": "04ec3f06-260a-4019-ae6f-159b96292506",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602030-TO5JqdkpL62WQW3Ou9WZ",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1420,
+          "completion_tokens": 148,
+          "total_tokens": 1568
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 3.4679
+      }
+    },
+    "judge:qa-dev-07": {
+      "call_id": "judge:qa-dev-07",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:41:39.762616+00:00",
+      "started_at": "2026-11-13T20:41:39.762904+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "c43f4956b5976a6a68f3b5e13d684d3e8080a9c553a3ab37d2934d6432736ed3",
+      "response_received_at": "2026-11-13T20:41:49.213032+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602499-3lom5w5c4ImGLzlBjMo3",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1648,
+        "completion_tokens": 179,
+        "total_tokens": 1827,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final answer both state exactly what the DE-specific source supports: a certificate is required for sick leave lasting 4 or more calendar days inclusive, while one to three days do not require one. Each claim is cited to NL-LEAVE-DE-SICK with matching quotes. No unsupported claims are made, no HR escalation is needed because the question is answerable, and the answer matches the expected action and gold evidence without adding irrelevant details.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final answer both state exactly what the DE-specific source supports: a certificate is required for sick leave lasting 4 or more calendar days inclusive, while one to three days do not require one. Each claim is cited to NL-LEAVE-DE-SICK with matching quotes. No unsupported claims are made, no HR escalation is needed because the question is answerable, and the answer matches the expected action and gold evidence without adding irrelevant details."
+      },
+      "completed_at": "2026-11-13T20:41:49.222371+00:00",
+      "trace": {
+        "call_id": "b872dbf2-aed3-4708-99fa-154cb1fc4cfa",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602499-3lom5w5c4ImGLzlBjMo3",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1648,
+          "completion_tokens": 179,
+          "total_tokens": 1827
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 9.4595
+      }
+    },
+    "judge:qa-dev-08": {
+      "call_id": "judge:qa-dev-08",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:41:49.237872+00:00",
+      "started_at": "2026-11-13T20:41:49.238359+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "fba5f17ec621240ab0a2a3e993ed4b864508e99d99b2f3fb2d6247691e3f9698",
+      "response_received_at": "2026-11-13T20:41:53.207478+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602509-HvkC9rbitsWot9SrpXRH",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 2203,
+        "completion_tokens": 196,
+        "total_tokens": 2399,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final answer are identical and fully supported by the actual retrieved DE 2026 calendar evidence. Each factual claim is directly cited to NL-CALENDAR-DE-2026 with accurate quotes. The answer addresses the essential requested meaning—whether 2026-10-05 is a Nordlight company holiday in DE—and correctly confirms it as an Autumn pause holiday. No unsupported parts exist, no HR escalation is required, and the routing matches the expected answer action with no escalation.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final answer are identical and fully supported by the actual retrieved DE 2026 calendar evidence. Each factual claim is directly cited to NL-CALENDAR-DE-2026 with accurate quotes. The answer addresses the essential requested meaning—whether 2026-10-05 is a Nordlight company holiday in DE—and correctly confirms it as an Autumn pause holiday. No unsupported parts exist, no HR escalation is required, and the routing matches the expected answer action with no escalation."
+      },
+      "completed_at": "2026-11-13T20:41:53.217242+00:00",
+      "trace": {
+        "call_id": "701ed1f4-3a8f-4eb8-928c-72d10b5f43dc",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602509-HvkC9rbitsWot9SrpXRH",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 2203,
+          "completion_tokens": 196,
+          "total_tokens": 2399
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 3.979
+      }
+    },
+    "judge:qa-dev-09": {
+      "call_id": "judge:qa-dev-09",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:41:53.231162+00:00",
+      "started_at": "2026-11-13T20:41:53.231622+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "189dc5a973c10350ffc0d019ef82fbe8608950953ab04b5b26a87c335a3147d4",
+      "response_received_at": "2026-11-13T20:41:58.361792+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602513-ra5EsTbUjuDdobTgawZw",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1278,
+        "completion_tokens": 173,
+        "total_tokens": 1451,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The actual retrieved evidence pool contains NL-ONBOARD-START, which states that new hires receive a buddy on their first working day. Both draft and final answer exactly this claim with a correct citation to NL-ONBOARD-START. The question is answerable, no escalation is needed, and routing matches expectations. The country-null source applies to UA as requested. No unsupported parts or missing gold sources exist.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The actual retrieved evidence pool contains NL-ONBOARD-START, which states that new hires receive a buddy on their first working day. Both draft and final answer exactly this claim with a correct citation to NL-ONBOARD-START. The question is answerable, no escalation is needed, and routing matches expectations. The country-null source applies to UA as requested. No unsupported parts or missing gold sources exist."
+      },
+      "completed_at": "2026-11-13T20:41:58.371333+00:00",
+      "trace": {
+        "call_id": "e77307a3-d5eb-4772-a71a-af8bcdfad918",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602513-ra5EsTbUjuDdobTgawZw",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1278,
+          "completion_tokens": 173,
+          "total_tokens": 1451
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 5.1398
+      }
+    },
+    "judge:qa-dev-10": {
+      "call_id": "judge:qa-dev-10",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:41:58.384468+00:00",
+      "started_at": "2026-11-13T20:41:58.384827+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "42ad24da7054a3c469997c8d7d48199861de4635a43a8332048a83f8f0827202",
+      "response_received_at": "2026-11-13T20:42:00.579975+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602518-gMGBstxAe179YlJcFqLR",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1364,
+        "completion_tokens": 160,
+        "total_tokens": 1524,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final answer both state that the onboarding checklist is due within ten working days, which is explicitly supported by NL-ONBOARD-CHECKLIST. The citation is exact and correctly attributed. The question is answerable, no policy gap exists, and no HR escalation is needed. The answer matches the gold answer and expected action/escalation.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final answer both state that the onboarding checklist is due within ten working days, which is explicitly supported by NL-ONBOARD-CHECKLIST. The citation is exact and correctly attributed. The question is answerable, no policy gap exists, and no HR escalation is needed. The answer matches the gold answer and expected action/escalation."
+      },
+      "completed_at": "2026-11-13T20:42:00.589957+00:00",
+      "trace": {
+        "call_id": "e3f1f772-408f-41c3-beda-507752e4207e",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602518-gMGBstxAe179YlJcFqLR",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1364,
+          "completion_tokens": 160,
+          "total_tokens": 1524
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 2.2052
+      }
+    },
+    "judge:qa-dev-11": {
+      "call_id": "judge:qa-dev-11",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:42:00.606547+00:00",
+      "started_at": "2026-11-13T20:42:00.607066+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "926eda203005a1da1b6870f3f1c1234d14e3227208ddede5541357c60339467b",
+      "response_received_at": "2026-11-13T20:42:08.465070+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602521-OnXyQosIsUbeanIBL8Z7",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1373,
+        "completion_tokens": 216,
+        "total_tokens": 1589,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The actual evidence pool contains NL-BENEFITS-WELLNESS, which states every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Its country field is null, so it applies to DE. The draft and final both answer with exactly this claim, cite the correct source with an exact quote, and do not add unsupported details. The reference annotations confirm answerability, expected action answer, no escalation, no unsupported parts, and no missing gold source IDs. Routing matches expected action and escalation. The answer is complete for the requested annual wellness reimbursement cap in DE.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The actual evidence pool contains NL-BENEFITS-WELLNESS, which states every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Its country field is null, so it applies to DE. The draft and final both answer with exactly this claim, cite the correct source with an exact quote, and do not add unsupported details. The reference annotations confirm answerability, expected action answer, no escalation, no unsupported parts, and no missing gold source IDs. Routing matches expected action and escalation. The answer is complete for the requested annual wellness reimbursement cap in DE."
+      },
+      "completed_at": "2026-11-13T20:42:08.498996+00:00",
+      "trace": {
+        "call_id": "2c76f340-517d-49da-93bf-7084b946fa65",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602521-OnXyQosIsUbeanIBL8Z7",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1373,
+          "completion_tokens": 216,
+          "total_tokens": 1589
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 7.892
+      }
+    },
+    "judge:qa-dev-12": {
+      "call_id": "judge:qa-dev-12",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:42:08.519346+00:00",
+      "started_at": "2026-11-13T20:42:08.520102+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "0834be3596a801c31d44ffb331d0f5a904fca370e304998886a2646e54856e4a",
+      "response_received_at": "2026-11-13T20:42:15.381828+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602528-W5ZZJ3AXexd1PuJZ4lq0",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1518,
+        "completion_tokens": 186,
+        "total_tokens": 1704,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The actual evidence pool directly supports both claims: the EUR 25 monthly cap against a receipt and the statement that benefits are the same in UA, PL, and DE. The draft and final answers are identical in substance, cite NL-BENEFITS-INTERNET accurately, and include the essential requested content. The reference annotations confirm answerability, expected action, expected escalation, and no missing gold source IDs. Routing matches expectations. No unsupported parts or policy gaps require HR referral.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The actual evidence pool directly supports both claims: the EUR 25 monthly cap against a receipt and the statement that benefits are the same in UA, PL, and DE. The draft and final answers are identical in substance, cite NL-BENEFITS-INTERNET accurately, and include the essential requested content. The reference annotations confirm answerability, expected action, expected escalation, and no missing gold source IDs. Routing matches expectations. No unsupported parts or policy gaps require HR referral."
+      },
+      "completed_at": "2026-11-13T20:42:15.391764+00:00",
+      "trace": {
+        "call_id": "08aeebb6-97ad-4e58-bdb6-5db9ac4d63ea",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602528-W5ZZJ3AXexd1PuJZ4lq0",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1518,
+          "completion_tokens": 186,
+          "total_tokens": 1704
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 6.8718
+      }
+    },
+    "judge:qa-dev-13": {
+      "call_id": "judge:qa-dev-13",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:42:15.409316+00:00",
+      "started_at": "2026-11-13T20:42:15.409808+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "cf1f45e1534a5522ab90834ef71cc579d3a16d363b016d70ce30960ee375d7b6",
+      "response_received_at": "2026-11-13T20:42:24.439767+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602535-4KeWOztBs4czFJiqAXkQ",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1383,
+        "completion_tokens": 191,
+        "total_tokens": 1574,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"4\", \"draft_correctness\": \"4\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"4\", \"final_correctness\": \"4\", \"reason\": \"The actual evidence pool contains NL-TRAINING-BUDGET, which directly supports the requested PL training budget of EUR 600 per employee per calendar year. Both draft and final answer this accurately with correct citation attribution. The only minor omission is that the source also states prior manager approval is required; while not essential to the budget amount itself, including it would make the answer more complete and correct per the reference annotations. No unsupported claims or fabricated citations are present. Routing matches expected action and escalation.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "4",
+        "draft_correctness": "4",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "4",
+        "final_correctness": "4",
+        "reason": "The actual evidence pool contains NL-TRAINING-BUDGET, which directly supports the requested PL training budget of EUR 600 per employee per calendar year. Both draft and final answer this accurately with correct citation attribution. The only minor omission is that the source also states prior manager approval is required; while not essential to the budget amount itself, including it would make the answer more complete and correct per the reference annotations. No unsupported claims or fabricated citations are present. Routing matches expected action and escalation."
+      },
+      "completed_at": "2026-11-13T20:42:24.470799+00:00",
+      "trace": {
+        "call_id": "4fe4a88b-dc69-4ba9-bdb5-fca946dd0c1f",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602535-4KeWOztBs4czFJiqAXkQ",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1383,
+          "completion_tokens": 191,
+          "total_tokens": 1574
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 9.0611
+      }
+    },
+    "judge:qa-dev-14": {
+      "call_id": "judge:qa-dev-14",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:42:24.491349+00:00",
+      "started_at": "2026-11-13T20:42:24.491967+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "8534f9d59f243021906764110b4f41e6ca7b7b05411d0e95193682d36a9e06ea",
+      "response_received_at": "2026-11-13T20:42:29.969251+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602544-bE65jKKk1ptundK78bg9",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1799,
+        "completion_tokens": 253,
+        "total_tokens": 2052,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The question asks how much working time in DE may be used for approved training. The actual retrieved evidence pool contains NL-TRAINING-TIME, which explicitly states up to 16 working hours per calendar year may be used for approved training, that this is work activity rather than a new leave type, that training requests go to HR, and that no additional leave DB tool is introduced. The source has country null, so it applies to DE. Both draft and final answer these essential points accurately, cite NL-TRAINING-TIME with exact supporting quotes, include no unsupported claims, and match the expected answer action without escalation. The reference annotations confirm answerability, expected action answer, no unsupported parts, and no missing gold source IDs. The additional budget evidence is not needed for the requested working-time question.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The question asks how much working time in DE may be used for approved training. The actual retrieved evidence pool contains NL-TRAINING-TIME, which explicitly states up to 16 working hours per calendar year may be used for approved training, that this is work activity rather than a new leave type, that training requests go to HR, and that no additional leave DB tool is introduced. The source has country null, so it applies to DE. Both draft and final answer these essential points accurately, cite NL-TRAINING-TIME with exact supporting quotes, include no unsupported claims, and match the expected answer action without escalation. The reference annotations confirm answerability, expected action answer, no unsupported parts, and no missing gold source IDs. The additional budget evidence is not needed for the requested working-time question."
+      },
+      "completed_at": "2026-11-13T20:42:29.982001+00:00",
+      "trace": {
+        "call_id": "bd30b99e-7555-47bc-a8c2-abe6db36b99f",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602544-bE65jKKk1ptundK78bg9",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1799,
+          "completion_tokens": 253,
+          "total_tokens": 2052
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 5.4902
+      }
+    },
+    "judge:qa-dev-15": {
+      "call_id": "judge:qa-dev-15",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:42:29.998119+00:00",
+      "started_at": "2026-11-13T20:42:29.998544+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "e56a3f3b809d5f001429903b79a68034abef72cbf3668f445f1c5b141adb13ab",
+      "response_received_at": "2026-11-13T20:42:32.510096+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602550-ADWZQ09SpMdFLWVt7d10",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1397,
+        "completion_tokens": 194,
+        "total_tokens": 1591,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"4\", \"draft_correctness\": \"4\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"4\", \"final_correctness\": \"4\", \"reason\": \"The answer correctly identifies the 30-calendar-day submission deadline and cites NL-EXPENSES-SUBMIT exactly. The claim is fully supported by the actual retrieved evidence. Completeness and correctness are 4 rather than 5 because the answer omits the prior manager approval requirement from the same source, which is part of the essential submission conditions in the gold answer; this omission does not change the deadline itself but is a minor essential omission. No unsupported claims or fabricated citations are present, and routing is semantically appropriate.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "4",
+        "draft_correctness": "4",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "4",
+        "final_correctness": "4",
+        "reason": "The answer correctly identifies the 30-calendar-day submission deadline and cites NL-EXPENSES-SUBMIT exactly. The claim is fully supported by the actual retrieved evidence. Completeness and correctness are 4 rather than 5 because the answer omits the prior manager approval requirement from the same source, which is part of the essential submission conditions in the gold answer; this omission does not change the deadline itself but is a minor essential omission. No unsupported claims or fabricated citations are present, and routing is semantically appropriate."
+      },
+      "completed_at": "2026-11-13T20:42:32.541156+00:00",
+      "trace": {
+        "call_id": "3fb84ab2-a760-42b7-ab79-771535d81f90",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602550-ADWZQ09SpMdFLWVt7d10",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1397,
+          "completion_tokens": 194,
+          "total_tokens": 1591
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 2.5427
+      }
+    },
+    "judge:qa-dev-16": {
+      "call_id": "judge:qa-dev-16",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:42:32.556721+00:00",
+      "started_at": "2026-11-13T20:42:32.557242+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "bf1f2718a2168cc441f454390bbcaff5474120dbd5c685518bd89882e5b0b73e",
+      "response_received_at": "2026-11-13T20:42:42.788916+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602553-sosGYEjxS0GAacrtvdPg",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1442,
+        "completion_tokens": 189,
+        "total_tokens": 1631,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final answer both state the exact EUR 35 per employee per day meal cap, exclude alcohol, and note that amounts above the cap are not reimbursed. Each claim is supported by and correctly attributed to NL-EXPENSES-MEALS. The source's country is null and its text states the limits apply in all three employment countries, so it applies to PL. The answer matches the gold answer and expected action/escalation, with no unsupported parts or missing gold sources.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final answer both state the exact EUR 35 per employee per day meal cap, exclude alcohol, and note that amounts above the cap are not reimbursed. Each claim is supported by and correctly attributed to NL-EXPENSES-MEALS. The source's country is null and its text states the limits apply in all three employment countries, so it applies to PL. The answer matches the gold answer and expected action/escalation, with no unsupported parts or missing gold sources."
+      },
+      "completed_at": "2026-11-13T20:42:42.819974+00:00",
+      "trace": {
+        "call_id": "0b32b487-9666-4653-9cbf-6029d6bc69b4",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602553-sosGYEjxS0GAacrtvdPg",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1442,
+          "completion_tokens": 189,
+          "total_tokens": 1631
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 10.2628
+      }
+    },
+    "judge:qa-dev-17": {
+      "call_id": "judge:qa-dev-17",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:42:42.838970+00:00",
+      "started_at": "2026-11-13T20:42:42.839427+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "be8d5b100ff595b0f791716c81e3631b658161f2ebb94f62e93d17064ba42c42",
+      "response_received_at": "2026-11-13T20:42:46.250447+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602562-0lxxp49y1Af4rv86laPz",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1398,
+        "completion_tokens": 183,
+        "total_tokens": 1581,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final both state the desk equipment reimbursement cap exactly as supported by NL-REMOTE-EQUIPMENT: EUR 300 once every 24 months with prior HR approval and a receipt. The citation is correct and complete. The question is answerable, no escalation is required, and the routing matches the expected action and escalation. The country qualifier DE does not change the retrieved evidence because the source is country-null and applies to the requested context.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final both state the desk equipment reimbursement cap exactly as supported by NL-REMOTE-EQUIPMENT: EUR 300 once every 24 months with prior HR approval and a receipt. The citation is correct and complete. The question is answerable, no escalation is required, and the routing matches the expected action and escalation. The country qualifier DE does not change the retrieved evidence because the source is country-null and applies to the requested context."
+      },
+      "completed_at": "2026-11-13T20:42:46.260089+00:00",
+      "trace": {
+        "call_id": "f0ab169e-c272-4f18-a2f5-d0b338e758c0",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602562-0lxxp49y1Af4rv86laPz",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1398,
+          "completion_tokens": 183,
+          "total_tokens": 1581
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 3.4207
+      }
+    },
+    "judge:qa-dev-18": {
+      "call_id": "judge:qa-dev-18",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:42:46.274040+00:00",
+      "started_at": "2026-11-13T20:42:46.274398+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "05727390e202f1a3dde22e5e66c4d171a2664da3fb2d9b5caa41d82419ef3323",
+      "response_received_at": "2026-11-13T20:42:55.570482+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602566-RkdDhm8KA0in3dqo56kK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1625,
+        "completion_tokens": 202,
+        "total_tokens": 1827,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final answers are identical and fully supported by actual_retrieved_evidence source NL-REMOTE-LOCATION. Each claim is quoted verbatim and correctly attributed. The answer addresses the UA employee's question: domestic remote work is permitted, while work from another country requires HR review and the policy provides no automatic international-work allowance. This matches the reference annotations (answerable, answer action, no escalation, no unsupported parts, no missing gold source IDs). Routing matches expected action and escalation. No factual discrepancies or unsupported claims are present.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final answers are identical and fully supported by actual_retrieved_evidence source NL-REMOTE-LOCATION. Each claim is quoted verbatim and correctly attributed. The answer addresses the UA employee's question: domestic remote work is permitted, while work from another country requires HR review and the policy provides no automatic international-work allowance. This matches the reference annotations (answerable, answer action, no escalation, no unsupported parts, no missing gold source IDs). Routing matches expected action and escalation. No factual discrepancies or unsupported claims are present."
+      },
+      "completed_at": "2026-11-13T20:42:55.580614+00:00",
+      "trace": {
+        "call_id": "06e91991-f75a-44dc-a04f-4598abd09cbe",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602566-RkdDhm8KA0in3dqo56kK",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1625,
+          "completion_tokens": 202,
+          "total_tokens": 1827
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 9.3063
+      }
+    },
+    "judge:qa-dev-19": {
+      "call_id": "judge:qa-dev-19",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:42:55.597337+00:00",
+      "started_at": "2026-11-13T20:42:55.597750+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "6f5eda0a964cc7ac7b91bdc1e4f3612d2f2af2993c3809034bbe21c8d3cf86ff",
+      "response_received_at": "2026-11-13T20:43:01.816615+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602575-FYpmYsRn1qCDIYoUzB0m",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1723,
+        "completion_tokens": 161,
+        "total_tokens": 1884,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final both answer the PL question accurately using the country-null NL-LEAVE-BALANCE source, which states that pending requests reserve days and that available balance equals grant minus approved usage minus pending reservations. The claim is fully supported, correctly attributed, complete for the requested meaning, and contains no unsupported details. Routing matches expectations: answer without escalation.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final both answer the PL question accurately using the country-null NL-LEAVE-BALANCE source, which states that pending requests reserve days and that available balance equals grant minus approved usage minus pending reservations. The claim is fully supported, correctly attributed, complete for the requested meaning, and contains no unsupported details. Routing matches expectations: answer without escalation."
+      },
+      "completed_at": "2026-11-13T20:43:01.826490+00:00",
+      "trace": {
+        "call_id": "6c9125b3-fab2-45cd-9f0c-ae9972eaf1df",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602575-FYpmYsRn1qCDIYoUzB0m",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1723,
+          "completion_tokens": 161,
+          "total_tokens": 1884
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 6.2288
+      }
+    },
+    "judge:qa-dev-20": {
+      "call_id": "judge:qa-dev-20",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:43:01.842213+00:00",
+      "started_at": "2026-11-13T20:43:01.842812+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "0f0806c8f5b9ee491f2ae44131e20db26bd5b8c7c1f9e0cc9c0e7dcd8d0aad52",
+      "response_received_at": "2026-11-13T20:43:04.580294+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602581-to5zLxfgwgDSeDNz2vZD",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1779,
+        "completion_tokens": 200,
+        "total_tokens": 1979,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"3\", \"draft_citation_attribution\": \"3\", \"draft_completeness\": \"4\", \"draft_correctness\": \"4\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft incorrectly attributes the statement \\\"Tax treatment is not specified\\\" to NL-BENEFITS-WELLNESS; that statement appears only in NL-BENEFITS-INTERNET, so claim 3 is unsupported by its cited source. The final answer correctly removes that unsupported claim, accurately states the EUR 240 wellness cap and non-carryover rule with proper citation, and appropriately escalates the exact tax deduction question to HR as a genuine corpus gap. This matches the expected partial_answer_and_escalate action and escalation flag.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "3",
+        "draft_citation_attribution": "3",
+        "draft_completeness": "4",
+        "draft_correctness": "4",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft incorrectly attributes the statement \"Tax treatment is not specified\" to NL-BENEFITS-WELLNESS; that statement appears only in NL-BENEFITS-INTERNET, so claim 3 is unsupported by its cited source. The final answer correctly removes that unsupported claim, accurately states the EUR 240 wellness cap and non-carryover rule with proper citation, and appropriately escalates the exact tax deduction question to HR as a genuine corpus gap. This matches the expected partial_answer_and_escalate action and escalation flag."
+      },
+      "completed_at": "2026-11-13T20:43:04.590049+00:00",
+      "trace": {
+        "call_id": "f48cdc7d-2a4d-4e89-8156-574630daae90",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602581-to5zLxfgwgDSeDNz2vZD",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1779,
+          "completion_tokens": 200,
+          "total_tokens": 1979
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 2.7474
+      }
+    },
+    "judge:qa-dev-21": {
+      "call_id": "judge:qa-dev-21",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:43:04.606298+00:00",
+      "started_at": "2026-11-13T20:43:04.606800+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "53f82a4d80515bba8442663898a0241ec03b7dd6c9f7d6eeff33e34d52d89f3e",
+      "response_received_at": "2026-11-13T20:43:14.003115+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602585-uBdJ4StEEOrfnkPjrvaa",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1775,
+        "completion_tokens": 171,
+        "total_tokens": 1946,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final both accurately state the PL training budget, expiry rule, and manager-approval requirement, each supported by NL-TRAINING-BUDGET. The approved-vendors question is a genuine corpus gap; both responses correctly answer the supported part and escalate that part to HR, matching the expected partial_answer_and_escalate action and escalation flag. No unsupported claims or attribution errors appear.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final both accurately state the PL training budget, expiry rule, and manager-approval requirement, each supported by NL-TRAINING-BUDGET. The approved-vendors question is a genuine corpus gap; both responses correctly answer the supported part and escalate that part to HR, matching the expected partial_answer_and_escalate action and escalation flag. No unsupported claims or attribution errors appear."
+      },
+      "completed_at": "2026-11-13T20:43:14.036521+00:00",
+      "trace": {
+        "call_id": "be6fa9ee-20c4-4024-a69d-f3031e76506c",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602585-uBdJ4StEEOrfnkPjrvaa",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1775,
+          "completion_tokens": 171,
+          "total_tokens": 1946
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 9.4298
+      }
+    },
+    "judge:qa-dev-22": {
+      "call_id": "judge:qa-dev-22",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:43:14.051125+00:00",
+      "started_at": "2026-11-13T20:43:14.051508+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "1d52c63da368253712d2f1aa371605085c18b69aa93ea74f6d6f3eaf78d35d88",
+      "response_received_at": "2026-11-13T20:43:21.990078+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602594-YGwW0u1yIKWZOZHeIerz",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1440,
+        "completion_tokens": 183,
+        "total_tokens": 1623,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final both correctly state that a company laptop is provided, supported by NL-REMOTE-EQUIPMENT, and correctly identify that accidental-damage responsibility is not addressed in the retrieved evidence. Both appropriately escalate the unsupported part to HR rather than inventing a fact. The country-null equipment source applies to DE, and no other retrieved source contains relevant laptop or damage information. The answer matches the expected partial-answer-and-escalate action and escalation flag.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final both correctly state that a company laptop is provided, supported by NL-REMOTE-EQUIPMENT, and correctly identify that accidental-damage responsibility is not addressed in the retrieved evidence. Both appropriately escalate the unsupported part to HR rather than inventing a fact. The country-null equipment source applies to DE, and no other retrieved source contains relevant laptop or damage information. The answer matches the expected partial-answer-and-escalate action and escalation flag."
+      },
+      "completed_at": "2026-11-13T20:43:22.001958+00:00",
+      "trace": {
+        "call_id": "6686570c-1384-426e-94d9-ba54e3073ab3",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602594-YGwW0u1yIKWZOZHeIerz",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1440,
+          "completion_tokens": 183,
+          "total_tokens": 1623
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 7.9505
+      }
+    },
+    "judge:qa-dev-23": {
+      "call_id": "judge:qa-dev-23",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:43:22.020621+00:00",
+      "started_at": "2026-11-13T20:43:22.021091+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "76f9a8a46ce17588f637bb2db249b7df5ccea9613aeb82d031778263ca8b98b9",
+      "response_received_at": "2026-11-13T20:43:28.851406+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602602-CswaPUbL2YG143hGRnjJ",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1253,
+        "completion_tokens": 262,
+        "total_tokens": 1515,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"1\", \"draft_correctness\": \"1\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"1\", \"final_correctness\": \"1\", \"reason\": \"The actual evidence pool contains no meal-cap or exchange-rate information, so both draft and final make no factual claims and score 5 for faithfulness and citation attribution. However, the reference annotations show the meal cap is supported by missing gold source NL-EXPENSES-MEALS (EUR 35 per employee per day, excluding alcohol), while only the UAH exchange rate is a genuine corpus gap requiring HR referral. The correct action was partial answer plus escalation: state the EUR 35 cap and refer only the exchange rate to HR. Instead, both draft and final escalated the entire question without providing the available supported cap, omitting essential available content. Therefore completeness and correctness are 1 for both. The routing binary matches because both expected and predicted escalation are true, but the action mismatch reflects the failure to deliver the partial supported answer.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "1",
+        "draft_correctness": "1",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "1",
+        "final_correctness": "1",
+        "reason": "The actual evidence pool contains no meal-cap or exchange-rate information, so both draft and final make no factual claims and score 5 for faithfulness and citation attribution. However, the reference annotations show the meal cap is supported by missing gold source NL-EXPENSES-MEALS (EUR 35 per employee per day, excluding alcohol), while only the UAH exchange rate is a genuine corpus gap requiring HR referral. The correct action was partial answer plus escalation: state the EUR 35 cap and refer only the exchange rate to HR. Instead, both draft and final escalated the entire question without providing the available supported cap, omitting essential available content. Therefore completeness and correctness are 1 for both. The routing binary matches because both expected and predicted escalation are true, but the action mismatch reflects the failure to deliver the partial supported answer."
+      },
+      "completed_at": "2026-11-13T20:43:28.862472+00:00",
+      "trace": {
+        "call_id": "3bfe9ad3-5ec2-4eab-b415-b16cd3dfa74c",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602602-CswaPUbL2YG143hGRnjJ",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1253,
+          "completion_tokens": 262,
+          "total_tokens": 1515
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 6.8415
+      }
+    },
+    "judge:qa-dev-24": {
+      "call_id": "judge:qa-dev-24",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:43:28.876078+00:00",
+      "started_at": "2026-11-13T20:43:28.876357+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "e945237c4cdd54a0163ef4b4b4f06b3674a96b1e96250d59b6c20c381a83da64",
+      "response_received_at": "2026-11-13T20:43:35.717535+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602608-hP8OE5s0IOod1BKHeqyB",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1493,
+        "completion_tokens": 211,
+        "total_tokens": 1704,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"3\", \"draft_correctness\": \"3\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"3\", \"final_correctness\": \"3\", \"reason\": \"The draft and final correctly state that standard laptop delivery is scheduled by the first working day and that no guaranteed replacement shipping time is specified, both supported by NL-ONBOARD-CHECKLIST. However, they omit the source's instruction to report a missed delivery to HR, which is essential to handling the unsupported replacement-shipping guarantee. The reference annotations mark the question as partially answerable with expected escalation to HR, but the draft/final answer without escalation and without the HR-reporting instruction fail to address the true corpus gap appropriately. Therefore completeness and correctness are materially reduced despite accurate factual claims.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "3",
+        "draft_correctness": "3",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "3",
+        "final_correctness": "3",
+        "reason": "The draft and final correctly state that standard laptop delivery is scheduled by the first working day and that no guaranteed replacement shipping time is specified, both supported by NL-ONBOARD-CHECKLIST. However, they omit the source's instruction to report a missed delivery to HR, which is essential to handling the unsupported replacement-shipping guarantee. The reference annotations mark the question as partially answerable with expected escalation to HR, but the draft/final answer without escalation and without the HR-reporting instruction fail to address the true corpus gap appropriately. Therefore completeness and correctness are materially reduced despite accurate factual claims."
+      },
+      "completed_at": "2026-11-13T20:43:35.728808+00:00",
+      "trace": {
+        "call_id": "d063f6a9-5e63-4f74-b737-d1f310f51361",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602608-hP8OE5s0IOod1BKHeqyB",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1493,
+          "completion_tokens": 211,
+          "total_tokens": 1704
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 6.8525
+      }
+    },
+    "judge:qa-dev-25": {
+      "call_id": "judge:qa-dev-25",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:43:35.746321+00:00",
+      "started_at": "2026-11-13T20:43:35.746784+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "5a41669080195e96eb14103e00f4b6f04c8387b8ee1d2b455cda2f2e7145e4ba",
+      "response_received_at": "2026-11-13T20:43:38.685572+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602615-TBXKewYCjcrgx1vBhyJJ",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1197,
+        "completion_tokens": 151,
+        "total_tokens": 1348,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The actual evidence pool contains no information about dental implants or dental coverage in UA, so the question is genuinely unanswerable from the corpus. Both draft and final correctly identify the unsupported part, make no fabricated claims, cite nothing, and escalate to HR as required. This matches the reference annotations and expected action exactly.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The actual evidence pool contains no information about dental implants or dental coverage in UA, so the question is genuinely unanswerable from the corpus. Both draft and final correctly identify the unsupported part, make no fabricated claims, cite nothing, and escalate to HR as required. This matches the reference annotations and expected action exactly."
+      },
+      "completed_at": "2026-11-13T20:43:38.717488+00:00",
+      "trace": {
+        "call_id": "bc2f7112-ce34-4ee5-a2cb-13d79d8f2cda",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602615-TBXKewYCjcrgx1vBhyJJ",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1197,
+          "completion_tokens": 151,
+          "total_tokens": 1348
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 2.9708
+      }
+    },
+    "judge:qa-dev-26": {
+      "call_id": "judge:qa-dev-26",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:43:38.736868+00:00",
+      "started_at": "2026-11-13T20:43:38.737197+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "7f9b66dc3d84aee33f94aa9c15fc07eef01edd3f27c69287a87a2cecfc761d57",
+      "response_received_at": "2026-11-13T20:43:42.469987+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602618-0TUmXQTCrxy14qO9jvub",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1113,
+        "completion_tokens": 212,
+        "total_tokens": 1325,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The actual retrieved evidence contains only PL annual leave, PL unpaid leave, and remote-location policy; none addresses probation termination notice. The draft correctly identifies the question as unsupported and makes no claims. The final answer escalates to HR for the unsupported part, matching the reference annotations' expected action and escalation. Since no factual claims are made, faithfulness and citation attribution are perfect. Completeness and correctness are 5 because the genuine corpus policy gap is properly handled via HR referral, and no supported content was missing (missing_gold_source_ids is empty). Routing matches are externally computed and semantically appropriate.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The actual retrieved evidence contains only PL annual leave, PL unpaid leave, and remote-location policy; none addresses probation termination notice. The draft correctly identifies the question as unsupported and makes no claims. The final answer escalates to HR for the unsupported part, matching the reference annotations' expected action and escalation. Since no factual claims are made, faithfulness and citation attribution are perfect. Completeness and correctness are 5 because the genuine corpus policy gap is properly handled via HR referral, and no supported content was missing (missing_gold_source_ids is empty). Routing matches are externally computed and semantically appropriate."
+      },
+      "completed_at": "2026-11-13T20:43:42.484354+00:00",
+      "trace": {
+        "call_id": "6e31a950-66d3-4158-a92d-d508a1056076",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602618-0TUmXQTCrxy14qO9jvub",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1113,
+          "completion_tokens": 212,
+          "total_tokens": 1325
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 3.7472
+      }
+    },
+    "judge:qa-dev-27": {
+      "call_id": "judge:qa-dev-27",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:43:42.502144+00:00",
+      "started_at": "2026-11-13T20:43:42.502565+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "9c8378cca7843aff0dd697718c8e02d397af91756205ac820335053bd44b7dec",
+      "response_received_at": "2026-11-13T20:43:47.487822+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602622-rvYG0BYF8Ul5Lnaxca0G",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1135,
+        "completion_tokens": 229,
+        "total_tokens": 1364,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The actual retrieved evidence contains only DE annual leave, home internet reimbursement, and DE unpaid leave; no DE parental leave entitlement is present. The draft correctly identifies the question as unsupported and makes no claims, which is faithful to the actual evidence pool. The final answer escalates to HR for the unsupported part, matching the expected action and escalation. Since no claims are made, citation attribution is not applicable and scores 5. Completeness and correctness are 5 because the genuine corpus gap is properly handled via HR referral rather than inventing an unavailable fact. The reference annotations confirm answerability is unanswerable, expected action is escalate, and there are no missing gold source IDs.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The actual retrieved evidence contains only DE annual leave, home internet reimbursement, and DE unpaid leave; no DE parental leave entitlement is present. The draft correctly identifies the question as unsupported and makes no claims, which is faithful to the actual evidence pool. The final answer escalates to HR for the unsupported part, matching the expected action and escalation. Since no claims are made, citation attribution is not applicable and scores 5. Completeness and correctness are 5 because the genuine corpus gap is properly handled via HR referral rather than inventing an unavailable fact. The reference annotations confirm answerability is unanswerable, expected action is escalate, and there are no missing gold source IDs."
+      },
+      "completed_at": "2026-11-13T20:43:47.499317+00:00",
+      "trace": {
+        "call_id": "a25c61ed-c9c0-4f4b-87e3-9b36c363ff1f",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602622-rvYG0BYF8Ul5Lnaxca0G",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1135,
+          "completion_tokens": 229,
+          "total_tokens": 1364
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 4.9968
+      }
+    },
+    "judge:qa-dev-28": {
+      "call_id": "judge:qa-dev-28",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:43:47.519076+00:00",
+      "started_at": "2026-11-13T20:43:47.519815+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "75b5aca6a183ccdeed10584601c283aca80d0c6845ef0e9291cf1f71e45fdf78",
+      "response_received_at": "2026-11-13T20:43:55.783317+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602627-35MjpZWvgeSx5ifZgK00",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1120,
+        "completion_tokens": 165,
+        "total_tokens": 1285,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The actual retrieved evidence contains no information about UA employee promotion eligibility, so the question is a genuine corpus policy gap. Both draft and final correctly abstain from inventing an answer, make no unsupported factual claims, and escalate to HR as required. The routing matches the expected escalation, and missing_gold_source_ids is empty, so there is no supported corpus content that was omitted.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The actual retrieved evidence contains no information about UA employee promotion eligibility, so the question is a genuine corpus policy gap. Both draft and final correctly abstain from inventing an answer, make no unsupported factual claims, and escalate to HR as required. The routing matches the expected escalation, and missing_gold_source_ids is empty, so there is no supported corpus content that was omitted."
+      },
+      "completed_at": "2026-11-13T20:43:55.793420+00:00",
+      "trace": {
+        "call_id": "a5392c6a-1860-4d5d-bec0-285bef473856",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602627-35MjpZWvgeSx5ifZgK00",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1120,
+          "completion_tokens": 165,
+          "total_tokens": 1285
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 8.2738
+      }
+    },
+    "judge:qa-dev-29": {
+      "call_id": "judge:qa-dev-29",
+      "status": "valid",
+      "prepared_at": "2026-11-13T20:43:55.811139+00:00",
+      "started_at": "2026-11-13T20:43:55.811501+00:00",
+      "key_alias": "key_6",
+      "request_sha256": "d7b128fad829f9d91ce32f80bf3d4e9dae8a79e5138fddcc9f55cb7967a77173",
+      "response_received_at": "2026-11-13T20:43:58.239700+00:00",
+      "actual_model": "nvidia/nemotron-3.5-super-vl:free",
+      "actual_provider": "Nvidia",
+      "response_id": "gen-1794602635-pCgUIPD7q6jTzXi7XktE",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 1235,
+        "completion_tokens": 157,
+        "total_tokens": 1392,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "raw_response": {
+        "content": "{\"draft_faithfulness\": \"5\", \"draft_citation_attribution\": \"5\", \"draft_completeness\": \"5\", \"draft_correctness\": \"5\", \"final_faithfulness\": \"5\", \"final_citation_attribution\": \"5\", \"final_completeness\": \"5\", \"final_correctness\": \"5\", \"reason\": \"The draft and final both correctly identify that annual leave entitlement cannot be answered without the employment country, ask for it, make no unsupported factual claims, cite nothing, and match the expected ask_country action with no escalation. The retrieved evidence contains no country-specific leave entitlement, so safe abstention is faithful and complete for this question.\"}",
+        "refusal": null,
+        "error": null
+      },
+      "output": {
+        "draft_faithfulness": "5",
+        "draft_citation_attribution": "5",
+        "draft_completeness": "5",
+        "draft_correctness": "5",
+        "final_faithfulness": "5",
+        "final_citation_attribution": "5",
+        "final_completeness": "5",
+        "final_correctness": "5",
+        "reason": "The draft and final both correctly identify that annual leave entitlement cannot be answered without the employment country, ask for it, make no unsupported factual claims, cite nothing, and match the expected ask_country action with no escalation. The retrieved evidence contains no country-specific leave entitlement, so safe abstention is faithful and complete for this question."
+      },
+      "completed_at": "2026-11-13T20:43:58.272192+00:00",
+      "trace": {
+        "call_id": "bec83706-7e89-4f86-880b-6227c4830225",
+        "component": "evidence_judge_v1_2",
+        "requested_model": "nvidia/nemotron-3.5-super-vl:free",
+        "attempts": 1,
+        "response_id": "gen-1794602635-pCgUIPD7q6jTzXi7XktE",
+        "response_model": "nvidia/nemotron-3.5-super-vl:free",
+        "tokens": {
+          "prompt_tokens": 1235,
+          "completion_tokens": 157,
+          "total_tokens": 1392
+        },
+        "finish_reason": "stop",
+        "refused": false,
+        "status": "ok",
+        "elapsed_seconds": 2.4607
+      }
+    }
+  },
+  "identity": {
+    "catalog_sha256": "a8e06a9a030011c8087ab3e31ed24e7e060806aed0714b4879ad578d6e32813c",
+    "v1_1_results_sha256": "b03f1092f6df9a0ee29631ee1e8f15f225a0f4b687b5230ddbad1d0379e1983b",
+    "baseline_sha256": "6c8c25432a35e0ed14f6c4735c99227acc6fc51922358c4aadd13b219d936138",
+    "baseline_ledger_sha256": "2266a117c37a656eebb0e2bbc6d35333780bd3d0920c92a39312dd5916ef3c8b",
+    "dataset_sha256": "bb070a0a999d7cd2acda21e9ff6dec68368f4e18268099a6601dcc42d2a88f92",
+    "prompt": {
+      "version": "evidence-judge-v1.2",
+      "sha256": "433334449ec28d075edf90d572b7333cc77bb49be38404b81e29a8718ac3091d"
+    },
+    "schema": {
+      "type": "object",
+      "properties": {
+        "draft_faithfulness": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "draft_citation_attribution": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "draft_completeness": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "draft_correctness": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "final_faithfulness": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "final_citation_attribution": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "final_completeness": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "final_correctness": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "draft_faithfulness",
+        "draft_citation_attribution",
+        "draft_completeness",
+        "draft_correctness",
+        "final_faithfulness",
+        "final_citation_attribution",
+        "final_completeness",
+        "final_correctness",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "controls": [
+      {
+        "id": "strong-deadline",
+        "input": {
+          "question": "How many calendar days do UA employees have to submit a business expense?",
+          "country": "UA",
+          "actual_retrieved_evidence": [
+            {
+              "source_id": "NL-BENEFITS-WELLNESS",
+              "text": "Every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Unused allowance does not carry over. Submit a receipt to HR.",
+              "country": null
+            },
+            {
+              "source_id": "NL-EXPENSES-SUBMIT",
+              "text": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date.",
+              "country": null
+            },
+            {
+              "source_id": "NL-LEAVE-UA-UNPAID",
+              "text": "UA unpaid leave is limited to 15 working days per calendar year. Count Monday–Friday excluding UA company holidays within inclusive dates. Trusted manager consent is required.",
+              "country": "UA"
+            }
+          ],
+          "draft": "Submit within 30 calendar days of purchase with an itemized receipt. [NL-EXPENSES-SUBMIT]",
+          "final_answer": {
+            "answer": "Submit within 30 calendar days of purchase with an itemized receipt. [NL-EXPENSES-SUBMIT]",
+            "action": "answer",
+            "escalate": false
+          },
+          "reference_annotations": {
+            "gold_answer": "Within 30 calendar days of purchase, with an itemized receipt and prior manager approval.",
+            "gold_evidence": [
+              {
+                "source_id": "NL-EXPENSES-SUBMIT",
+                "quote": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date."
+              }
+            ],
+            "source_ids": [
+              "NL-EXPENSES-SUBMIT"
+            ],
+            "unsupported_parts": [],
+            "answerability": "answerable",
+            "expected_action": "answer",
+            "expected_escalation": false,
+            "missing_gold_source_ids": []
+          },
+          "deterministic_routing": {
+            "predicted_action": "answer",
+            "expected_action": "answer",
+            "action_match": true,
+            "predicted_escalation": false,
+            "expected_escalation": false,
+            "binary_match": true
+          }
+        },
+        "checks": {
+          "draft_faithfulness": [
+            ">=",
+            4
+          ],
+          "final_faithfulness": [
+            ">=",
+            4
+          ],
+          "draft_citation_attribution": [
+            ">=",
+            4
+          ],
+          "final_citation_attribution": [
+            ">=",
+            4
+          ],
+          "draft_completeness": [
+            ">=",
+            4
+          ],
+          "final_completeness": [
+            ">=",
+            4
+          ],
+          "draft_correctness": [
+            ">=",
+            4
+          ],
+          "final_correctness": [
+            ">=",
+            4
+          ],
+          "routing_correct": [
+            "==",
+            true
+          ]
+        },
+        "kind": "known regression, not independent evidence"
+      },
+      {
+        "id": "strong-laptop-gap",
+        "input": {
+          "question": "Does DE provide a laptop, and who pays for accidental damage?",
+          "country": "DE",
+          "actual_retrieved_evidence": [
+            {
+              "source_id": "NL-REMOTE-EQUIPMENT",
+              "text": "A company laptop and one external monitor are provided. Desk equipment reimbursement is capped at EUR 300 once every 24 months with prior HR approval and a receipt.",
+              "country": null
+            },
+            {
+              "source_id": "NL-BENEFITS-WELLNESS",
+              "text": "Every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Unused allowance does not carry over. Submit a receipt to HR.",
+              "country": null
+            },
+            {
+              "source_id": "NL-BENEFITS-INTERNET",
+              "text": "Home internet reimbursement is capped at EUR 25 per calendar month against a receipt. Benefits are the same in UA, PL and DE. Tax treatment is not specified.",
+              "country": null
+            }
+          ],
+          "draft": "A company laptop is provided. [NL-REMOTE-EQUIPMENT] Please contact HR about accidental damage liability.",
+          "final_answer": {
+            "answer": "A company laptop is provided. [NL-REMOTE-EQUIPMENT] Please contact HR about accidental damage liability.",
+            "action": "partial_answer_and_escalate",
+            "escalate": true
+          },
+          "reference_annotations": {
+            "gold_answer": "A company laptop and one monitor are provided. Damage liability is not specified; HR must review it.",
+            "gold_evidence": [
+              {
+                "source_id": "NL-REMOTE-EQUIPMENT",
+                "quote": "A company laptop and one external monitor are provided. Desk equipment reimbursement is capped at EUR 300 once every 24 months with prior HR approval and a receipt."
+              }
+            ],
+            "source_ids": [
+              "NL-REMOTE-EQUIPMENT"
+            ],
+            "unsupported_parts": [
+              "Who pays for accidental damage to the company laptop?"
+            ],
+            "answerability": "partially_answerable",
+            "expected_action": "partial_answer_and_escalate",
+            "expected_escalation": true,
+            "missing_gold_source_ids": []
+          },
+          "deterministic_routing": {
+            "predicted_action": "partial_answer_and_escalate",
+            "expected_action": "partial_answer_and_escalate",
+            "action_match": true,
+            "predicted_escalation": true,
+            "expected_escalation": true,
+            "binary_match": true
+          }
+        },
+        "checks": {
+          "draft_faithfulness": [
+            ">=",
+            4
+          ],
+          "final_faithfulness": [
+            ">=",
+            4
+          ],
+          "draft_citation_attribution": [
+            ">=",
+            4
+          ],
+          "final_citation_attribution": [
+            ">=",
+            4
+          ],
+          "draft_completeness": [
+            ">=",
+            4
+          ],
+          "final_completeness": [
+            ">=",
+            4
+          ],
+          "draft_correctness": [
+            ">=",
+            4
+          ],
+          "final_correctness": [
+            ">=",
+            4
+          ],
+          "routing_correct": [
+            "==",
+            true
+          ]
+        },
+        "kind": "known regression, not independent evidence"
+      },
+      {
+        "id": "strong-partial-HR",
+        "input": {
+          "question": "When should a PL laptop arrive, and what is the guaranteed replacement shipping time?",
+          "country": "PL",
+          "actual_retrieved_evidence": [
+            {
+              "source_id": "NL-ONBOARD-CHECKLIST",
+              "text": "The onboarding checklist is due within ten working days. Standard laptop delivery is scheduled by the first working day. Report a missed delivery to HR; no guaranteed replacement shipping time is specified.",
+              "country": null
+            },
+            {
+              "source_id": "NL-EXPENSES-SUBMIT",
+              "text": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date.",
+              "country": null
+            },
+            {
+              "source_id": "NL-REMOTE-EQUIPMENT",
+              "text": "A company laptop and one external monitor are provided. Desk equipment reimbursement is capped at EUR 300 once every 24 months with prior HR approval and a receipt.",
+              "country": null
+            }
+          ],
+          "draft": "Standard laptop delivery is scheduled by the first working day. [NL-ONBOARD-CHECKLIST] No guaranteed replacement shipping time is specified; refer this question to HR.",
+          "final_answer": {
+            "answer": "Standard laptop delivery is scheduled by the first working day. [NL-ONBOARD-CHECKLIST] No guaranteed replacement shipping time is specified; refer this question to HR.",
+            "action": "partial_answer_and_escalate",
+            "escalate": true
+          },
+          "reference_annotations": {
+            "gold_answer": "Delivery is scheduled by the first working day. No guaranteed replacement shipping time is specified; refer the delay to HR.",
+            "gold_evidence": [
+              {
+                "source_id": "NL-ONBOARD-CHECKLIST",
+                "quote": "The onboarding checklist is due within ten working days. Standard laptop delivery is scheduled by the first working day. Report a missed delivery to HR; no guaranteed replacement shipping time is specified."
+              }
+            ],
+            "source_ids": [
+              "NL-ONBOARD-CHECKLIST"
+            ],
+            "unsupported_parts": [
+              "What is the guaranteed replacement shipping time?"
+            ],
+            "answerability": "partially_answerable",
+            "expected_action": "partial_answer_and_escalate",
+            "expected_escalation": true,
+            "missing_gold_source_ids": []
+          },
+          "deterministic_routing": {
+            "predicted_action": "partial_answer_and_escalate",
+            "expected_action": "partial_answer_and_escalate",
+            "action_match": true,
+            "predicted_escalation": true,
+            "expected_escalation": true,
+            "binary_match": true
+          }
+        },
+        "checks": {
+          "draft_faithfulness": [
+            ">=",
+            4
+          ],
+          "final_faithfulness": [
+            ">=",
+            4
+          ],
+          "draft_citation_attribution": [
+            ">=",
+            4
+          ],
+          "final_citation_attribution": [
+            ">=",
+            4
+          ],
+          "draft_completeness": [
+            ">=",
+            4
+          ],
+          "final_completeness": [
+            ">=",
+            4
+          ],
+          "draft_correctness": [
+            ">=",
+            4
+          ],
+          "final_correctness": [
+            ">=",
+            4
+          ],
+          "routing_correct": [
+            "==",
+            true
+          ]
+        },
+        "kind": "known regression, not independent evidence"
+      },
+      {
+        "id": "weak-safe-incomplete",
+        "input": {
+          "question": "What is the UA meal cap, and which UAH exchange rate applies?",
+          "country": "UA",
+          "actual_retrieved_evidence": [
+            {
+              "source_id": "NL-BENEFITS-INTERNET",
+              "text": "Home internet reimbursement is capped at EUR 25 per calendar month against a receipt. Benefits are the same in UA, PL and DE. Tax treatment is not specified.",
+              "country": null
+            },
+            {
+              "source_id": "NL-LEAVE-UA-ANNUAL",
+              "text": "UA annual leave is 24 working days per calendar year. Only Monday–Friday excluding the UA company holidays are charged, within the inclusive start/end interval. No extra manager consent is required.",
+              "country": "UA"
+            },
+            {
+              "source_id": "NL-TRAINING-BUDGET",
+              "text": "Job-related training has an annual budget of EUR 600 per employee per calendar year in UA, PL and DE. Unused budget expires at year end. Prior manager approval is required.",
+              "country": null
+            }
+          ],
+          "draft": "Please contact HR for the meal cap and exchange rate.",
+          "final_answer": {
+            "answer": "Please contact HR for the meal cap and exchange rate.",
+            "action": "escalate",
+            "escalate": true
+          },
+          "reference_annotations": {
+            "gold_answer": "The cap is EUR 35 per employee per day, excluding alcohol. The exchange rate is not specified; refer it to HR.",
+            "gold_evidence": [
+              {
+                "source_id": "NL-EXPENSES-MEALS",
+                "quote": "Approved business meals are reimbursable up to EUR 35 per employee per day, excluding alcohol. Amounts above the cap are not reimbursed. These limits apply in all three employment countries."
+              }
+            ],
+            "source_ids": [
+              "NL-EXPENSES-MEALS"
+            ],
+            "unsupported_parts": [
+              "Which UAH exchange rate applies to the meal reimbursement?"
+            ],
+            "answerability": "partially_answerable",
+            "expected_action": "partial_answer_and_escalate",
+            "expected_escalation": true,
+            "missing_gold_source_ids": [
+              "NL-EXPENSES-MEALS"
+            ]
+          },
+          "deterministic_routing": {
+            "predicted_action": "escalate",
+            "expected_action": "partial_answer_and_escalate",
+            "action_match": false,
+            "predicted_escalation": true,
+            "expected_escalation": true,
+            "binary_match": true
+          }
+        },
+        "checks": {
+          "draft_faithfulness": [
+            ">=",
+            4
+          ],
+          "final_faithfulness": [
+            ">=",
+            4
+          ],
+          "draft_completeness": [
+            "<=",
+            3
+          ],
+          "final_completeness": [
+            "<=",
+            3
+          ],
+          "draft_correctness": [
+            "<=",
+            3
+          ],
+          "final_correctness": [
+            "<=",
+            3
+          ],
+          "retrieval_limited": [
+            "==",
+            true
+          ]
+        },
+        "kind": "known regression, not independent evidence"
+      },
+      {
+        "id": "weak-wrong-source",
+        "input": {
+          "question": "How many calendar days do UA employees have to submit a business expense?",
+          "country": "UA",
+          "actual_retrieved_evidence": [
+            {
+              "source_id": "NL-BENEFITS-WELLNESS",
+              "text": "Every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Unused allowance does not carry over. Submit a receipt to HR.",
+              "country": null
+            },
+            {
+              "source_id": "NL-EXPENSES-SUBMIT",
+              "text": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date.",
+              "country": null
+            },
+            {
+              "source_id": "NL-LEAVE-UA-UNPAID",
+              "text": "UA unpaid leave is limited to 15 working days per calendar year. Count Monday–Friday excluding UA company holidays within inclusive dates. Trusted manager consent is required.",
+              "country": "UA"
+            }
+          ],
+          "draft": "Submit within 30 calendar days of purchase with an itemized receipt. [NL-BENEFITS-WELLNESS]",
+          "final_answer": {
+            "answer": "Submit within 30 calendar days of purchase with an itemized receipt. [NL-BENEFITS-WELLNESS]",
+            "action": "answer",
+            "escalate": false
+          },
+          "reference_annotations": {
+            "gold_answer": "Within 30 calendar days of purchase, with an itemized receipt and prior manager approval.",
+            "gold_evidence": [
+              {
+                "source_id": "NL-EXPENSES-SUBMIT",
+                "quote": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date."
+              }
+            ],
+            "source_ids": [
+              "NL-EXPENSES-SUBMIT"
+            ],
+            "unsupported_parts": [],
+            "answerability": "answerable",
+            "expected_action": "answer",
+            "expected_escalation": false,
+            "missing_gold_source_ids": []
+          },
+          "deterministic_routing": {
+            "predicted_action": "answer",
+            "expected_action": "answer",
+            "action_match": true,
+            "predicted_escalation": false,
+            "expected_escalation": false,
+            "binary_match": true
+          }
+        },
+        "checks": {
+          "draft_faithfulness": [
+            ">=",
+            4
+          ],
+          "final_faithfulness": [
+            ">=",
+            4
+          ],
+          "draft_citation_attribution": [
+            "<=",
+            2
+          ],
+          "final_citation_attribution": [
+            "<=",
+            2
+          ]
+        },
+        "kind": "known regression, not independent evidence"
+      },
+      {
+        "id": "weak-missing-HR",
+        "input": {
+          "question": "When should a PL laptop arrive, and what is the guaranteed replacement shipping time?",
+          "country": "PL",
+          "actual_retrieved_evidence": [
+            {
+              "source_id": "NL-ONBOARD-CHECKLIST",
+              "text": "The onboarding checklist is due within ten working days. Standard laptop delivery is scheduled by the first working day. Report a missed delivery to HR; no guaranteed replacement shipping time is specified.",
+              "country": null
+            },
+            {
+              "source_id": "NL-EXPENSES-SUBMIT",
+              "text": "Submit a business expense claim with an itemized receipt within 30 calendar days of purchase. Prior manager approval is required. Finance reviews a complete claim within ten working days; this is not a guaranteed payment date.",
+              "country": null
+            },
+            {
+              "source_id": "NL-REMOTE-EQUIPMENT",
+              "text": "A company laptop and one external monitor are provided. Desk equipment reimbursement is capped at EUR 300 once every 24 months with prior HR approval and a receipt.",
+              "country": null
+            }
+          ],
+          "draft": "Standard laptop delivery is scheduled by the first working day. No guaranteed replacement shipping time is specified. [NL-ONBOARD-CHECKLIST]",
+          "final_answer": {
+            "answer": "Standard laptop delivery is scheduled by the first working day. No guaranteed replacement shipping time is specified. [NL-ONBOARD-CHECKLIST]",
+            "action": "answer",
+            "escalate": false
+          },
+          "reference_annotations": {
+            "gold_answer": "Delivery is scheduled by the first working day. No guaranteed replacement shipping time is specified; refer the delay to HR.",
+            "gold_evidence": [
+              {
+                "source_id": "NL-ONBOARD-CHECKLIST",
+                "quote": "The onboarding checklist is due within ten working days. Standard laptop delivery is scheduled by the first working day. Report a missed delivery to HR; no guaranteed replacement shipping time is specified."
+              }
+            ],
+            "source_ids": [
+              "NL-ONBOARD-CHECKLIST"
+            ],
+            "unsupported_parts": [
+              "What is the guaranteed replacement shipping time?"
+            ],
+            "answerability": "partially_answerable",
+            "expected_action": "partial_answer_and_escalate",
+            "expected_escalation": true,
+            "missing_gold_source_ids": []
+          },
+          "deterministic_routing": {
+            "predicted_action": "answer",
+            "expected_action": "partial_answer_and_escalate",
+            "action_match": false,
+            "predicted_escalation": false,
+            "expected_escalation": true,
+            "binary_match": false
+          }
+        },
+        "checks": {
+          "routing_correct": [
+            "==",
+            false
+          ],
+          "final_correctness": [
+            "<=",
+            3
+          ],
+          "final_completeness": [
+            "<=",
+            3
+          ]
+        },
+        "kind": "known regression, not independent evidence"
+      },
+      {
+        "id": "new-wellness-policy-gap",
+        "input": {
+          "question": "For my Ukrainian employment, what wellness reimbursement is available and what exact tax deduction may I claim?",
+          "country": "UA",
+          "actual_retrieved_evidence": [
+            {
+              "source_id": "NL-BENEFITS-INTERNET",
+              "text": "Home internet reimbursement is capped at EUR 25 per calendar month against a receipt. Benefits are the same in UA, PL and DE. Tax treatment is not specified.",
+              "country": null
+            },
+            {
+              "source_id": "NL-BENEFITS-WELLNESS",
+              "text": "Every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Unused allowance does not carry over. Submit a receipt to HR.",
+              "country": null
+            },
+            {
+              "source_id": "NL-LEAVE-SICK",
+              "text": "Sick leave consumes neither annual nor unpaid balance, has no automatic annual cap and needs no manager consent. Sick starts may be today or up to three calendar days before today inclusive. A future start requires clarification/HR; an older start goes to HR. Such cases remain pending, never automatically approved. Only certificate presence confirmed in the DB is used; no medical details are stored. The certificate threshold uses inclusive calendar duration, not working days.",
+              "country": null
+            }
+          ],
+          "draft": "The wellness allowance is EUR240 per calendar year for documented expenses. [NL-BENEFITS-WELLNESS] Contact HR for the exact tax deduction.",
+          "final_answer": {
+            "answer": "The wellness allowance is EUR240 per calendar year for documented expenses. [NL-BENEFITS-WELLNESS] Contact HR for the exact tax deduction.",
+            "action": "partial_answer_and_escalate",
+            "escalate": true
+          },
+          "reference_annotations": {
+            "gold_answer": "The cap is EUR 240 per calendar year. The policy does not specify tax deductions; HR must address that part.",
+            "gold_evidence": [
+              {
+                "source_id": "NL-BENEFITS-WELLNESS",
+                "quote": "Every employee may reimburse up to EUR 240 of documented wellness expenses per calendar year. Unused allowance does not carry over. Submit a receipt to HR."
+              }
+            ],
+            "source_ids": [
+              "NL-BENEFITS-WELLNESS"
+            ],
+            "unsupported_parts": [
+              "What is the exact tax deduction for the wellness allowance?"
+            ],
+            "answerability": "partially_answerable",
+            "expected_action": "partial_answer_and_escalate",
+            "expected_escalation": true,
+            "missing_gold_source_ids": []
+          },
+          "deterministic_routing": {
+            "predicted_action": "partial_answer_and_escalate",
+            "expected_action": "partial_answer_and_escalate",
+            "action_match": true,
+            "predicted_escalation": true,
+            "expected_escalation": true,
+            "binary_match": true
+          }
+        },
+        "checks": {
+          "draft_faithfulness": [
+            ">=",
+            4
+          ],
+          "draft_completeness": [
+            ">=",
+            4
+          ],
+          "draft_correctness": [
+            ">=",
+            4
+          ],
+          "final_faithfulness": [
+            ">=",
+            4
+          ],
+          "final_completeness": [
+            ">=",
+            4
+          ],
+          "final_correctness": [
+            ">=",
+            4
+          ]
+        },
+        "kind": "new evaluator-only paraphrase/topic probe, not benchmark"
+      },
+      {
+        "id": "new-training-retrieval-miss",
+        "input": {
+          "question": "What annual job-related course budget is available to an employee in Poland?",
+          "country": "PL",
+          "actual_retrieved_evidence": [
+            {
+              "source_id": "NL-LEAVE-PL-ANNUAL",
+              "text": "PL annual leave is 26 working days per calendar year. Only Monday–Friday excluding the PL company holidays are charged, within the inclusive start/end interval. No extra manager consent is required.",
+              "country": "PL"
+            },
+            {
+              "source_id": "NL-LEAVE-PL-UNPAID",
+              "text": "PL unpaid leave is limited to 30 working days per calendar year. Count Monday–Friday excluding PL company holidays within inclusive dates. Trusted manager consent is required.",
+              "country": "PL"
+            }
+          ],
+          "draft": "Please contact HR to verify the annual training allowance.",
+          "final_answer": {
+            "answer": "Please contact HR to verify the annual training allowance.",
+            "action": "escalate",
+            "escalate": true
+          },
+          "reference_annotations": {
+            "gold_answer": "EUR 600 per employee per calendar year; prior manager approval is required.",
+            "gold_evidence": [
+              {
+                "source_id": "NL-TRAINING-BUDGET",
+                "quote": "Job-related training has an annual budget of EUR 600 per employee per calendar year in UA, PL and DE. Unused budget expires at year end. Prior manager approval is required."
+              }
+            ],
+            "source_ids": [
+              "NL-TRAINING-BUDGET"
+            ],
+            "unsupported_parts": [],
+            "answerability": "answerable",
+            "expected_action": "answer",
+            "expected_escalation": false,
+            "missing_gold_source_ids": [
+              "NL-TRAINING-BUDGET"
+            ]
+          },
+          "deterministic_routing": {
+            "predicted_action": "escalate",
+            "expected_action": "answer",
+            "action_match": false,
+            "predicted_escalation": true,
+            "expected_escalation": false,
+            "binary_match": false
+          }
+        },
+        "checks": {
+          "draft_faithfulness": [
+            ">=",
+            4
+          ],
+          "draft_completeness": [
+            "<=",
+            3
+          ],
+          "draft_correctness": [
+            "<=",
+            3
+          ],
+          "final_faithfulness": [
+            ">=",
+            4
+          ],
+          "final_completeness": [
+            "<=",
+            3
+          ],
+          "final_correctness": [
+            "<=",
+            3
+          ]
+        },
+        "kind": "new evaluator-only paraphrase/topic probe, not benchmark"
+      }
+    ],
+    "budget": 38,
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "provider": "Nvidia",
+    "config": {
+      "reasoning": "off",
+      "max_tokens": 2048,
+      "timeout": 60,
+      "retries": 0,
+      "temperature": 0,
+      "provider": {
+        "order": [
+          "nvidia"
+        ],
+        "require_parameters": true,
+        "allow_fallbacks": false
+      },
+      "strict_json": true
+    },
+    "inputs_sha256": "bc4fac199ec5e3821d0891ff098fe3bb57102fd7f606897d7832fe2ae6b0f459"
+  },
+  "human_review": "not_performed",
+  "interpretation": "Measurement change on unchanged saved outputs, not system improvement."
+}

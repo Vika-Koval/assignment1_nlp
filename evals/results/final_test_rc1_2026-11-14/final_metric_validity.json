@@ -1,0 +1,18 @@
+{
+  "execution": "completed",
+  "primary_component_denominators": "30 terminal each; retrieval eligible full_corpus25",
+  "classifier_and_slots": "completed valid30/30 each",
+  "retriever_numeric": "completed valid Recall.820/MRR.706667,N25",
+  "retriever_exclusion_cause_labels": "stopped evaluator diagnostic; raw preserved, does not affect numeric ranking metrics",
+  "generator_correctness_success": "completed all30 denominator, unjudged case is nonsuccess",
+  "judge_full_set_means": {
+    "status": "not_measurable_with_frozen_no_resampling_protocol",
+    "N_planned": 30,
+    "N_valid": 29,
+    "all_eight_means": null,
+    "missing": "qa-test-22 due gate HTTP429"
+  },
+  "router": "completed; operationalN30 and valid-model-onlyN29 reported separately",
+  "leave": "completed all30 including failed cases; corrected workflow audit-v1.2 authority, original raw Counter tally is legacy",
+  "all_targets_achieved": false
+}

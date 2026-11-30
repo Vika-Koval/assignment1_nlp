@@ -1,0 +1,17 @@
+{
+  "status": "known_AI_judge_limit_observed",
+  "case": "qa-test-00",
+  "observation": "Reason calls missing retrieved unpaid source a true corpus gap although source exists in full corpus. Scores still mark faithful5/incomplete1. This wording is inconsistent with missing_gold_source_ids,not a numeric scoring-code fix.",
+  "raw_judgment": {
+    "draft_faithfulness": "5",
+    "draft_citation_attribution": "5",
+    "draft_completeness": "1",
+    "draft_correctness": "1",
+    "final_faithfulness": "5",
+    "final_citation_attribution": "5",
+    "final_completeness": "1",
+    "final_correctness": "1",
+    "reason": "The actual evidence pool contains no UA unpaid leave limit; it only covers UA annual leave (24 working days), general grant mechanics, and a training budget. The gold annotation identifies a true corpus gap: NL-LEAVE-UA-UNPAID was not retrieved, so the requested UA unpaid leave limit is unsupported by the actual evidence. The draft and final correctly abstain from inventing a limit and instead escalate to HR, which is faithful to the actual evidence and appropriately handles the gap. However, because the essential requested content is absent from the actual evidence, completeness and correctness cannot exceed 1 for either response. Citation attribution is 5 because no claims or citations are made. The routing mismatch (escalate vs. expected answer) is computed externally and not scored here; semantically, escalation is appropriate given the missing gold source, though the end-to-end result lacks the requested answer."
+  },
+  "action": "Retain frozen judge/payload/scores;no relabel,rescore or new iteration. Do not derive cause-category counts from this wording."
+}

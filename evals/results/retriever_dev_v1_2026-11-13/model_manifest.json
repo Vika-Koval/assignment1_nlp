@@ -1,0 +1,13 @@
+{
+  "model": "minishlab/potion-base-8M",
+  "revision": "bf8b056651a2c21b8d2565580b8569da283cab23",
+  "files": [
+    "README.md",
+    "config.json",
+    "model.safetensors",
+    "modules.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ]
+}

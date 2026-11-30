@@ -1,0 +1,7 @@
+# Compact CPU retrieval environment; no torch or OpenRouter needed.
+rank-bm25==0.2.2
+model2vec==0.10.0
+numpy==2.4.6
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface-hub==2.4.0

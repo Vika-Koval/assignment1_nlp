@@ -1,0 +1,8 @@
+{
+  "release_verified": true,
+  "dev_annotation_contract_checked": 30,
+  "frozen_controls_count": 8,
+  "scorer_confusion_invariants": "passed",
+  "test_content_opened": false,
+  "model_calls": 0
+}

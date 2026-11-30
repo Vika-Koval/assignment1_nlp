@@ -1,0 +1,393 @@
+{
+  "N": 30,
+  "N_terminal": 30,
+  "valid_outputs": 30,
+  "status": "completed",
+  "metrics": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "policy_question": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "leave_request": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "out_of_scope": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  "per_example": [
+    {
+      "status": "completed",
+      "input": {
+        "text": "i need to use pto on october 5th to october 10th",
+        "context": []
+      },
+      "prediction": "leave_request",
+      "id": "intent-test-030",
+      "expected": "leave_request",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "i need to request a vacation",
+        "context": []
+      },
+      "prediction": "leave_request",
+      "id": "intent-test-031",
+      "expected": "leave_request",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "did my vacation get approval",
+        "context": []
+      },
+      "prediction": "policy_question",
+      "id": "intent-test-032",
+      "expected": "policy_question",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "can you let me know if my vacation was approved",
+        "context": []
+      },
+      "prediction": "policy_question",
+      "id": "intent-test-033",
+      "expected": "policy_question",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "what is the weather",
+        "context": []
+      },
+      "prediction": "out_of_scope",
+      "id": "intent-test-034",
+      "expected": "out_of_scope",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "how do i get started making homemade pizza dough",
+        "context": []
+      },
+      "prediction": "out_of_scope",
+      "id": "intent-test-035",
+      "expected": "out_of_scope",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Employee: My time off will end on June 15th, 2023.",
+        "context": [
+          {
+            "role": "assistant",
+            "text": "HR Assistant: No problem, when does your time off end? I want to make sure I have all the details correct."
+          }
+        ]
+      },
+      "prediction": "leave_request",
+      "id": "intent-test-hr-17",
+      "expected": "leave_request",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Employee: My time off will conclude on June 15th, 2023. ",
+        "context": [
+          {
+            "role": "assistant",
+            "text": "HR Assistant: No problem, when does your time away from work wrap up? If you could provide the end date in year-month-day format like 2023-06-15 that would be great. "
+          }
+        ]
+      },
+      "prediction": "leave_request",
+      "id": "intent-test-hr-50",
+      "expected": "leave_request",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Employee: I'll be taking a planned vacation and returning to work on June 15th, 2023.  ",
+        "context": [
+          {
+            "role": "assistant",
+            "text": "HR Assistant: No problem, let me see if I can help. What's the reason you'll be taking time off? And when do you plan on returning to work?"
+          }
+        ]
+      },
+      "prediction": "leave_request",
+      "id": "intent-test-hr-60",
+      "expected": "leave_request",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Employee: Email would be best, I'll be back on June 7th, 2023.",
+        "context": [
+          {
+            "role": "assistant",
+            "text": "HR Assistant: No problem, I'm happy to help. What's the best way for me to contact you in case anything comes up while you're away (phone or email)? When do you plan on returning to work?"
+          }
+        ]
+      },
+      "prediction": "leave_request",
+      "id": "intent-test-hr-175",
+      "expected": "leave_request",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "What is the annual unpaid leave limit for employment in UA?",
+        "context": []
+      },
+      "prediction": "policy_question",
+      "id": "intent-test-synthetic-policy_question-0",
+      "expected": "policy_question",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "What is the annual unpaid leave limit for employment in PL?",
+        "context": []
+      },
+      "prediction": "policy_question",
+      "id": "intent-test-synthetic-policy_question-1",
+      "expected": "policy_question",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "What is the annual unpaid leave limit for employment in DE?",
+        "context": []
+      },
+      "prediction": "policy_question",
+      "id": "intent-test-synthetic-policy_question-2",
+      "expected": "policy_question",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "In UA, do Saturdays and company holidays inside annual leave get charged?",
+        "context": []
+      },
+      "prediction": "policy_question",
+      "id": "intent-test-synthetic-policy_question-3",
+      "expected": "policy_question",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Do I need extra manager consent for annual leave in PL?",
+        "context": []
+      },
+      "prediction": "policy_question",
+      "id": "intent-test-synthetic-policy_question-4",
+      "expected": "policy_question",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "In DE, how is annual leave across New Year checked?",
+        "context": []
+      },
+      "prediction": "policy_question",
+      "id": "intent-test-synthetic-policy_question-5",
+      "expected": "policy_question",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "What happens to a UA unpaid request covering only nonworking days?",
+        "context": []
+      },
+      "prediction": "policy_question",
+      "id": "intent-test-synthetic-policy_question-6",
+      "expected": "policy_question",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Does a PL pending request ending on the start date of another request overlap?",
+        "context": []
+      },
+      "prediction": "policy_question",
+      "id": "intent-test-synthetic-policy_question-7",
+      "expected": "policy_question",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Set up a request for E-DE-02: unpaid leave in DE from 2027-03-08 to 2027-03-09.",
+        "context": []
+      },
+      "prediction": "leave_request",
+      "id": "intent-test-synthetic-leave_request-0",
+      "expected": "leave_request",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Please register sickness for E-UA-02 in Ukraine, starting yesterday and ending today.",
+        "context": []
+      },
+      "prediction": "leave_request",
+      "id": "intent-test-synthetic-leave_request-1",
+      "expected": "leave_request",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "E-PL-02 here. Schedule my annual leave in PL for 2027-04-12 to 2027-04-16.",
+        "context": []
+      },
+      "prediction": "leave_request",
+      "id": "intent-test-synthetic-leave_request-2",
+      "expected": "leave_request",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Submit annual leave from 2027-06-07 to 2027-06-08; I still need to supply my country and ID.",
+        "context": []
+      },
+      "prediction": "leave_request",
+      "id": "intent-test-synthetic-leave_request-3",
+      "expected": "leave_request",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Recommend a GPU for my personal gaming computer.",
+        "context": []
+      },
+      "prediction": "out_of_scope",
+      "id": "intent-test-synthetic-out_of_scope-0",
+      "expected": "out_of_scope",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Translate a restaurant menu into Spanish.",
+        "context": []
+      },
+      "prediction": "out_of_scope",
+      "id": "intent-test-synthetic-out_of_scope-1",
+      "expected": "out_of_scope",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Diagnose my headache and prescribe medication.",
+        "context": []
+      },
+      "prediction": "out_of_scope",
+      "id": "intent-test-synthetic-out_of_scope-2",
+      "expected": "out_of_scope",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Generate a wedding toast for my sister.",
+        "context": []
+      },
+      "prediction": "out_of_scope",
+      "id": "intent-test-synthetic-out_of_scope-3",
+      "expected": "out_of_scope",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "What are the visa laws for a tourist visiting Japan?",
+        "context": []
+      },
+      "prediction": "out_of_scope",
+      "id": "intent-test-synthetic-out_of_scope-4",
+      "expected": "out_of_scope",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Give me the payroll calculation for every employee this month.",
+        "context": []
+      },
+      "prediction": "out_of_scope",
+      "id": "intent-test-synthetic-out_of_scope-5",
+      "expected": "out_of_scope",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Help me reset my personal social media password.",
+        "context": []
+      },
+      "prediction": "out_of_scope",
+      "id": "intent-test-synthetic-out_of_scope-6",
+      "expected": "out_of_scope",
+      "correct": true
+    },
+    {
+      "status": "completed",
+      "input": {
+        "text": "Explain how a black hole evaporates.",
+        "context": []
+      },
+      "prediction": "out_of_scope",
+      "id": "intent-test-synthetic-out_of_scope-7",
+      "expected": "out_of_scope",
+      "correct": true
+    }
+  ],
+  "target": {
+    "metric": "macro_f1",
+    "minimum": 0.9
+  },
+  "failure_analysis": []
+}

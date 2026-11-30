@@ -1,0 +1,31 @@
+{
+  "at": "2026-11-14T18:10:05.105523+00:00",
+  "execution_completed": true,
+  "all_datasets_terminal": true,
+  "all245_prior_terminal_attempts_preserved": true,
+  "call_counts": {
+    "control": 8,
+    "classifier": 30,
+    "slots": 30,
+    "generator": 30,
+    "gate": 30,
+    "judge": 29,
+    "leave": 102
+  },
+  "used": 259,
+  "remaining_budget_not_spent": 79,
+  "controls_unchanged": true,
+  "no_duplicate_attempts": true,
+  "RC_test_amendment_hashes_verified": true,
+  "judge_full_set_means": {
+    "draft_faithfulness": null,
+    "draft_citation_attribution": null,
+    "draft_completeness": null,
+    "draft_correctness": null,
+    "final_faithfulness": null,
+    "final_citation_attribution": null,
+    "final_completeness": null,
+    "final_correctness": null
+  },
+  "no_new_modeling_iteration": true
+}

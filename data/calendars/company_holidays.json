@@ -1,0 +1,133 @@
+{
+  "data_kind": "synthetic",
+  "fictional": true,
+  "rule_version": "Nordlight-v1.0",
+  "rationale_id": "S-POLICY",
+  "creation": {
+    "method": "Codex-authored declarative fixtures; deterministic Python serialization",
+    "model": "not exposed by session",
+    "prompt_version": "user-data-preparation-2026-11-12",
+    "created_at": "2026-11-12"
+  },
+  "human_review": {
+    "status": "not_performed",
+    "reviewer": null,
+    "required": false
+  },
+  "calendars": {
+    "UA": {
+      "2026": [
+        {
+          "date": "2026-01-01",
+          "name": "Winter pause"
+        },
+        {
+          "date": "2026-05-08",
+          "name": "Nordlight community day"
+        },
+        {
+          "date": "2026-08-24",
+          "name": "Summer pause"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Year-end pause"
+        }
+      ],
+      "2027": [
+        {
+          "date": "2027-01-01",
+          "name": "Winter pause"
+        },
+        {
+          "date": "2027-05-08",
+          "name": "Nordlight community day"
+        },
+        {
+          "date": "2027-08-24",
+          "name": "Summer pause"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "Year-end pause"
+        }
+      ]
+    },
+    "PL": {
+      "2026": [
+        {
+          "date": "2026-01-01",
+          "name": "Winter pause"
+        },
+        {
+          "date": "2026-05-04",
+          "name": "Nordlight community day"
+        },
+        {
+          "date": "2026-11-11",
+          "name": "Autumn pause"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Year-end pause"
+        }
+      ],
+      "2027": [
+        {
+          "date": "2027-01-01",
+          "name": "Winter pause"
+        },
+        {
+          "date": "2027-05-04",
+          "name": "Nordlight community day"
+        },
+        {
+          "date": "2027-11-11",
+          "name": "Autumn pause"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "Year-end pause"
+        }
+      ]
+    },
+    "DE": {
+      "2026": [
+        {
+          "date": "2026-01-01",
+          "name": "Winter pause"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "Nordlight community day"
+        },
+        {
+          "date": "2026-10-05",
+          "name": "Autumn pause"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Year-end pause"
+        }
+      ],
+      "2027": [
+        {
+          "date": "2027-01-01",
+          "name": "Winter pause"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "Nordlight community day"
+        },
+        {
+          "date": "2027-10-05",
+          "name": "Autumn pause"
+        },
+        {
+          "date": "2027-12-25",
+          "name": "Year-end pause"
+        }
+      ]
+    }
+  }
+}

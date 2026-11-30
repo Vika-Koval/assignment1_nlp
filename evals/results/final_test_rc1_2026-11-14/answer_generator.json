@@ -1,0 +1,17 @@
+{
+  "N": 30,
+  "N_terminal": 30,
+  "N_judged_valid": 29,
+  "status": "completed",
+  "judge_controls_passed": true,
+  "metrics": null,
+  "correctness_success_rate_all30": {
+    "draft": 0.8,
+    "final": 0.7333333333333333
+  },
+  "targets": {
+    "faithfulness_mean": 4.0,
+    "correctness_success_rate": 0.8
+  },
+  "not_a_full_score": "No numeric judge score imputed for missing/API-failed judgment;all30 means null until coverage30."
+}
